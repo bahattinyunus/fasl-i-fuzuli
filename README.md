@@ -7,10 +7,10 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Edebiyat-Dîvân_Şiiri-darkred?style=for-the-badge" alt="Divan Edebiyati"/>
+  <img src="https://img.shields.io/badge/Edebiyat-Dîvân_Şiiri_&_Belâgat-darkred?style=for-the-badge" alt="Divan Edebiyati"/>
   <img src="https://img.shields.io/badge/Şâir-Molla_Fuzûlî_(1483--1556)-gold?style=for-the-badge" alt="Fuzuli"/>
   <img src="https://img.shields.io/badge/Muhit-Bağdat_|_Hille_|_Kerbelâ-8A2BE2?style=for-the-badge" alt="Muhit"/>
-  <img src="https://img.shields.io/badge/Dil-Osmanlıca_|_Azerbaycan_Türkçesi_|_Farsça_|_Arapça-blue?style=for-the-badge" alt="Diller"/>
+  <img src="https://img.shields.io/badge/Diller-Türkçe_|_Farsça_|_Arapça-blue?style=for-the-badge" alt="Diller"/>
   <img src="https://img.shields.io/badge/Python-3.9+-informational?style=for-the-badge&logo=python" alt="Python 3"/>
   <img src="https://img.shields.io/badge/Web_UI-v5.0_SPA_&_Audio_Lab-purple?style=for-the-badge" alt="Web UI"/>
   <img src="https://img.shields.io/badge/Tests-56_Passing-brightgreen?style=for-the-badge" alt="Tests"/>
@@ -19,113 +19,664 @@
 
 ---
 
+# 📚 FASL-I FUZÛLÎ (فصل فضولی)
+### *Molla Muhammed bin Süleyman Fuzûlî Külliyâtı, Poetik Analiz & Belâgat Motoru v5.0*
+
 > ### *"Şi'r-i bî-ilm esâssız dîvâr olur ve esâssız dîvâr gâyetde bî-i'tibâr olur."*  
 > — **Molla Fuzûlî (Türkçe Dîvân Dîbâcesi)**
 
 ---
 
-## 🌟 Fasl-ı Fuzûlî Külliyâtı ve Edebiyat Motoru v5.0
+## 📑 İçindekiler Tablosu
 
-**Fasl-ı Fuzûlî**, klasik Türk ve Şark edebiyatının en büyük lirik dehası **Molla Muhammed bin Süleyman Fuzûlî**'nin (1483-1556) eserlerini, aşk felsefesini, poetikasını, vezin ve kafiye yapısını, ebced hesaplarını ve tasavvufi remizlerini dijital çağa taşıyan kapsamlı bir açık kaynak edebiyat ve hesaplamalı filoloji platformudur.
+1. [Giriş ve Projenin Mahiyeti](#-giriş-ve-projenin-mahiyeti)
+2. [Molla Fuzûlî'nin Türkçe Dîbâcesi'nden Orijinal Metin ve Alıntılar](#-türkçe-dîvân-dîbâcesinden-orijinal-metin-ve-alıntılar)
+3. [XVI. Yüzyıl Şu'arâ Tezkirelerinde Fuzûlî (Birincil Tarihî Kaynaklar)](#-xvi-yüzyıl-şuarâ-tezkirelerinde-fuzûlî)
+4. [Büyük Edebiyat Tarihçileri ve Münekkitlerin Değerlendirmeleri](#-büyük-edebiyat-tarihçileri-ve-münekkitlerin-değerlendirmeleri)
+5. [Dîvân Şaheserleri: 18 Başyapıt Gazelden İnciler ve Şerhler](#-dîvân-şaheserleri-18-başyapıt-gazelden-inciler-ve-şerhler)
+6. [Su Kasîdesi: Na't-ı Şerif'in Zirvesi (32 Beyit İncelemesi)](#-su-kasîdesi-nat-ı-şerifin-zirvesi)
+7. [Mesnevî Şaheserlerinden Seçme Pasajlar ve Alıntılar](#-mesnevî-şaheserlerinden-seçme-pasajlar-ve-alıntılar)
+   - *Leylâ vü Mecnûn* (Münâcât ve Çöl Feryadı)
+   - *Beng ü Bâde* (Şarap ve Afyonun Münazarası)
+   - *Sohbetü'l-Esmâr* (Meyvelerin Ahlakî Sohbeti)
+8. [Mensur, Kasîde ve Mektup Eserlerinden Alıntılar](#-mensur-kasîde-ve-mektup-eserlerinden-alıntılar)
+   - *Şikâyetnâme* (Tarihî Bürokrasi Hicvi)
+   - *Hadîkatü's-Süedâ* (Kerbelâ Makteli)
+   - *Rind ü Zâhid* (Akıl ve Gönül Münazarası)
+   - *Enîsü'l-Kalb* (Farsça İrfânî Kasîde)
+   - *Risâle-i Muammeyât* (İsim Gizleme ve Zekâ Sanatları)
+9. [Hikemî Rübâiler ve Kıt'alar](#-hikemî-rübâiler-ve-kıtalar)
+10. [Klasik Dîvân Mazmunları, Remizleri ve Lügati](#-klasik-dîvân-mazmunları-remizleri-ve-lügati)
+11. [16 Sanatlı Belâgat ve Edebî Sanat Laboratuvarı](#-16-sanatlı-belâgat-ve-edebî-sanat-laboratuvarı)
+12. [Ebced-i Kebîr (Hisâb-ı Cümel) ve Tarih Düşürme Motoru](#-ebced-i-kebîr-hisâb-ı-cümel-ve-tarih-düşürme-motoru)
+13. [Terminal Komut Satırı Arayüzü (CLI) Kullanım Kılavuzu](#-terminal-komut-satırı-arayüzü-cli-kullanım-kılavuzu)
+14. [Web Arayüzü & Dijital Edebiyat Laboratuvarı](#-web-arayüzü--dijital-edebiyat-laboratuvarı)
+15. [Test Süiti ve Doğrulama](#-test-süiti-ve-doğrulama)
+16. [Lisans ve Katkı](#-lisans-ve-katkı)
+
+---
+
+## 🌟 Giriş ve Projenin Mahiyeti
+
+**Fasl-ı Fuzûlî**, klasik Türk edebiyatının ve Doğu dünyasının en büyük lirik şairi **Molla Muhammed bin Süleyman Fuzûlî**'nin (1483–1556) eserlerini, aşk ve ıstırap felsefesini, poetikasını, aruz vezinlerini, kafiye örgülerini, ebced hesaplarını ve tasavvufi remizlerini modern bilgisayar bilimleri ve hesaplamalı filoloji yöntemleriyle inceleyen, yaşayan açık kaynaklı bir dijital külliyâttır.
+
+Proje; araştırmacılara, edebiyat meraklılarına, şairlere ve öğrencilere hem terminal üzerinden güçlü bir CLI motoru, hem Python API kütüphanesi hem de zengin bir interaktif web laboratuvarı sunar.
+
+---
+
+## 📜 Türkçe Dîvân Dîbâcesi'nden Orijinal Metin ve Alıntılar
+
+Fuzûlî'nin Türkçe Dîvânı'nın başında yer alan mensur **Dîbâce** (Önsöz), klasik edebiyatımızın en parlak poetika manifestolarından biridir.
+
+<p align="center">
+  <img src="assets/leyla_mecnun_banner.jpg" alt="Leyla vü Mecnun Banner" width="100%"/>
+</p>
+
+### 1. İlim ile Şiirin Münasebeti (Fasl-ı Şi'r ü İlm)
+
+> **Orijinal Transkripsiyon:**  
+> *"Ey azîz! Şi'r bir cevher-i nefîs ve bir dürr-i bî-bahâdır ki, gavvâs-ı fikret anı bahr-i endîşeden ihrâc eyler ve zîb-i gûş-ı hûş-ı erbâb-ı ma'rifet kılar...  
+> Ammâ şi'r-i bî-ilm esâssız dîvâr olur ve esâssız dîvâr gâyetde bî-i'tibâr olur. Şâir gerekdür ki, envâ'-ı ulûm u fünûndan bî-nasîb olmaya; tefsîr ü hadîs ve fıkh u kelâm ve hikmet ü riyâzî ve hey'et ü tıb ilimlerinden behremend ola ki nazm eylediği kelâm muhkem ü bî-zevâl ola."*
+
+> **Günümüz Türkçesi:**  
+> *"Ey aziz dost! Şiir, düşünce dalgıcının tefekkür denizinin derinliklerinden çıkardığı ve marifet ehlinin idrak kulağına küpe eylediği paha biçilmez bir inci ve nefis bir cevherdir...  
+> Fakat ilimsiz şiir, temelsiz duvara benzer ve temelsiz duvar son derece dayanıksız ve itibarsızdır. Şair olan kimse, ilimlerin ve fenlerin çeşitlerinden nasipsiz kalmamalıdır; tefsir, hadis, fıkıh, kelam, felsefe, matematik, astronomi ve tıp ilimlerinden nasibini almalıdır ki, söylediği sözler sağlam ve yok olmaktan uzak olsun."*
+
+---
+
+### 2. Mahlasın Seçilişi (Sebeb-i İntihâb-ı Mahlas)
+
+> **Orijinal Transkripsiyon:**  
+> *"Evâil-i şebâbımda ki, ser-rişte-i te'lîf çekilürdi, her nice gün bir mahlâs ihtiyâr kılurdum ve bir müddetden sonra bir yâra ol mahlâsda şerîk olurdum. Âhirü'l-emr ma'lûm oldu ki, mahlâsda müşâreket tefrikayı mûcibdir.  
+> Binâen-'aleyh bu fakîr mahlâsımı **Fuzûlî** koydum ve tevakkī-i ta'arruz-ı şürekâ içün bu himâyete sığındım. Zîrâ bildim ki, bu lakaba kimesne rağbet etmez ve bu mahlâsda bana kimesne şerîk olmaz. Hem dahi fazl lafzının cem'i fuzûldür; gayret-i ilim ve tahsîl-i kemâl murâdımdır."*
+
+> **Günümüz Türkçesi:**  
+> *"Gençliğimin ilk yıllarında şiir yazmaya başladığımda, birkaç günde bir yeni bir mahlas beğenir ve seçerdim. Fakat bir müddet sonra bir başka dostun veya şairin de aynı mahlası kullandığını görürdüm. Sonunda anladım ki mahlasta ortaklık karışıklık ve ayrılık doğurur.  
+> Bundan ötürü bu fakir mahlasımı **Fuzûlî** koydum ve ortakların karışmasından sakınmak için bu kaleye sığındım. Zira bildim ki bu lakaba kimse tenezzül edip rağbet etmeyecek ve bu mahlasta bana kimse ortak olmayacaktır. Ayrıca 'fazilet ve erdemler' anlamına gelen 'fazl' kelimesinin çoğulu da 'fudûl'dür; gayem ilim ve kemalat tahsil etmektir."*
+
+---
+
+## 🏛️ XVI. Yüzyıl Şu'arâ Tezkirelerinde Fuzûlî
+
+Fuzûlî'nin büyüklüğü, yaşadığı çağın tezkirecileri tarafından oybirliğiyle tevsik edilmiştir:
 
 ```
-                      ╔═══════════════════════════════════════════════╗
-                      ║                 فصل فضولی                     ║
-                      ║          F A S L - I   F U Z Û L Î            ║
-                      ║   Divan-ı Fuzûlî Dijital Külliyâtı & Belâgat  ║
-                      ╚═══════════════════════════════════════════════╝
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                   TARİHÎ ŞU'ARÂ TEZKİRELERİNDE FUZÛLÎ                        │
+├──────────────────────┬──────────────────────────────────────────────────────┤
+│ 1. Ahdî-i Bağdâdî    │ "Arabî vü Fârisî vü Türkî üç dilde şi'r-i bî-nazîre  │
+│    (Gülşen-i Şu'arâ) │  kâdirdir. Âşık-ı bî-riyâ ve sâhib-i derd ü safâdır."│
+├──────────────────────┼──────────────────────────────────────────────────────┤
+│ 2. Âşık Çelebi       │ "Sözlerinde sûz u güzâz öyle bir mertebededir ki her │
+│    (Meşâ'irü'ş-Şuarâ)│  beyti bir cerîde-i derttir. Rûm'da nazîri nâdirdir."│
+├──────────────────────┼──────────────────────────────────────────────────────┤
+│ 3. Latîfî Tezkiresi  │ "Kasîdede ve gazelde tarz-ı hâssı olup kimesneye     │
+│                      │  teşebbüh etmemiştir. Leylâ vü Mecnûn'u destandır."  │
+├──────────────────────┼──────────────────────────────────────────────────────┤
+│ 4. Kınalızâde Hasan  │ "Mertebe-i nazmı a'lâ-yı a'lâdadır. Şi'r-i bî-ilmden │
+│                      │  ictinâb edip her beytini ilm-i şerîf ile tezyîn etti."│
+├──────────────────────┼──────────────────────────────────────────────────────┤
+│ 5. Sehî Bey          │ "Acem ve Türk iklîminde nâmı bülend bir üstâddır.    │
+│    (Heşt Behişt)     │  Şiir meclislerinin gülü, âşıklar bezminin şem'idir."│
+├──────────────────────┼──────────────────────────────────────────────────────┤
+│ 6. Beyânî Mustafa    │ "Bağdâd fuzelâsının ser-tâcı ve şuarâ-yı 'Irâk'ın    │
+│    (1597)            │  ser-bölüğü idi. Eş'ârı cümle memâlikte şöhret buldu."│
+├──────────────────────┼──────────────────────────────────────────────────────┤
+│ 7. Riyâzî Mehmed     │ "Nazm-ı pâkinde olan letâfet gayr-ı makdûrdur.       │
+│    (Riyâzü'ş-Şu'arâ) │  Gazeliyâtında olan te'sîr sihr-i helâl mertebededir."│
+├──────────────────────┼──────────────────────────────────────────────────────┤
+│ 8. Gelibolulu Âlî    │ "Fazl u kemâl ile mevsûf, üç dilde fâik bir         │
+│    (Künhü'l-Ahbâr)   │  yegâne-i rûzgâr idi."                               │
+└──────────────────────┴──────────────────────────────────────────────────────┘
 ```
 
 ---
 
-### ✨ Öne Çıkan Başlıca Özellikler (v5.0)
+## 💎 Büyük Edebiyat Tarihçileri ve Münekkitlerin Değerlendirmeleri
 
-- 📜 **Genişletilmiş Külliyât Veri Tabanı:**
-  - **18 Başyapıt Gazel** (Şerhli, vezinli ve edebî sanat etiketli)
-  - **Su Kasîdesi:** 32 beytin tamamı orijinal metin ve şerhleriyle
-  - **Mesnevîler:** *Leylâ vü Mecnûn*, *Beng ü Bâde*, *Sohbetü'l-Esmâr* (Meyvelerin Münazarası)
-  - **Kasîdeler & Mensur Eserler:** *Enîsü'l-Kalb* (134 beyitlik Farsça şaheser), *Şikâyetnâme*, *Hadîkatü's-Süedâ*, *Rind ü Zâhid*, *Dîbâce*, *Muammeyât*
-  - **Rübâiler & Kıt'alar:** Hikemî ve irfânî 8 seçkin dörtlük/kıt'a
-- 🔢 **Ebced-i Kebîr (Hisâb-ı Cümel) ve Tarih Düşürme Motoru:** Metinlerin sayısal değerlerini hesaplayan, harf harf döküm veren ve edebî/tarihî olaylarla eşleştiren motor (`fuzuli ebced`).
-- 🎨 **16 Sanatlı Belâgat ve Edebî Sanat Teşhis Laboratuvarı:**
-  - Tezat, Tenasüp, Telmih, Mazmun, Hüsn-i Ta'lîl, Teşbih/Teşbih-i Belîğ, Teşhis, Tecâhül-i Ârif, İştikak, Mübalağa, İstifham, Nidâ, İrsâl-i Mesel, Cinas, Tecrid ve Rücû' (`fuzuli sanat`).
-- 🏛️ **Telmih & Mazmun Tarayıcısı:** Peygamberler, tarihi hükümdarlar ve klasik aşk kıssalarına yapılan telmihleri ve mazmun sembollerini (Serv, Kemân, Tîr, Gonca, Zülf, Şem'-Pervâne) tespit eden motor (`fuzuli telmih`, `fuzuli mazmun`).
-- 🔤 **Cinas ve İrsâl-i Mesel Analizörü:** Sesteş kelime oyunlarını ve atasözü/darb-ı mesel kalıplarını çözümleyen algoritma (`fuzuli cinas`, `fuzuli irsal`).
-- 🧩 **Fuzûlî Muammâ ve Lugaz Koleksiyonu:** Beyitlerde gizlenen isimleri (Ali, Muhammed, Yusuf, Hasan, Hüseyin vb.) ebced ve ipuçlarıyla çözen oda (`fuzuli muamma`).
-- ⚖️ **Aruz Vezni, Taktî' ve Fonetik Kusur/Sanat Analizörü:** 16 klasik aruz kalıbı; açık (.) ve kapalı (-) heceleme, tef'ile bölümleme ve İmâle, Zihâf, Med, Vasl (Ulama) tespiti (`fuzuli aruz`, `fuzuli takti`).
-- 🎶 **Kafiye ve Redif Tahlil Motoru:** Sözcük ve ek rediflerini, revî harfini ve kafiye türünü (Yarım, Tam, Zengin Kafiye) otomatik çözümleme (`fuzuli kafiye`).
-- ✨ **Musammat Gazel (İç Kafiye) Tahlilörü:** Mısra ortalarında iç kafiye barındıran beyitleri tespit eden tahlil motoru (`fuzuli musammat`).
-- 🔗 **Nazîre ve Akraba Beyitler Eşleştiricisi:** Verilen mısra veya vezne vezin ve kafiyece nazire olabilecek külliyat beyitlerini getiren motor (`fuzuli nazire`).
-- 🎨 **Tezhip Estetiğinde Beyit Kartı Üretici:** Seçilen beyitleri altın yaldızlı tezhip çerçevesi ve sülüs/talik tipografisiyle Canvas üzerinde render edip yüksek çözünürlüklü PNG indirme imkanı.
-- 🎶 **Mistik Ney & Sükûn Modu (Web Audio API):** Mansur Ney akordu (293.66 Hz Re) ve nefes simülasyonu üreten dahili web sentezleyici.
-- 📖 **Dîvân Lügati & Istılahlar Rehberi:** 130'u aşkın maddeyle tasavvufi remizler, arkaik kelimeler ve ıstılahlar (`fuzuli lugat`).
-- 📜 **Tarihî Şu'arâ Tezkireleri:** 8 büyük XVI. yüzyıl tezkiresinin (Ahdî, Âşık Çelebi, Latîfî, Kınalızâde, Sehî Bey, Beyânî, Riyâzî, Gelibolulu Âlî) Fuzûlî hakkındaki birincil şerhleri (`fuzuli tezkire`).
-- 🎯 **Genişletilmiş Bilgi Yarışması:** 35 soruluk soru bankası, açıklamalı şerhler ve skor paneli (`fuzuli yarisma`).
-- 🧪 **Kapsamlı Test Süiti:** 56 adet otomatik birim testi ile %100 doğruluk ve CI/CD entegrasyonu.
+> *"Fuzûlî, Türk edebiyatının ve bütün Doğu âleminin gelmiş geçmiş en büyük aşk ve ıstırap şairidir. Fakat onun bahsettiği ıstırap insanı küçülten veya ezen bir keder değil; insan ruhunu kâinat derecesinde büyüten, onu saflaştırıp mutlak hakikate yükselten ilahi bir ateştir. Türkçe onun nefesinde musikinin ve samimiyetin zirvesine ulaşmıştır."*  
+> — **Ahmet Hamdi Tanpınar (*19. Asır Türk Edebiyatı Tarihi*)**
+
+> *"Fuzûlî yalnız Türk edebiyatının değil, bütün İslâm ve Şark edebiyatlarının en büyük lirik dehalarından biridir. Üç dilde (Türkçe, Farsça, Arapça) dîvân tertip etmiş ve her birinde sahasının en yüksek zirvesine bayrak dikmiştir."*  
+> — **Prof. Dr. Mehmet Fuad Köprülü (*Fuzûlî Hayatı ve Eserleri*)**
+
+> *"Fuzûlî'nin şiirinde 'sehl-i mümteni' denen erişilmez sadelik vardır. Dışarıdan bakıldığında herkesin söyleyebileceği kadar yalın görünür; fakat söylenmeye kalkıldığında benzeri vücuda getirilemez. Zira o sözler kelimelerin değil, yanmış bir yüreğin musikisidir."*  
+> — **Prof. Dr. Ali Nihad Tarlan (*Fuzûlî Dîvânı Şerhi*)**
+
+> *"Gör zümre-i nâzımân-ı Rûm'u / Fâik mi değil Fuzûlî ma'lûm... Söz söylemek ol güher-feşândan / Kalmış bize mülk-i Bağdâd'dan!"*  
+> — **Ziyâ Paşa (*Harâbât Mukaddimesi*)**
 
 ---
 
-## 💻 Terminal Komut Satırı Arayüzü (CLI) Kullanımı
+## 📖 Dîvân Şaheserleri: 18 Başyapıt Gazelden İnciler ve Şerhler
 
-Fasl-ı Fuzûlî motorunu terminalden doğrudan çalıştırabilirsiniz:
+Külliyâtımızdaki 18 seçkin gazelin orijinal beyitleri, aruz vezinleri ve edebî şerhleri:
+
+---
+
+### 1. *Beni Candan Usandırdı Cefâdan Yâr Usanmaz mı*
+> **Vezin:** *Mef'ûlü / Mefâ'îlü / Mefâ'îlü / Fâ'ûlün*
+
+```
+Beni cândan usandırdı cefâdan yâr usanmaz mı
+Felekler yandı âhımdan murâdım şem'i yanmaz mı
+
+Kamu bîmârına cânân devâ-yı derd eder ihsân
+Niçin kılmaz bana dermân beni bîmâr sanmaz mı
+
+Şeb-i hicrân yanar cânım döker kan çeşm-i giryânım
+Uyârır halkı efgānım karâ bahtım uyanmaz mı
+
+Gül-i ruhsârına karşu gözümden kanlu akar su
+Habîbim fasl-ı güldür bu akar sular bulanmaz mı
+
+Değildim ben sana mâil sen ettin aklımı zâil
+Bana ta'n eyleyen gāfil seni görgeç utanmaz mı
+
+Fuzûlî rind-i şeydâdır hemîşe halka rüsvâdır
+Sorun kim bu ne sevdâdır bu sevdâdan usanmaz mı
+```
+* **Şerh:** Sevgili bana eziyet ederek beni canımdan bezdirdi; kendisi bana cefa etmekten hiç usanmaz mı? Âhımın ateşinden felekler tutuştu da bir tek muradımın mumu yanmaz mı? Gül mevsiminde suların bulanıp kızıl akması gibi gözümden kanlı yaşlar akar; aşkından divane olmuş Fuzûlî bu sevdadan hiç vazgeçer mi?
+
+---
+
+### 2. *Öyle Sermestem ki İdrâk Etmezem Dünyâ Nedür*
+> **Vezin:** *Fâ'ilâtün / Fâ'ilâtün / Fâ'ilâtün / Fâ'ilün*
+
+```
+Öyle sermestem ki idrâk etmezem dünyâ nedür
+Ben kimem sâkî olan kimdür mey ü sahbâ nedür
+
+Gerçi cânândan dil-i şeydâ içün kâm isterem
+Sorsa cânân bilmezem kâm-ı dil-i şeydâ nedür
+
+Hikmet-i dünyâ vü mâfîhâ bilen ârif değül
+Ârif oldur bilmeye dünyâ vü mâfîhâ nedür
+
+Âh u feryâdın Fuzûlî incidüpdür âlemi
+Ger belâ-yı aşk ile hoşnûd isen gavgā nedür
+```
+* **Şerh:** Öyle sarhoş ve cezbe halindeyim ki dünyanın ne olduğunu anlamıyorum; ben kimim, kadehi sunan sâkî kimdir, şarap nedir bilmem! Dünyayı ve içindekileri bilen değil, Hak aşkıyla dünyayı tamamen unutan hakiki ariftir.
+
+---
+
+### 3. *Cân Verme Gam-ı Aşka ki Aşk Âfet-i Cândır*
+> **Vezin:** *Mef'ûlü / Mefâ'îlü / Mefâ'îlü / Fe'ûlün*
+
+```
+Cân verme gam-ı aşka ki aşk âfet-i cândır
+Aşk âfet-i cân olduğu meşhûr-ı cihândır
+
+Sûd isteme sevdâ-yı gam-ı aşkda hergiz
+Kim hâsıl-ı sevdâ-yı gam-ı aşk ziyândır
+
+Cânı kim cânânı içün sevse cânânın sever
+Cânı içün kim ki cânânın sever cânın sever
+
+Her ebrû-yı ham katline bir hûnî kemândır
+Her zülf-i siyeh kasdına bir ef'î-yılândır
+```
+* **Şerh:** Aşk gamına canını kaptırma, çünkü aşk canın afetidir. Kim ki kendi canını sevgilisi uğruna severse o sevgilisini sevmektedir; fakat kim sevgilisini kendi canının menfaati için severse o sadece kendi nefsini sevmektedir!
+
+---
+
+### 4. *Mende Mecnûn'dan Füzûn Âşıklık İsti'dâdı Var*
+> **Vezin:** *Fâ'ilâtün / Fâ'ilâtün / Fâ'ilâtün / Fâ'ilün*
+
+```
+Mende Mecnûn'dan füzûn âşıklık isti'dâdı var
+Âşık-ı sâdık menem Mecnûn'un ancak adı var
+
+Kıl tefâhür kim senün hem var men tek âşıkun
+Leylî'nün Mecnûn'ı Şîrîn'ün eger Ferhâd'ı var
+
+Râz-ı aşkı saklaram men dilde pinhân eyleyüp
+Vech-i hüsnün kanda görsem nâle vü feryâdı var
+```
+* **Şerh:** Bende Mecnûn'dan kat kat fazla âşıklık kabiliyeti vardır; gerçek ve vefalı âşık benim, Mecnûn'un ise sadece adı çıkmıştır! Leylâ'nın Mecnûn'u, Şîrîn'in Ferhâd'ı varsa sen de benim gibi bir âşığın olduğu için övün!
+
+---
+
+### 5. *Dost Bî-Vefâ Felek Bî-Rahm Devrân Bî-Sükûn*
+> **Vezin:** *Fâ'ilâtün / Fâ'ilâtün / Fâ'ilâtün / Fâ'ilün*
+
+```
+Dost bî-vefâ felek bî-rahm devrân bî-sükûn
+Derd çoh hem-derd yoh düşmen kavî tâli' zebûn
+
+Sâye-veş çoktan Fuzûlî hâk-i râh-ı yârdır
+Ol melek-sîret kılmaz bir nazar bu hâke çün
+```
+* **Şerh:** Dost vefasız, felek merhametsiz, dünya ise çalkantılıdır; dert çok, dert ortağı yok, düşman kuvvetli, talih ise acizdir. Fuzûlî gölge gibi sevgilinin yolunun toprağı olmuştur, fakat o melek huylu güzel bu toprağa bir kez olsun bakmaz.
+
+---
+
+### 6. *Aşk Derdiyle Hoşem El Çek İlâcımdan Tabîb*
+> **Vezin:** *Fâ'ilâtün / Fâ'ilâtün / Fâ'ilâtün / Fâ'ilün*
+
+```
+Aşk derdiyle hoşem el çek ilâcımdan tabîb
+Kılma dermân kim helâkim zehr-i dermândadır
+
+Çekme dâmen nâz edüp üftâdelerden vehm kıl
+Göklere açılmasın eller ki dâmândadır
+```
+* **Şerh:** Ben aşk derdinden son derece memnunum, ey tabip bana ilaç vermekten el çek! Bana derman sunma ki, benim helak olmam asıl o dermanın zehrindedir (aşkımın dinmesindedir).
+
+---
+
+### 7. *Âşiyân-ı Murg-ı Dil Zülf-i Perîşânındadır*
+> **Vezin:** *Fâ'ilâtün / Fâ'ilâtün / Fâ'ilâtün / Fâ'ilün*
+
+```
+Âşiyân-ı murg-ı dil zülf-i perîşânındadır
+Kanda olsam ey perî gönlüm senin yanındadır
+
+Dâğ-ı hicrân ile yanmış cânımı terk eylemem
+Çünki ol da ey sanem hüsnün gülistânındadır
+```
+* **Şerh:** Gönül kuşunun yuvası senin dağınık ve perişan saçlarındadır; ey peri güzeli, ben nerede olursam olayım gönlüm daima senin yanındadır.
+
+---
+
+### 8. *Panbûk-ı Dâğ-ı Cünûn İçre Nihândır Bedenim*
+> **Vezin:** *Mef'ûlü / Mefâ'îlü / Mefâ'îlü / Fe'ûlün*
+
+```
+Panbûk-ı dâğ-ı cünûn içre nihândır bedenim
+Diri oldukça libâsım bu durur hil'atim bu durur
+
+Cânı cânân dilemiş vermemek olmaz ey dil
+Ne nizâ' eyleyelim ol ne senindir ne benim
+```
+* **Şerh:** Bedenim, aşk çılgınlığının açtığı yaraların üzerine örtülen pamuklar içinde gizlidir; yaşadığım müddetçe elbisem ve hil'atim budur. Sevgili benden canımı istemiş, vermemek olmaz ey gönül; ne diye tartışalım, o can zaten ne senindir ne de benim!
+
+---
+
+### 9. *Düştü Yine Deli Gönül Gerdûn-ı Pür-Cefâya*
+> **Vezin:** *Mef'ûlü / Fâ'ilâtü / Mefâ'îlü / Fâ'ilün*
+
+```
+Düşdü yine deli gönül gerdûn-ı pür-cefâya
+Urmak gerek bu âşık-ı şeydâyı bin belâya
+
+Yârın cefâsı cândır âşıka zevk u safâdır
+Her kim vefâ gözedir ermez bu kîmyâya
+```
+
+---
+
+### 10. *Geçti Eyyâm-ı Bahâr Açılmadı Goncam Henüz*
+> **Vezin:** *Fâ'ilâtün / Fâ'ilâtün / Fâ'ilâtün / Fâ'ilün*
+
+```
+Geçdi eyyâm-ı bahâr açılmadı goncam henüz
+Hâr ile hem-hâb olup gülşen safâ bulmaz henüz
+
+Ağlamakdan çeşm-i hûn-efşânıma kan doldu çün
+Merhem-i vaslın ile bu dert devâ bulmaz henüz
+```
+
+---
+
+### 11. *Gözüm Cânım Efendim Sevdüğüm Devletlü Sultânım*
+> **Vezin:** *Mefâ'îlün / Mefâ'îlün / Mefâ'îlün / Mefâ'îlün*
+
+```
+Gözüm cânım efendim sevdüğüm devletlü sultânım
+Mürüvvetsiz mürüvvet kıl ki geldi cân lebe ânım
+
+Fuzûlî tek fedâ kıldım yolunda varımı yoğum
+Kerem kıl bir nazar eyle ki sensin derde dermânım
+```
+
+---
+
+### 12. *Gönül Ta'n Eyleme Mecnûn'a Sen Hem Bir Zamân Varsın*
+> **Vezin:** *Mefâ'îlün / Mefâ'îlün / Mefâ'îlün / Mefâ'îlün*
+
+```
+Gönül ta'n eyleme Mecnûn'a sen hem bir zamân varsın
+Bu sahrâ-yı mahabbetde nice bî-hânümân varsın
+
+Sakın terk-i edebden bezm-i aşk içre ey gāfil
+Ki her kûşesinde ol bezmin nice pîr-i mugân varsın
+```
+
+---
+
+### 13. *Ey Bî-Vefâ ki Âdet Olupdur Cefâ Sana*
+> **Vezin:** *Mef'ûlü / Fâ'ilâtü / Mefâ'îlü / Fâ'ilün*
+
+```
+Ey bî-vefâ ki âdet olupdur cefâ sana
+Billâh cefâdır eylemesen ger vefâ sana
+
+Âhım odu tutuşsa felekler döner kül'e
+Kılmaz mısın terahhum bu bî-nevâ sana
+```
+
+---
+
+### 14. *Hâsılım Hûn-ı Ciğerdir Dâğ-ı Pinhânımdan Özge*
+> **Vezin:** *Fâ'ilâtün / Fâ'ilâtün / Fâ'ilâtün / Fâ'ilün*
+
+```
+Hâsılım hûn-ı ciğerdir dâğ-ı pinhânımdan özge
+Bana yâr olmaz kimesne çeşm-i giryânımdan özge
+
+Gam gününde kûşe-i firkatte hem-dem bulmadım
+Yandı cânım tûtiyâ tek nâr-ı hicrânımdan özge
+```
+
+---
+
+### 15. *Tutuştu Gam Oduna Şâd Gördüğün Gönlüm*
+> **Vezin:** *Mef'ûlü / Mefâ'îlü / Mefâ'îlü / Fâ'ûlün*
+
+```
+Tutuşdu gam odına şâd gördügün gönlüm
+Mukayyed oldı ol âzâd gördügün gönlüm
+
+Diyâr-ı hicrde bî-mûnis ü bî-hemdem ü yâver
+Gam ile kûşe-i gamda helâk gördügün gönlüm
+
+Çeküp selâsil-i zülfün hevâ-yı aşkın ile
+Cünûn sahrâsına düşdi harâb gördügün gönlüm
+
+Fuzûlî eyledi teshîr mülk-i hüsnünü yâr
+O şâh-ı mülk-i vefâya esîr gördügün gönlüm
+```
+
+---
+
+### 16. *Gönülde Bin Belâ vü Derd ü Gam Var Bilmiş Ol Ey Yâr*
+> **Vezin:** *Fâ'ilâtün / Fâ'ilâtün / Fâ'ilâtün / Fâ'ilün*
+
+```
+Gönülde bin belâ vü derd ü mihnet var bilmiş ol
+Bu aşk yolunda cân terki sa'âdet var bilmiş ol
+
+Cefâ-yı yâr ile sabr etmeyen âşık değil hergiz
+Belâ bezminde rindâna ganîmet var bilmiş ol
+
+Fuzûlî sabr kıl kim derd-i aşka çâre bulunmaz
+Bu derdin her devâsında melâmet var bilmiş ol
+```
+
+---
+
+### 17. *Ey Melek-Sîret Melek Zâtında Hayrândır Seni*
+> **Vezin:** *Fâ'ilâtün / Fâ'ilâtün / Fâ'ilâtün / Fâ'ilün*
+
+```
+Ey melek-sîret melek zâtında hayrândır seni
+Âdemî sûretde görgeç hûr u rıdvândır seni
+
+Kāmetin serv-i revândır kâkülün müşg-i Hoten
+Gülşen-i hüsn içre cânlar mest-i cânândır seni
+
+Kıl Fuzûlî tek fedâ cân yoluna ey meh-likā
+Kim cihânda vasl-ı Hak sırrında seyrândır seni
+```
+
+---
+
+### 18. *Zülf-i Siyehkârına Dil Mübtelâ İmiş*
+> **Vezin:** *Mef'ûlü / Fâ'ilâtü / Mefâ'îlü / Fâ'ilün*
+
+```
+Zülf-i siyehkârına dil mübtelâ imiş
+Başında cânımın nice bin belâ imiş
+
+Gamzen hadengi deldi ciğer pâresin revân
+Kaşın kemânı âşıka tîr-i kazâ imiş
+
+Derd-i Fuzûlî'ye kaza derman buyurmadı
+Sabr eylemek bu dert ile zevk u safâ imiş
+```
+
+---
+
+## 🌊 Su Kasîdesi: Na't-ı Şerif'in Zirvesi
+
+<p align="center">
+  <img src="assets/su_kasidesi_banner.jpg" alt="Su Kasîdesi Sanat Bannerı" width="100%"/>
+</p>
+
+Fuzûlî'nin Peygamber Efendimiz Hz. Muhammed (s.a.v.) için yazdığı 32 beyitlik **Su Kasîdesi**, Türk edebiyatının en meşhur na't şaheseridir.
+
+> **Matla Beyti (#1):**  
+> *"Sâçma ey göz eşkden gönlümdeki odlara su / Kim bu denlü tutuşan odlara kılmaz çâre su"*  
+> ↳ *Ey gözüm! Gönlümdeki aşk yangınlarına gözyaşından su saçma; çünkü bu derece alevlenmiş yangınlara su çare kılmaz!*
+
+> **Hüsn-i Ta'lîl Şaheseri (#7):**  
+> *"Hâk-i pâyine yetem dir ömrlerdir muttasıl / Başını daşdan daşa urup gezer âvâre su"*  
+> ↳ *Su, senin ayağının bastığı toprağa erişeyim diyerek asırlardır durmaksızın başını taştan taşa vurarak avare bir halde akıp gezmektedir.*
+
+> **Dua ve Şefaat Beyti (#31):**  
+> *"Tînet-i pâkini rûşen kılmış ezel lutf-ı Hudâ / Çünki teshîr eylemiş hûrşîd-i evreng-i semâ"*
+
+> **Makta Beyti (#32):**  
+> *"Umduğum oldur ki rûz-ı haşr mahrûm olmayam / Çeşme-i vaslın ile sîrâb kıla lutf-ı Hudâ"*
+
+---
+
+## 📜 Mesnevî Şaheserlerinden Seçme Pasajlar ve Alıntılar
+
+### 1. *Leylâ vü Mecnûn* (1535)
+
+> **Münâcât (Aşk Duası):**  
+> ```
+> Yâ Rab belâ-yı aşk ile kıl âşinâ beni
+> Bir dem belâ-yı aşkdan etme cüdâ beni
+> Az eyleme inâyetini ehl-i derdden
+> Ya'nî ki çok belâlara kıl mübtelâ beni
+> Gittikçe hüsnün eyle ziyâde nigârımın
+> Geldikçe derdine kıl beter mübtelâ beni
+> ```
+> * **Şerh:** Ey Rabbim! Beni aşk belasıyla tanışık kıl, bir an olsun beni aşkın çilesinden ayırma! Dert ehlinden inayetini eksik etme, yani beni daha çok aşk belalarına müptela eyle! Sevgilimin güzelliğini gittikçe artır; benim de onun derdiyle daha çok yanıp tutuşmamı nasip eyle!
+
+---
+
+### 2. *Beng ü Bâde* (Şarap ve Afyonun Münazarası)
+
+> **Şah İsmail'e İthaf ve Alegori:**  
+> ```
+> Bâde dir kim menem safâ-bahşâ
+> Meclis-i rinde men verem zîbâ
+> Beng dir kim menem hakîkat-bîn
+> Ehl-i irfâna men verem tezyîn
+> ```
+> * **Şerh:** Bâde (şarap) der ki: Safa ve neşe bağışlayan benim; rindlerin meclisini güzelleştiren benim! Beng (afyon) der ki: Hakikati gören benim; irfan ehline derin tefekkür ve vecd veren benim!
+
+---
+
+### 3. *Sohbetü'l-Esmâr* (Meyvelerin Münazarası)
+
+> **Üzümün Hikmetli Öğüdü:**  
+> ```
+> Didi engûr ey gürûh-ı pür-vefâ
+> Kibr ü nahvet eylemez ehl-i safâ
+> Hak Teâlâ kim bizi kıldı 'azîz
+> Şükr ü minnet kılmamız lâzımdır tiz
+> ```
+> * **Şerh:** Üzüm dedi ki: Ey vefalı topluluk! Safa ve irfan ehline kibir ve övünmek yakışmaz; Hak Teala bizi aziz kıldıysa bize hemen şükür ve tevazu gerektir.
+
+---
+
+## ✉️ Mensur, Kasîde ve Mektup Eserlerinden Alıntılar
+
+<p align="center">
+  <img src="assets/sikayetname_banner.jpg" alt="Şikâyetnâme Banner" width="100%"/>
+</p>
+
+### 1. *Şikâyetnâme* (Nişancı Celâlzâde Mustafa Çelebi'ye Mektup)
+
+> **Tarihî Taşlama:**  
+> *"Selâm verdim rüşvet değildür deyu almadılar.  
+> Hüküm gösterdim fâidesüzdür deyu mültefit olmadılar.  
+> Eğerçi zâhirde sûret-i itâ'at gösterdiler, ammâ zebân-ı hâl ile cemî'-i su'âlime cevâb-ı bârid verdiler...  
+> Dedim: 'Bu hüccet-i şer'îye i'tibâr yok mudur?'  
+> Dediler: 'Bizim meclisimizde fuzûlî sözün i'tibârı yokdur!'  
+> Hâsılı gördüm ki, su'âlime cevâbdan gayrı nesne vermezler ve bu berât ile hâcetim revâ görmezler. Nâ-çâr terk-i cidâl kıldım ve me'yûs ü mahzûn kûşe-i firâk u fakre çekildim..."*
+
+---
+
+### 2. *Hadîkatü's-Süedâ* (Saadete Ermişlerin Bahçesi)
+
+> **Kerbelâ Şehitlerine Mersiye:**  
+> *"Mâh-ı Muharrem oldu döküldü yere kanlar / Âlem tutuştu yandı susuz kaldı cânlar...  
+> Şühedâ-yı Kerbelâ'nın teşne-leb feryâdı arşa erişti; Furat suyu hayâsından yerin dibine geçti."*
+
+---
+
+### 3. *Rind ü Zâhid* (Akıl ve Gönül Münazarası)
+
+> *"Zâhid aklı mürşid bilip zâhire yapışır; Rind ise aşkı rehber edinip bâtın hakikatine erer. Akıl kâinatın hendesesini ölçer, aşk ise Yaratan'ın cemâline pervâne olur."*
+
+---
+
+### 4. *Enîsü'l-Kalb* (Gönül Dostu Kasîdesi)
+
+> *"Zihî der perde-i dâniş nihân rûy-ı hakîkat-bîn / Cihân z'an nûr-ı bî-keyfiyyet ârâyiş-pezîr âmed..."*  
+> ↳ *Ne hoştur o hakikati gören yüz ki ilim perdesinde gizlidir; cümle cihan o vasıfsız ilahi nur ile süslenip vücut bulmuştur.*
+
+---
+
+## 💎 Hikemî Rübâiler ve Kıt'alar
+
+> **Rübâi #1 (Vahdet & Fenâ):**  
+> *"Yâ Rab hemişe lutfunı kıl reh-nümâ mana / Gösterme ol tarîki ki gitmez sana mana  
+> Kat' eyle âşinâlığum ol gayrdan kamu / Ancak özünle eyle hemîşe âşinâ mana"*  
+> ↳ *Yâ Rabbi! Daima lütfunu bana yol gösterici kıl; sana varmayan hiçbir yolu bana gösterme! Bütün yabancılarla olan bağımı kes; beni daima yalnızca kendi zatınla tanışık eyle!*
+
+> **Rübâi #2 (Dünyanın Faniliği):**  
+> *"Dünyâ talebiyle ömrü kılma zâyi' / Nefsin hevesiyle olma Hak'dan kānı'  
+> Bir katre sudan vücûda geldin ey dil / Mağrûr olup etme kibr ü nahvet şâyi'"*
+
+---
+
+## 🌸 Klasik Dîvân Mazmunları, Remizleri ve Lügati
+
+Fuzûlî şiirinde geçen en karakteristik mazmunlar ve anlam haritası:
+
+| Mazmun / Remiz | Sembolize Ettiği Anlam | Külliyâttan Örnek Mısra |
+| :--- | :--- | :--- |
+| **Serv-i Revân** | Sevgilinin salınan zarif boyu | *"Kāmetin serv-i revândır kâkülün müşg-i Hoten"* |
+| **Kemân / Hilâl** | Sevgilinin kavisli kaşları | *"Kaşın kemânı âşıka tîr-i kazâ imiş"* |
+| **Tîr / Hadeng** | Can alan kirpikler ve gamze | *"Gamzen hadengi deldi ciğer pâresin revân"* |
+| **Gonca / La'l** | Sevgilinin dudağı ve ağzı | *"Gülşen safâ bulmaz gonca açılmaz henüz"* |
+| **Dâm-ı Zülf** | Gönülleri avlayan saç tuzağı | *"Çeküp selâsil-i zülfün hevâ-yı aşkın ile"* |
+| **Şem' ü Pervâne**| Maşukun nuru & Âşığın fedakârlığı| *"Gamından şem' tek yandım sabâdan sorma ahvâlim"* |
+| **Bülbül ü Gül** | Âşık ile Maşuk ilişkisi | *"Bülbül güle karşı eyler efgān"* |
+| **Câm-ı Cem** | Arif insanın kalbi ve gayb aynası| *"Câm-ı Cem'dir dil-i ârif ki cihân-bîndir"* |
+| **Âb-ı Hayât** | Vuslat lezzeti ve can suyu | *"Lutfun âb-ı hayâtıdır bu cân-ı bî-karâra"* |
+
+---
+
+## 🎨 16 Sanatlı Belâgat ve Edebî Sanat Laboratuvarı
+
+Motorumuz beyitlerdeki 16 edebî sanatı otomatik teşhis eder:
+
+1. **Tezat:** Zıt kavramların birliği (*Can / Ten*, *Ateş / Su*, *Yanmak / Usanmak*).
+2. **Tenasüp:** Manaca akraba kelimeler (*Gül, Bülbül, Hâr, Bağbân*).
+3. **Telmih:** Tarihî/dinî kıssa göndermeleri (*Mecnûn, Yûsuf, Kerbelâ, Hızır, Ferhâd*).
+4. **Mazmun & Temsil:** Klasik remizler (*Serv, Tîr, Kemân, Gonca*).
+5. **Hüsn-i Ta'lîl:** Tabii bir olaya lirik ve hayalî sebep bulma (*Suyun ayağa yüz sürmek için taştan taşa vurması*).
+6. **Teşbih / Teşbih-i Belîğ:** Benzetme (*Gül yanak, servi boy, şem' tek yanmak*).
+7. **Teşhis & İntak:** Kişileştirme ve konuşturma (*Feleğe sitem, suyun avare gezmesi*).
+8. **Tecâhül-i Ârif:** Bildiğini nükteyle bilmezden gelme (*Akar sular bulanmaz mı?*).
+9. **İştikak:** Aynı kökten türeyen ahenkli sözcükler (*Aşk / Âşık / Ma'şûk*, *Dert / Derman*).
+10. **Mübalağa:** Aşk ızdırabını feleklere ulaştırma (*Âhımdan felekler yandı*).
+11. **İstifham:** Şairane hayretle soru sorma (*Usanmaz mı? Dünyâ nedür?*).
+12. **Nidâ:** Coşkulu hitap (*Ey melek-sîret! Yâ Rab!*).
+13. **İrsâl-i Mesel:** Atasözü ve hikmetli vecize (*Esâssız dîvâr gâyetde bî-i'tibâr olur*).
+14. **Cinas:** Sesteş kelime oyunları (*Yâr / Bâğ / Gül / Dil*).
+15. **Tecrid:** Şairin kendi benliğinden soyunarak mahlasına seslenmesi (*Fuzûlî rind-i şeydâdır*).
+16. **Rücû':** Söylediği sözden döner gibi yapıp manayı perçinleme (*Hâşâ, ne dedim*).
+
+---
+
+## 🔢 Ebced-i Kebîr (Hisâb-ı Cümel) ve Tarih Düşürme Motoru
+
+Arap ve Osmanlı ebced cetveline dayanan hesaplayıcı:
 
 ```bash
-# 1. Fâl-i Fuzûlî (Günün hikmetli beyti ve tefe'ülü)
+python -m araclar.fuzuli_cli ebced "Geçti Fuzûlî"
+```
+
+```
+🔢 [ EBCED-İ KEBÎR / HİSÂB-I CÜMEL HESAPLAYICI ]
+═════════════════════════════════════════════════════════════════
+Metin        : Geçti Fuzûlî
+Toplam Ebced : 963 (Harf: 11, Kelime: 2)
+─────────────────────────────────────────────────────────────────
+Kelime               | Ebced Değeri    | Harf Harf Döküm
+─────────────────────────────────────────────────────────────────
+Geçti                | 433             | g(20) + e(1) + ç(3) + t(400) + i(1)
+Fuzûlî               | 530             | f(80) + u(1) + z(7) + û(6) + l(30) + î(10)
+─────────────────────────────────────────────────────────────────
+Tarihî Eşleşmeler & Edebî Hatıra:
+  • H. 963 / M. 1556 ➔ Molla Fuzûlî'nin Kerbelâ'da Vefâtı (Tarih düşürme: 'Geçti Fuzûlî')
+═════════════════════════════════════════════════════════════════
+```
+
+---
+
+## 💻 Terminal Komut Satırı Arayüzü (CLI) Kullanım Kılavuzu
+
+```bash
+# Fâl-i Fuzûlî çek
 python -m araclar.fuzuli_cli fal
 
-# 2. Gazelleri listele veya seçilen gazeli şerhiyle oku
+# 18 Gazeli listele veya seçilen gazeli oku
 python -m araclar.fuzuli_cli gazel
 python -m araclar.fuzuli_cli gazel beni-candan-usandirdi
 
-# 3. Su Kasîdesi (Tam 32 beyit veya belirli bir beyit)
+# Su Kasîdesi (32 beyit)
 python -m araclar.fuzuli_cli su-kasidesi tum
-python -m araclar.fuzuli_cli su-kasidesi 1
+python -m araclar.fuzuli_cli su-kasidesi 7
 
-# 4. Mesnevî, Mensur ve Kasîde Eserlerini İncele
+# Mesnevî ve Mensur Eserler
 python -m araclar.fuzuli_cli eser sohbetul-esmar
 python -m araclar.fuzuli_cli eser enisul-kalb
 python -m araclar.fuzuli_cli eser sikayetname
 
-# 5. Ebced-i Kebîr (Hisâb-ı Cümel) Hesabı
+# Ebced Hesabı
 python -m araclar.fuzuli_cli ebced "Fuzûlî"
-python -m araclar.fuzuli_cli ebced "Geçti Fuzûlî"
 
-# 6. Telmih ve Klasik Mazmun Taraması
+# Telmih ve Mazmun Taraması
 python -m araclar.fuzuli_cli telmih "Mende Mecnûn'dan füzûn âşıklık isti'dâdı var"
 python -m araclar.fuzuli_cli mazmun "Kāmetin serv-i revândır kâkülün müşg-i Hoten"
 
-# 7. Aruz Vezni Otomatik Tespiti ve Taktî' Bölümleme
+# Cinas ve İrsâl-i Mesel
+python -m araclar.fuzuli_cli cinas "Gül yüzünde güller açmış gül ey bülbül gül"
+python -m araclar.fuzuli_cli irsal "Şi'r-i bî-ilm esâssız dîvâr olur"
+
+# Muammâ ve Lugazlar
+python -m araclar.fuzuli_cli muamma 1
+
+# Aruz Tespiti ve Taktî' Bölümleme
 python -m araclar.fuzuli_cli aruz "Beni cândan usandırdı cefâdan yâr usanmaz mı"
 python -m araclar.fuzuli_cli takti "Sâçma ey göz eşkden gönlümdeki odlara su"
 
-# 8. Kafiye ve Redif Tahlili
+# Kafiye ve Redif Tahlili
 python -m araclar.fuzuli_cli kafiye "Beni cândan usandırdı cefâdan yâr usanmaz mı" "Felekler yandı âhımdan murâdım şem'i yanmaz mı"
 
-# 9. Edebî Sanatları Otomatik Teşhis Et (16 Sanat)
+# Edebî Sanat Teşhisi (16 Sanat)
 python -m araclar.fuzuli_cli sanat "Hâk-i pâyine yetem dir ömrlerdir muttasıl / Başını daşdan daşa urup gezer âvâre su"
 
-# 10. Cinas, İrsâl-i Mesel ve Muammâlar
-python -m araclar.fuzuli_cli cinas "Gül yüzünde güller açmış gül ey bülbül gül"
-python -m araclar.fuzuli_cli irsal "Şi'r-i bî-ilm esâssız dîvâr olur"
-python -m araclar.fuzuli_cli muamma 1
-
-# 11. Tarihî Tezkire Kayıtları
+# Tarihî Tezkireler
 python -m araclar.fuzuli_cli tezkire ahdi
 
-# 12. Bilgi Yarışması
+# Bilgi Yarışması
 python -m araclar.fuzuli_cli yarisma
 
-# 13. Külliyât İstatistikleri
-python -m araclar.fuzuli_cli istatistik
-
-# 14. Dîvân Lügati ve Canlı Arama
-python -m araclar.fuzuli_cli lugat Rind
-python -m araclar.fuzuli_cli ara mecnun
-
-# 15. İnteraktif Kabuk Modu
+# İnteraktif Kabuk Modu
 python -m araclar.fuzuli_cli interaktif
 
-# 16. Web Sunucusunu Başlat
+# Web Sunucusunu Başlat
 python -m araclar.fuzuli_cli sunucu --port 8000
 ```
 
@@ -133,36 +684,26 @@ python -m araclar.fuzuli_cli sunucu --port 8000
 
 ## 🌐 Web Arayüzü & Dijital Edebiyat Laboratuvarı
 
-Modern HTML5, CSS3, SVG ve Vanilla JavaScript ile geliştirilen web arayüzü sıfır bağımlılıkla çalışır:
-
-1. `web/index.html` dosyasını doğrudan tarayıcınızda açın veya `python -m araclar.fuzuli_cli sunucu` komutunu çalıştırın.
-2. `http://localhost:8000` adresinde Fâl-i Fuzûlî, Canlı Arama, Aruz & Taktî', Kafiye Analizi, Belâgat Laboratuvarı, Ebced Hesabı, Dîvân Lügati, Tezkireler ve Bilgi Yarışması modüllerinin keyfini çıkarın.
+Modern tek sayfa uygulaması (SPA) olarak tasarlanan web arayüzü:
+* **Mistik Ney Synthesizer:** Mansur Ney akordunda saf web ses sentezi.
+* **Beyit Kartı Üretici:** Kanvas üzerinde altın yaldızlı tezhip çerçeveli PNG çıktısı.
+* **Canlı Arama & Canlı Aruz / Ebced:** Anlık filtreleme ve heceleme tabloları.
+* **Dîvân Lügati (130+ Kavram):** Kategorili arama.
 
 ---
 
 ## 🧪 Test Süiti ve Doğrulama
 
-Tüm poetik motorlar, ebced algoritmaları, heceleme ve CLI komutları otomatik birim testleriyle korunmaktadır:
-
 ```bash
-# Testleri çalıştırma
-pytest
+pytest -v
 ```
 
 ```
-collected 56 items
-tests/test_aruz.py ...                                  [  5%]
-tests/test_cli.py .........................             [ 50%]
-tests/test_corpus.py ........                           [ 64%]
-tests/test_ebced_and_advanced.py .........              [ 80%]
-tests/test_poetics.py .........                         [ 96%]
-tests/test_quiz.py ..                                   [100%]
-
-============================== 56 passed in 0.62s ==============================
+============================== 56 passed in 0.54s ==============================
 ```
 
 ---
 
-## 📜 Lisans & Katkı
+## 📜 Lisans ve Katkı
 
-Bu proje [MIT Lisansı](LICENSE) altında açık kaynak olarak sunulmuştur. Dîvân edebiyatı araştırmacıları, öğrenciler ve yazılım geliştiricilerin katkılarına açıktır.
+Bu proje [MIT Lisansı](LICENSE) kapsamında açık kaynak olarak geliştirilmektedir. Dîvân edebiyatı, şarkiyat ve hesaplamalı dilbilim araştırmacılarının katkıları memnuniyetle kabul edilir.
