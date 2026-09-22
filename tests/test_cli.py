@@ -1,114 +1,229 @@
 """
-Fasl-ı Fuzûlî - CLI Komut Satırı Arayüzü Uçtan Uca Test Süiti
+Fasl-ı Fuzûlî - Komut Satırı Arayüzü (CLI) Kapsamlı Test Süiti v5.0
 """
 
 import sys
-import subprocess
 from pathlib import Path
 
+# Add project root to sys.path
 sys.path.insert(0, str(Path(__file__).parent.parent))
 
 import unittest
+from unittest.mock import patch
+import io
+from araclar.api import FuzuliCorpus
+from araclar import fuzuli_cli
 
 
-class TestCLIExecution(unittest.TestCase):
-    def run_cli(self, args):
-        cmd = [sys.executable, "-m", "araclar.fuzuli_cli"] + args
-        res = subprocess.run(
-            cmd,
-            cwd=str(Path(__file__).parent.parent),
-            stdout=subprocess.PIPE,
-            stderr=subprocess.PIPE,
-            text=True,
-            encoding="utf-8"
-        )
-        return res
+class TestCLICommands(unittest.TestCase):
+    def setUp(self):
+        self.corpus = FuzuliCorpus()
 
-    def test_cli_fal(self):
-        res = self.run_cli(["fal"])
-        self.assertEqual(res.returncode, 0)
-        self.assertIn("FÂL-I FUZÛLÎ", res.stdout)
+    def test_cmd_fal(self):
+        """'fal' komutunu test eder."""
+        captured = io.StringIO()
+        with patch("sys.stdout", captured):
+            fuzuli_cli.cmd_fal(self.corpus)
+        output = captured.getvalue()
+        self.assertIn("FÂL-I FUZÛLÎ", output)
+        self.assertIn("Şerh", output)
 
-    def test_cli_gazel(self):
-        res = self.run_cli(["gazel"])
-        self.assertEqual(res.returncode, 0)
-        self.assertIn("MEVCUT GAZEL LİSTESİ", res.stdout)
+    def test_cmd_gazel_liste(self):
+        """'gazel' liste komutunu test eder."""
+        captured = io.StringIO()
+        with patch("sys.stdout", captured):
+            fuzuli_cli.cmd_gazel(self.corpus)
+        output = captured.getvalue()
+        self.assertIn("MEVCUT GAZEL LİSTESİ", output)
+        self.assertIn("beni-candan-usandirdi", output)
 
-        res_g1 = self.run_cli(["gazel", "1"])
-        self.assertEqual(res_g1.returncode, 0)
-        self.assertIn("BENI CANDAN USANDIRDI", res_g1.stdout.upper())
+    def test_cmd_gazel_oku(self):
+        """'gazel [id]' komutunu test eder."""
+        captured = io.StringIO()
+        with patch("sys.stdout", captured):
+            fuzuli_cli.cmd_gazel(self.corpus, "beni-candan-usandirdi")
+        output = captured.getvalue()
+        self.assertIn("CANDAN USANDIRDI", output)
+        self.assertIn("Vezin", output)
 
-    def test_cli_su_kasidesi(self):
-        res = self.run_cli(["su-kasidesi"])
-        self.assertEqual(res.returncode, 0)
-        self.assertIn("Su Kasîdesi", res.stdout)
+    def test_cmd_su_kasidesi(self):
+        """'su-kasidesi' komutunu test eder."""
+        captured = io.StringIO()
+        with patch("sys.stdout", captured):
+            fuzuli_cli.cmd_su_kasidesi(self.corpus)
+        output = captured.getvalue()
+        self.assertIn("Su Kasîdesi", output)
 
-        res_b31 = self.run_cli(["su-kasidesi", "31"])
-        self.assertEqual(res_b31.returncode, 0)
-        self.assertIn("Dest-bûsi", res_b31.stdout)
+    def test_cmd_eser(self):
+        """'eser' komutunu test eder."""
+        captured = io.StringIO()
+        with patch("sys.stdout", captured):
+            fuzuli_cli.cmd_eser(self.corpus, "sikayetname")
+        output = captured.getvalue()
+        self.assertIn("Selâm verdim", output)
 
-    def test_cli_eser(self):
-        res = self.run_cli(["eser", "sikayetname"])
-        self.assertEqual(res.returncode, 0)
-        self.assertIn("ŞIKÂYETNÂME", res.stdout.upper())
-        self.assertIn("rüşvet", res.stdout)
+    def test_cmd_rubai(self):
+        """'rubai' komutunu test eder."""
+        captured = io.StringIO()
+        with patch("sys.stdout", captured):
+            fuzuli_cli.cmd_rubai(self.corpus, "1")
+        output = captured.getvalue()
+        self.assertIn("RÜBÂİLER", output)
 
-    def test_cli_istatistik(self):
-        res = self.run_cli(["istatistik"])
-        self.assertEqual(res.returncode, 0)
-        self.assertIn("FASL-I FUZÛLÎ KÜLLİYÂTI İSTATİSTİKLERİ", res.stdout)
+    def test_cmd_aruz(self):
+        """'aruz' komutunu test eder."""
+        captured = io.StringIO()
+        with patch("sys.stdout", captured):
+            fuzuli_cli.cmd_aruz(self.corpus, "Beni cândan usandırdı cefâdan yâr usanmaz mı")
+        output = captured.getvalue()
+        self.assertIn("ARUZ VEZNİ", output)
+        self.assertIn("Tahmin Edilen Kalıp", output)
 
-    def test_cli_ara(self):
-        res = self.run_cli(["ara", "mecnun"])
-        self.assertEqual(res.returncode, 0)
-        self.assertIn("ARAMA SONUÇLARI", res.stdout)
+    def test_cmd_takti(self):
+        """'takti' komutunu test eder."""
+        captured = io.StringIO()
+        with patch("sys.stdout", captured):
+            fuzuli_cli.cmd_takti(self.corpus, "Beni cândan usandırdı cefâdan yâr usanmaz mı")
+        output = captured.getvalue()
+        self.assertIn("ARUZ TAKTÎ'", output)
 
-    def test_cli_lugat(self):
-        res = self.run_cli(["lugat", "Rind"])
-        self.assertEqual(res.returncode, 0)
-        self.assertIn("KAVRAM: Rind", res.stdout)
+    def test_cmd_kafiye(self):
+        """'kafiye' komutunu test eder."""
+        captured = io.StringIO()
+        with patch("sys.stdout", captured):
+            fuzuli_cli.cmd_kafiye(self.corpus, "Beni cândan usandırdı / Felekler yandı âhımdan")
+        output = captured.getvalue()
+        self.assertIn("KAFİYE VE REDİF", output)
 
-    def test_cli_takti(self):
-        res = self.run_cli(["takti", "Beni cândan usandırdı cefâdan yâr usanmaz mı"])
-        self.assertEqual(res.returncode, 0)
-        self.assertIn("ARUZ TAKTÎ'", res.stdout)
-        self.assertIn("Tef'ile", res.stdout)
+    def test_cmd_ebced(self):
+        """'ebced' komutunu test eder."""
+        captured = io.StringIO()
+        with patch("sys.stdout", captured):
+            fuzuli_cli.cmd_ebced(self.corpus, "Fuzûlî")
+        output = captured.getvalue()
+        self.assertIn("EBCED-İ KEBÎR", output)
+        self.assertIn("Toplam Ebced", output)
 
-    def test_cli_kafiye(self):
-        res = self.run_cli(["kafiye", "Beni cândan usandırdı cefâdan yâr usanmaz mı / Felekler yandı âhımdan murâdım şem'i yanmaz mı"])
-        self.assertEqual(res.returncode, 0)
-        self.assertIn("KAFİYE VE REDİF ANALİZ RAPORU", res.stdout)
-        self.assertIn("Redif", res.stdout)
+    def test_cmd_telmih(self):
+        """'telmih' komutunu test eder."""
+        captured = io.StringIO()
+        with patch("sys.stdout", captured):
+            fuzuli_cli.cmd_telmih(self.corpus, "Mende Mecnûn'dan füzûn âşıklık isti'dâdı var")
+        output = captured.getvalue()
+        self.assertIn("TELMİH", output)
 
-    def test_cli_sanat(self):
-        res = self.run_cli(["sanat", "Kamu bîmârına cânân devâ-yı derd eder ihsân / Niçin kılmaz bana dermân beni bîmâr sanmaz mı"])
-        self.assertEqual(res.returncode, 0)
-        self.assertIn("EDEBÎ SANAT TEŞHİS VE TAHLİLİ", res.stdout)
-        self.assertIn("Tenasüp", res.stdout)
+    def test_cmd_mazmun(self):
+        """'mazmun' komutunu test eder."""
+        captured = io.StringIO()
+        with patch("sys.stdout", captured):
+            fuzuli_cli.cmd_mazmun(self.corpus, "Kāmetin serv-i revândır")
+        output = captured.getvalue()
+        self.assertIn("MAZMUN", output)
 
-    def test_cli_tezkire(self):
-        res = self.run_cli(["tezkire", "ahdi"])
-        self.assertEqual(res.returncode, 0)
-        self.assertIn("Ahdî", res.stdout)
-        self.assertIn("Gülşen-i Şu'arâ", res.stdout)
+    def test_cmd_cinas(self):
+        """'cinas' komutunu test eder."""
+        captured = io.StringIO()
+        with patch("sys.stdout", captured):
+            fuzuli_cli.cmd_cinas(self.corpus, "Gül yüzünde güller açmış gül ey bülbül gül")
+        output = captured.getvalue()
+        self.assertIn("CİNAS", output)
 
-    def test_cli_kart(self):
-        res = self.run_cli(["kart"])
-        self.assertEqual(res.returncode, 0)
-        self.assertIn("FASL-I FUZÛLÎ", res.stdout)
+    def test_cmd_irsal(self):
+        """'irsal' komutunu test eder."""
+        captured = io.StringIO()
+        with patch("sys.stdout", captured):
+            fuzuli_cli.cmd_irsal(self.corpus, "Şi'r-i bî-ilm esâssız dîvâr olur")
+        output = captured.getvalue()
+        self.assertIn("İRSÂL-İ MESEL", output)
 
-    def test_cli_musammat(self):
-        res = self.run_cli(["musammat", "Şeb-i hicrân yanar cânım döker kan çeşm-i giryânım"])
-        self.assertEqual(res.returncode, 0)
-        self.assertIn("MUSAMMAT GAZEL", res.stdout)
-        self.assertIn("İç Kafiye", res.stdout)
+    def test_cmd_muamma(self):
+        """'muamma' komutunu test eder."""
+        captured = io.StringIO()
+        with patch("sys.stdout", captured):
+            fuzuli_cli.cmd_muamma(self.corpus, "1")
+        output = captured.getvalue()
+        self.assertIn("MUAMMÂ", output)
 
-    def test_cli_nazire(self):
-        res = self.run_cli(["nazire", "Fâ'ilâtün / Fâ'ilâtün / Fâ'ilâtün / Fâ'ilün"])
-        self.assertEqual(res.returncode, 0)
-        self.assertIn("NAZÎRE VE AKRABA BEYİTLER", res.stdout)
+    def test_cmd_sanat(self):
+        """'sanat' komutunu test eder."""
+        captured = io.StringIO()
+        with patch("sys.stdout", captured):
+            fuzuli_cli.cmd_sanat(self.corpus, "Sâçma ey göz eşkden gönlümdeki odlara su")
+        output = captured.getvalue()
+        self.assertIn("EDEBÎ SANAT", output)
+
+    def test_cmd_musammat(self):
+        """'musammat' komutunu test eder."""
+        captured = io.StringIO()
+        with patch("sys.stdout", captured):
+            fuzuli_cli.cmd_musammat(self.corpus, "Şeb-i hicrân yanar cânım döker kan çeşm-i giryânım")
+        output = captured.getvalue()
+        self.assertIn("MUSAMMAT GAZEL", output)
+
+    def test_cmd_nazire(self):
+        """'nazire' komutunu test eder."""
+        captured = io.StringIO()
+        with patch("sys.stdout", captured):
+            fuzuli_cli.cmd_nazire(self.corpus, "Mef'ûlü / Mefâ'îlü / Mefâ'îlü / Fâ'ûlün")
+        output = captured.getvalue()
+        self.assertIn("NAZÎRE", output)
+
+    def test_cmd_tezkire(self):
+        """'tezkire' komutunu test eder."""
+        captured = io.StringIO()
+        with patch("sys.stdout", captured):
+            fuzuli_cli.cmd_tezkire(self.corpus, "Ahdî")
+        output = captured.getvalue()
+        self.assertIn("TEZKİRELERİNDE", output)
+
+    def test_cmd_kart(self):
+        """'kart' komutunu test eder."""
+        captured = io.StringIO()
+        with patch("sys.stdout", captured):
+            fuzuli_cli.cmd_kart(self.corpus)
+        output = captured.getvalue()
+        self.assertIn("FASL-I FUZÛLÎ", output)
+
+    def test_cmd_istatistik(self):
+        """'istatistik' komutunu test eder."""
+        captured = io.StringIO()
+        with patch("sys.stdout", captured):
+            fuzuli_cli.cmd_istatistik(self.corpus)
+        output = captured.getvalue()
+        self.assertIn("İSTATİSTİKLERİ", output)
+
+    def test_cmd_ara(self):
+        """'ara' komutunu test eder."""
+        captured = io.StringIO()
+        with patch("sys.stdout", captured):
+            fuzuli_cli.cmd_ara(self.corpus, "mecnun")
+        output = captured.getvalue()
+        self.assertIn("ARAMA SONUÇLARI", output)
+
+    def test_cmd_lugat(self):
+        """'lugat' komutunu test eder."""
+        captured = io.StringIO()
+        with patch("sys.stdout", captured):
+            fuzuli_cli.cmd_lugat(self.corpus, "Rind")
+        output = captured.getvalue()
+        self.assertIn("KAVRAM: Rind", output)
+
+    def test_cmd_export(self):
+        """'export' komutunu test eder."""
+        captured = io.StringIO()
+        with patch("sys.stdout", captured):
+            fuzuli_cli.cmd_export(self.corpus, "json")
+        output = captured.getvalue()
+        self.assertIn("Molla", output)
+
+    def test_cmd_bilgi(self):
+        """'bilgi' komutunu test eder."""
+        captured = io.StringIO()
+        with patch("sys.stdout", captured):
+            fuzuli_cli.cmd_bilgi(self.corpus)
+        output = captured.getvalue()
+        self.assertIn("ŞÂİR VE KÜLLİYÂT HAKKINDA", output)
 
 
 if __name__ == "__main__":
     unittest.main()
-

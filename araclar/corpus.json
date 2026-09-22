@@ -758,6 +758,172 @@
           ]
         }
       ]
+    },
+    {
+      "id": "tutustu-gam-oduna",
+      "baslik": "Tutuştu Gam Oduna Şâd Gördüğün Gönlüm",
+      "vezin": "Mef'ûlü / Mefâ'îlü / Mefâ'îlü / Fâ'ûlün",
+      "redif": "...gönlüm",
+      "tema": "Aşk Ateşi, Esaret, Gam, Tahassür",
+      "beyitler": [
+        {
+          "no": 1,
+          "turkce": "Tutuşdu gam odına şâd gördügün gönlüm / Mukayyed oldı ol âzâd gördügün gönlüm",
+          "sadelesmis": "Bir zamanlar şen ve neşeli gördüğün o gönlüm şimdi gam ateşiyle tutuşup yandı; hür ve başına buyruk bildiğin gönül şimdi aşk zincirine vuruldu.",
+          "sanatlar": [
+            "Tezat",
+            "Tenasüp",
+            "İştikak"
+          ]
+        },
+        {
+          "no": 2,
+          "turkce": "Diyâr-ı hicrde bî-mûnis ü bî-hemdem ü yâver / Gam ile kûşe-i gamda helâk gördügün gönlüm",
+          "sadelesmis": "Ayrılık diyarında yapayalnız, dertsiz ve dostsuz kalan; bir zamanlar maşukla şad gördüğün o gönlüm şimdi hüzün köşesinde eriyip helak oldu.",
+          "sanatlar": [
+            "Tenasüp",
+            "Mübalağa"
+          ]
+        },
+        {
+          "no": 3,
+          "turkce": "Çeküp selâsil-i zülfün hevâ-yı aşkın ile / Cünûn sahrâsına düşdi harâb gördügün gönlüm",
+          "sadelesmis": "Saçlarının zincirlerine aşk hevesiyle vurulan o gönlüm, çılgınlık sahrasına düşüp Mecnûn gibi harab oldu.",
+          "sanatlar": [
+            "Teşbih-i Belîğ",
+            "Telmih",
+            "Tenasüp"
+          ]
+        },
+        {
+          "no": 4,
+          "turkce": "Fuzûlî eyledi teshîr mülk-i hüsnünü yâr / O şâh-ı mülk-i vefâya esîr gördügün gönlüm",
+          "sadelesmis": "Ey Fuzûlî! Sevgili güzellik ülkesini fethetti; bir zamanlar gururlu olan gönlüm o vefa mülkünün padişahına bende ve esir oldu.",
+          "sanatlar": [
+            "Tecrid",
+            "Tenasüp",
+            "Tezat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gonulde-bin-bela-vu-derd",
+      "baslik": "Gönülde Bin Belâ vü Derd ü Gam Var Bilmiş Ol Ey Yâr",
+      "vezin": "Fâ'ilâtün / Fâ'ilâtün / Fâ'ilâtün / Fâ'ilün",
+      "redif": "...ey yâr / ...bilmiş ol",
+      "tema": "Aşk Çilesi, Teslimiyet, İrfan",
+      "beyitler": [
+        {
+          "no": 1,
+          "turkce": "Gönülde bin belâ vü derd ü mihnet var bilmiş ol / Bu aşk yolunda cân terki sa'âdet var bilmiş ol",
+          "sadelesmis": "Ey sevgili, bilmiş ol ki bu gönülde bin türlü cefa, dert ve mihnet vardır; bu aşk yolunda candan vazgeçmek en büyük saadettir, iyi bil!",
+          "sanatlar": [
+            "Tenasüp",
+            "İrsâl-i Mesel",
+            "Hikmet"
+          ]
+        },
+        {
+          "no": 2,
+          "turkce": "Cefâ-yı yâr ile sabr etmeyen âşık değil hergiz / Belâ bezminde rindâna ganîmet var bilmiş ol",
+          "sadelesmis": "Sevgilinin cefasına sabretmeyen kimse asla gerçek aşık değildir; bela meclisinde rindler için feyiz ve manevi kazanç vardır.",
+          "sanatlar": [
+            "Tezat",
+            "Hikmet",
+            "Tenasüp"
+          ]
+        },
+        {
+          "no": 3,
+          "turkce": "Fuzûlî sabr kıl kim derd-i aşka çâre bulunmaz / Bu derdin her devâsında melâmet var bilmiş ol",
+          "sadelesmis": "Ey Fuzûlî! Sabret, çünkü aşk derdine tabipten derman bulunmaz; bu derdin çaresine kalkışmakta dahi kınanma ve melamet vardır.",
+          "sanatlar": [
+            "Tecrid",
+            "Tezat",
+            "İştikak"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ey-melek-siret",
+      "baslik": "Ey Melek-Sîret Melek Zâtında Hayrândır Seni",
+      "vezin": "Fâ'ilâtün / Fâ'ilâtün / Fâ'ilâtün / Fâ'ilün",
+      "redif": "...seni",
+      "tema": "Kutsî Güzellik, Hayret, Medhiye",
+      "beyitler": [
+        {
+          "no": 1,
+          "turkce": "Ey melek-sîret melek zâtında hayrândır seni / Âdemî sûretde görgeç hûr u rıdvândır seni",
+          "sadelesmis": "Ey melek huylu güzel! Melekler senin nurani zatına hayrandır; seni insan kılığında görenler cennet hûrileri ve Rıdvan sanır.",
+          "sanatlar": [
+            "Nidâ",
+            "Teşbih-i Belîğ",
+            "Tenasüp",
+            "Telmih"
+          ]
+        },
+        {
+          "no": 2,
+          "turkce": "Kāmetin serv-i revândır kâkülün müşg-i Hoten / Gülşen-i hüsn içre cânlar mest-i cânândır seni",
+          "sadelesmis": "Boyun salınan servi, saçların Hoten miskidir; güzellik bahçesinde canlar sana vurulmuş ve mest olmuştur.",
+          "sanatlar": [
+            "Teşbih-i Belîğ",
+            "Tenasüp",
+            "Mazmun"
+          ]
+        },
+        {
+          "no": 3,
+          "turkce": "Kıl Fuzûlî tek fedâ cân yoluna ey meh-likā / Kim cihânda vasl-ı Hak sırrında seyrândır seni",
+          "sadelesmis": "Ey ay yüzlü sevgili! Fuzûlî gibi canını senin yoluna feda etsin; çünkü seni temaşa etmek âlemde Hakk'a vuslat sırrını seyretmektir.",
+          "sanatlar": [
+            "Tecrid",
+            "Teşbih",
+            "Tasavvuf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zulf-i-siyehkarina",
+      "baslik": "Zülf-i Siyehkârına Dil Mübtelâ İmiş",
+      "vezin": "Mef'ûlü / Fâ'ilâtü / Mefâ'îlü / Fâ'ilün",
+      "redif": "...imiş",
+      "tema": "Güzellik Remizleri, Mazmunlar, Gönül Feryadı",
+      "beyitler": [
+        {
+          "no": 1,
+          "turkce": "Zülf-i siyehkârına dil mübtelâ imiş / Başında cânımın nice bin belâ imiş",
+          "sadelesmis": "Gönül meğer o kara saçların tuzağına tutulmuş; canımın başında meğer binlerce türlü bela ve sevda varmış.",
+          "sanatlar": [
+            "Tenasüp",
+            "Teşbih-i Belîğ",
+            "Mübalağa"
+          ]
+        },
+        {
+          "no": 2,
+          "turkce": "Gamzen hadengi deldi ciğer pâresin revân / Kaşın kemânı âşıka tîr-i kazâ imiş",
+          "sadelesmis": "Gamze okun ciğer paremi hemen delip geçti; kaşının kemanı aşığa sanki kaza ve kader oku fırlatan bir yay imiş.",
+          "sanatlar": [
+            "Teşbih-i Belîğ",
+            "Tenasüp",
+            "Mazmun"
+          ]
+        },
+        {
+          "no": 3,
+          "turkce": "Derd-i Fuzûlî'ye kaza derman buyurmadı / Sabr eylemek bu dert ile zevk u safâ imiş",
+          "sadelesmis": "Kader Fuzûlî'nin derdine derman buyurmadı; meğer bu aşk derdiyle sabredip yaşamak en büyük zevk ve safa imiş.",
+          "sanatlar": [
+            "Tecrid",
+            "Tezat",
+            "Hikmet"
+          ]
+        }
+      ]
     }
   ],
   "su_kasidesi": {
@@ -1086,6 +1252,26 @@
           "anlam": "Şarap der ki: Gönlün safası benim; bütün âlemde hükmüm büyüleyicidir. Cemşîd'in kadehinden nişanı ben veririm, dertli kalplere ferahlık getiririm."
         }
       ]
+    },
+    {
+      "id": "sohbetul-esmar",
+      "baslik": "Sohbetü'l-Esmâr (Meyvelerin Münazarası)",
+      "dil": "Türkçe",
+      "vezin": "Fâ'ilâtün / Fâ'ilâtün / Fâ'ilün",
+      "toplam_beyit": 200,
+      "ozet": "Fuzûlî'nin alegorik ve mizahi bir üslupla kaleme aldığı, bahçedeki meyvelerin (elma, armut, nar, üzüm vb.) birbirleriyle övünme ve münazarasını anlatan sembolik ahlak ve tasavvuf mesnevisi.",
+      "pasajlar": [
+        {
+          "baslik": "Münazara Başlangıcı ve Bahçe Tasviri",
+          "metin": "Bir bahâr eyyâmı kim fasl-ı bahâr / Kıldı dünyâyı behişt-âsâ nigâr\nCümle meyveler dizilüp saf-be-saf / Her biri bir vasf ile urdu lâf",
+          "anlam": "Dünyayı cennet gibi süsleyen bir ilkbahar mevsiminde; bütün meyveler saf saf dizilip her biri kendi üstün vasfıyla övünmeye başladı."
+        },
+        {
+          "baslik": "Üzüm ve Narın Hikmetli Cevabı",
+          "metin": "Didi engûr ey gürûh-ı pür-vefâ / Kibr ü nahvet eylemez ehl-i safâ\nHak Teâlâ kim bizi kıldı 'azîz / Şükr ü minnet kılmamız lâzımdır tiz",
+          "anlam": "Üzüm dedi ki: Ey vefalı topluluk! Safa ve irfan ehline kibir ve gurur yakışmaz; Hak Teala bizi aziz kıldıysa bize hemen şükür ve tevazu gerektir."
+        }
+      ]
     }
   ],
   "mensur_eserler": [
@@ -1117,6 +1303,21 @@
       "tur": "Mensur Mukaddime / Poetika",
       "ozet": "Fuzûlî'nin şiir anlayışını, ilim ile şiir arasındaki zorunlu dengeyi ve mahlas seçiminin gerekçesini anlattığı manifesto.",
       "metin": "Şi'r-i bî-ilm esâssız dîvâr olur ve esâssız dîvâr gâyetde bî-i'tibâr olur... Mahlas seçiminde ise 'Fuzûlî' mahlasını seçtim; zira bu mahlas hem lüzumsuz/hadsiz manasına gelir tevazu gösterir, hem de fazilet ve ilim manasına gelen 'fazl' kökünden türer. Kimse bu mahlası gasbedemez!"
+    },
+    {
+      "id": "enisul-kalb",
+      "baslik": "Enîsü'l-Kalb (Gönül Dostu Kasidesi)",
+      "tur": "Farsça Kaside & Türkçe Şerh",
+      "vezin": "Mef'ûlü / Mefâ'îlü / Mefâ'îlü / Fe'ûlün",
+      "ozet": "Fuzûlî'nin Kânûnî Sultan Süleyman'a Bağdat fethinde takdim ettiği, Hâkânî ve Hüsrev-i Dihlevî tarzındaki 134 beyitlik felsefî, irfânî ve belîğ şaheser kasidesi.",
+      "metin": "Zihî der perde-i dâniş nihân rûy-ı hakîkat-bîn / Cihân z'an nûr-ı bî-keyfiyyet ârâyiş-pezîr âmed... (Ey irfan perdesinde gizlenen hakikat yüzü! Cihan o vasıfsız ilahi nur ile süslenip vücut buldu.)"
+    },
+    {
+      "id": "muammeyat",
+      "baslik": "Risâle-i Muammeyât (Muamma ve Lugaz Şerhleri)",
+      "tur": "Edebi ve Zihnî Sanatlar Risalesi",
+      "ozet": "Fuzûlî'nin ebced, tashif, kalb ve telmih kaideleriyle isim gizleme (muamma) ve bilmece (lugaz) sanatlarını açıkladığı Farsça ve Türkçe nazariyat eseri.",
+      "metin": "Muammâ bir genci pinhândır ki remiz ve belâgat anahtarıyla açılır; zihni biler, kelâmın bâtınî zevkine erdirir."
     }
   ],
   "rubailer_ve_kitalar": [
@@ -1229,13 +1430,13 @@
     "Kûy-ı Cânân": "Sevgilinin mahallesi, semti; tasavvufi manada Hakk'a vasıl olunan kurbiyet ve vuslat makamı.",
     "Çeşm-i Cadû": "Aşığın aklını başından alan büyüleyici ve sihirbaz göz; fitne koparan bakış.",
     "Leb-i La'l": "Kırmızı yakut gibi değerli ve can bağışlayan sevgili dudağı; İsa nefesi gibi dirilten lütuf.",
-    "Pîr-i Mugân": "Meyhaneci pir; hakikat yolunda müride irfan şarabı sunan kâmil mürşid.",
+    "Pîr-i Mugân": "Meyhane piri; tasavvufta müridi irşad eden, aşk şarabıyla manevi sarhoşluğa ve marifete ulaştıran kâmil mürşid.",
     "Hatt": "Sevgilinin yanağında yeni beliren ince ayva tüyleri; Kur'an ayetlerine, reyhan yazısına ve hüsnün kemaline teşbih edilir.",
     "Hâk-i Pây": "Ayağın toprağı; aşığın tevazu göstererek sevgilinin bastığı toprağa baş koyması, fenâ hâli.",
     "Şem' ü Pervâne": "Mum ve etrafında dönüp kendini ateşe atan kelebek; mutlak aşk uğrunda feda olmanın sembolü.",
     "Bâde-i Elest": "Elest bezminde (ruhlar meclisinde) Allah'a verilen kulluk sözünün sarhoşluğu ve ezelî aşk.",
     "Çark-ı Çep-gerdîş": "Tersine dönen kahpe felek; talihin aşığa ve erdemliye yüz vermeyip liyakatsizleri kayırması.",
-    "Câm-ı Cem": "Cemşid'in bütün dünyayı gösteren efsanevi kadehi; hakikati yansıtan saf arif gönlü.",
+    "Câm-ı Cem": "Cemşid'in kadehi; içine bakıldığında bütün cihanın hallerinin ve gayb aleminin göründüğüne inanılan tasavvufi remiz (kamil insanın kalbi).",
     "Dehr": "Zaman, dünya, fani devran; faniliği sebebiyle gönül bağlanmaması gereken fani konak.",
     "Dûd-ı Dil": "Gönül dumanı; aşk ateşinin yürekte yanmasıyla aşığın ağzından çıkan dertli âh nefesi.",
     "Gül ü Bülbül": "Dîvân şiirinin en temel alegorisi; bülbül aşığın feryadını, nazlanan ve dikeniyle inciten gül ise sevgiliyi simgeler.",
@@ -1249,7 +1450,7 @@
     "Sîne-i Çâk": "Ayrılık ve hasret kılıcıyla baştan başa yarılmış, parçalanmış göğüs.",
     "Sûz u Güzâz": "Yanıp kavrulma ve erime; Fuzûlî'nin şiirlerindeki en belirgin ruh hali, aşk ızdırabının yoğunluğu.",
     "Tâc-ı Saâdet": "Sevgilinin kapı eşiğinin toprağını başa taç etmek; hakiki saadetin dünyevi mevkide değil aşkta bulunması.",
-    "Tîr-i Müjgân": "Kirpik oku; sevgilinin göz kapaklarını açıp kapamasıyla aşığın yüreğine saplanan keskin oklar.",
+    "Tîr-i Müjgân": "Kirpik oku; sevgilinin baktığında aşığın bağrını delen cellat gibi kirpikleri.",
     "Yâr-ı Gār": "Mağara yoldaşı; Hz. Ebubekir'e telmih ile, en sıkıntılı ve tehlikeli demde dostunu asla terk etmeyen vefadar yoldaş.",
     "Zümrüd-i Ankâ": "Kaf Dağı'nda yaşadığına inanılan, adı olup cismi bulunmayan efsanevi kuş; kanaat, uzlet ve tasavvufi vahdet sembolü.",
     "Meyhâne": "Aşk ve vecd meclisi; rindlerin dünya kaygısını unuttuğu irfan dergâhı.",
@@ -1262,14 +1463,14 @@
     "Kâmet-i Mevzûn": "Dengeli, vezinli ve servi gibi biçimli boy; ilahî güzelliğin ve istikametin timsali.",
     "Hâl-i Hindû": "Hindistanlı köle gibi kara olan ben; sevgilinin yüzündeki siyah ben ve gönülleri esir eden tılsım.",
     "Dehen-i Tang": "Dar ve nokta gibi ağız; yokluk (adem) âleminin ve lâhûtî sırların tecessümü.",
-    "Kûy-ı Yâr": "Sevgilinin mahallesi veya kapısının eşiği; arifin sığındığı Kâbe mesabesindeki vuslat diyarı.",
+    "Kûy-ı Yâr": "Sevgilinin mahallesi ve kapısının eşiği; aşık için dünyadaki tek Kâbe ve sığınılacak cennet köşesi.",
     "Melâmet": "Kınanma ve kınayıcıların ayıplamasını zevk bilme; riyadan kaçarak iç alemi ihlas ve ıstırapla donatma yolu.",
     "Cünûn": "Aşk deliliği; aklın sınırlarını aşıp cezbe, hayret ve fenâ makamına ulaşma hali.",
     "Hüsn ü Ân": "Suret güzelliği ile içsel eda ve cazibenin birleşimi; maşukun karşı konulmaz cezbesi.",
     "Gül-zâr": "Gül bahçesi; sevgilinin cemali veya ilahi tecellilerin seyredildiği mana meclisi.",
-    "Hâb-ı Gaflet": "Gaflet uykusu; hakikatten bihaber yaşama hali.",
+    "Hâb-ı Gaflet": "Gaflet uykusu; insanın dünya meşgalesiyle hakikati ve ilahi aşkı unutması hali.",
     "Belâ-yı Aşk": "Aşk imtihanı ve ızdırabı; Fuzûlî'ye göre şairin ve arifin olgunlaşması için talep ettiği en tatlı eza.",
-    "Sebk-i Hindî": "Fuzûlî'nin şiirlerinde erken nüveleri görülen; derin muhayyile, girift mazmunlar ve ıstırap estetiği içeren şiir akımı.",
+    "Sebk-i Hindî": "Derin anlam, hayal genişliği, girift mazmunlar ve ızdırap estetiğini önceleyen şiir üslubu; Fuzûlî bu üslubun öncülerindendir.",
     "Musammat Gazel": "Mısra ortalarında iç kafiye barındıran ve ikiye bölündüğünde dörtlük haline gelebilen ahenkli gazel türü.",
     "İrsâl-i Mesel": "Şiirde atasözü veya darb-ı mesel niteliğinde hikmetli bir söz zikretme sanatı.",
     "İştikak": "Aynı kökten türeyen sözcükleri bir mısra veya beyitte bir araya getirerek ahenk sağlama sanatı.",
@@ -1280,7 +1481,31 @@
     "İmâle": "Aruz veznine uydurmak maksadıyla Türkçe kısa bir heceyi çekerek uzun okuma.",
     "Vasl (Ulama)": "Sonu ünsüzle biten kelimeyi, ünlüyle başlayan sonraki kelimeye bağlayarak heceyi açık hale getirme.",
     "Kasr": "Uzun ünlüyle biten bir kelimeyi aruz icabı kısaltarak okuma tasarrufu.",
-    "Med": "Bir uzun ünlü ve bir ünsüzle biten hecenin aruzda bir buçuk hece (kapalı + açık) değerinde sayılması."
+    "Med": "Bir uzun ünlü ve bir ünsüzle biten hecenin aruzda bir buçuk hece (kapalı + açık) değerinde sayılması.",
+    "Sihr-i Helâl": "Dinleyenleri büyüleyen fakat dinen caiz ve edebî yönden kusursuz olan en üst derecedeki fasih ve beliğ söz sanatı.",
+    "Şeb-i Yelda": "Yılın en uzun gecesi (21 Aralık); divan şiirinde sevgilinin simsiyah uzun saçlarına veya ayrılık ızdırabının bitmek bilmeyen gecesine teşbih edilir.",
+    "Bâd-ı Sabâ": "Sabahleyin doğudan esen latif rüzgar; aşık ile maşuk arasında haber taşıyan, sevgilinin zülfünün kokusunu getiren haberci rüzgar.",
+    "Şem'-i Şebistân": "Gece meclisinin mumu; karanlığı aydınlatan nur, sevgilinin nurlu yüzü veya aşığın bağrındaki yangın.",
+    "Zülümât": "Karanlıklar ülkesi; İskender ve Hızır'ın Âb-ı Hayât'ı (ölümsüzlük suyunu) aramak üzere girdikleri efsanevi mekan.",
+    "Mühr-i Süleymân": "Hz. Süleyman'ın cinlere, rüzgara ve hayvanlara hükmettiği tılsımlı yüzüğü; maşukun ağzına veya ilahi iradeye remiz.",
+    "Nigâr": "Put gibi kusursuz güzel, resim kadar latif sevgili; tasavvufta ilahi güzelliğin yeryüzündeki tecellisi.",
+    "Fasl-ı Gül": "Gül mevsimi, ilkbahar; rindlerin seyr-i gülistan eylediği, bülbüllerin feryada başladığı neşe ve vuslat çağı.",
+    "Rind-i Lâ-Ubâlî": "Dünya kaygılarından ve riyakarlıktan tamamen arınmış, kimseden pervası olmayan hakiki aşık.",
+    "Hümâ": "Gölgesi kimin üzerine düşerse hükümdar veya talihli olacağına inanılan efsanevi devlet kuşu (Kemik ile beslenir, can incitmez).",
+    "Ankâ / Sîmurg": "Kaf Dağı'nda yaşadığına inanılan, varlığı bilinen fakat cismi görünmeyen efsanevi kuş; hakikat ve vahdet mertebesi.",
+    "Meyhâne-i Aşk": "Aşk meyhanesi; Hakk'a yönelen ariflerin toplanıp aşk ve cezbe ile kendilerinden geçtikleri dergah ve irfan meclisi.",
+    "Dest-gîr": "Elden tutan, yardım eden, imdada yetişen zat; sevgili, mürşid veya Cenâb-ı Hak.",
+    "Çâk-i Girîbân": "Yaka yırtma; aşığın vecd, aşk ateşi veya delilik (cünun) halinde yakasını yırtıp çöllere düşmesi.",
+    "Mihr ü Meh": "Güneş ve Ay; sevgilinin cemali karşısında sönük kalan gök cisimleri veya gece ile gündüz devranı.",
+    "Ahker": "Köz, ateş parçası; aşığın yüreğindeki sönmeyen aşk ateşi.",
+    "Mestûr": "Örtülü, gizli, hicap arkasında saklanan sır.",
+    "Derd-mend": "Dertli, çilekeş aşık.",
+    "Bî-Nevâ": "Azıksız, çaresiz, sitemsiz garip kişi.",
+    "Keştî": "Gemi; aşığın gözyaşı denizinde (bahr-i eşk) yüzen gönlü.",
+    "Bahr-i Muhît": "Uçsuz bucaksız okyanus; vahdet denizi.",
+    "Zevrak": "Küçük kayık; fena denizinde çalkalanan insan ruhu.",
+    "Sûzân": "Yakan, tutuşturan aşk alevi.",
+    "Hırka-i Tecrîd": "Dünya bağlarından ve nefis heveslerinden soyunma hırkası."
   },
   "aruz_kaliplari": [
     {
@@ -1680,6 +1905,136 @@
       ],
       "dogru_cevap": 1,
       "aciklama": "Şikâyetnâme, Kanunî devrinin meşhur Nişancısı ve edibi Celâlzâde Mustafa Çelebi'ye ithafen kaleme alınmış şaheser bir mektuptur."
+    },
+    {
+      "soru": "Fuzûlî'nin Kânûnî Sultan Süleyman'a sunduğu ve 'gönül dostu' anlamına gelen meşhur Farsça kasidesi hangisidir?",
+      "secenekler": [
+        "A) Enîsü'l-Kalb",
+        "B) Su Kasîdesi",
+        "C) Gül Kasîdesi",
+        "D) Kasîde-i Bürde"
+      ],
+      "dogrum": 0,
+      "dogru_cevap": 0,
+      "aciklama": "Enîsü'l-Kalb (Gönül Dostu), Fuzûlî'nin Bağdat fethinde Kânûnî'ye sunduğu 134 beyitlik başyapıt Farsça kasidesidir.",
+      "id": 26
+    },
+    {
+      "soru": "Meyvelerin kendi aralarında münazara ve övünmelerini konu alan alegorik Fuzûlî mesnevisi hangisidir?",
+      "secenekler": [
+        "A) Beng ü Bâde",
+        "B) Sohbetü'l-Esmâr",
+        "C) Rind ü Zâhid",
+        "D) Sıhhat ü Maraz"
+      ],
+      "dogrum": 1,
+      "dogru_cevap": 1,
+      "aciklama": "Sohbetü'l-Esmâr (Meyvelerin Sohbeti), meyvelerin ahlaki ve mizahi münazarasını içeren Türkçe mesnevidir.",
+      "id": 27
+    },
+    {
+      "soru": "Fuzûlî'nin 'Şeb-i hicrân yanar cânım döker kan çeşm-i giryânım' mısraında mısra ortası ile sonunun kafiyeli olması hangi türe örnektir?",
+      "secenekler": [
+        "A) Musammat Gazel",
+        "B) Müstezad",
+        "C) Terkib-i Bend",
+        "D) Müseddes"
+      ],
+      "dogrum": 0,
+      "dogru_cevap": 0,
+      "aciklama": "Mısra içi kafiyeler taşıyan ve ortadan bölündüğünde dörtlük olabilen gazellere Musammat Gazel denir.",
+      "id": 28
+    },
+    {
+      "soru": "Fuzûlî'nin hangi eseri Hz. Hüseyin ve Kerbelâ şehitlerinin menkıbelerini anlatan maktel türündedir?",
+      "secenekler": [
+        "A) Hadîkatü's-Süedâ",
+        "B) Şikâyetnâme",
+        "C) Beng ü Bâde",
+        "D) Matla'ul-İ'tikâd"
+      ],
+      "dogrum": 0,
+      "dogru_cevap": 0,
+      "aciklama": "Hadîkatü's-Süedâ (Saadete Ermişlerin Bahçesi), Kerbelâ şehitlerinin hatırasını anlatan şaheser mensur makteldir.",
+      "id": 29
+    },
+    {
+      "soru": "Klasik Dîvân şiirinde sevgilinin boyu için en sık kullanılan teşbih ve mazmun hangisidir?",
+      "secenekler": [
+        "A) Serv-i Revân (Salınan Servi)",
+        "B) Nergis-i Şehlâ",
+        "C) Câm-ı Cem",
+        "D) Âb-ı Hayât"
+      ],
+      "dogrum": 0,
+      "dogru_cevap": 0,
+      "aciklama": "Sevgilinin uzun, düzgün ve zarif boyu 'Serv-i Revân' (salınan servi) veya 'Tûbâ' mazmunuyla anlatılır.",
+      "id": 30
+    },
+    {
+      "soru": "Fuzûlî'nin Dîvân dibacesindeki 'Şi'r-i bî-ilm esâssız dîvâr olur...' sözü hangi temel poetik görüşü savunur?",
+      "secenekler": [
+        "A) Şiirin mutlak surette ilim, irfan ve sağlam bilgiye dayanması gerektiğini",
+        "B) Şiirde sadece vezin ve kafiyenin yeterli olduğunu",
+        "C) Şairlerin ilim tahsil etmekten kaçınması gerektiğini",
+        "D) Şiirin yalnızca eğlence meclisleri için yazıldığını"
+      ],
+      "dogrum": 0,
+      "dogru_cevap": 0,
+      "aciklama": "Fuzûlî'ye göre ilimsiz şiir temelsiz duvara benzer; şiirin kalıcı olması sağlam ilim ve irfanla mümkündür.",
+      "id": 31
+    },
+    {
+      "soru": "Edebî sanatlarda bilinen bir gerçeği nükte ve hayret uyandırmak maksadıyla bilmezden gelme sanatına ne ad verilir?",
+      "secenekler": [
+        "A) Tecâhül-i Ârif",
+        "B) Hüsn-i Ta'lîl",
+        "C) Teşbih-i Belîğ",
+        "D) İştikak"
+      ],
+      "dogrum": 0,
+      "dogru_cevap": 0,
+      "aciklama": "Tecâhül-i Ârif (arifin bilmezden gelmesi), şairin bildiği hakikati şairane bir incelikle bilmez görünmesidir.",
+      "id": 32
+    },
+    {
+      "soru": "Aruz vezninde bir açık hecenin vezin gereği kapalı (uzun) okunmasına ne ad verilir?",
+      "secenekler": [
+        "A) İmâle",
+        "B) Zihâf",
+        "C) Vasl",
+        "D) Med"
+      ],
+      "dogrum": 0,
+      "dogru_cevap": 0,
+      "aciklama": "Kısa/açık bir hecenin vezne uydurulmak için uzatılarak kapalı okunmasına 'İmâle' denir.",
+      "id": 33
+    },
+    {
+      "soru": "Fuzûlî hangi şehrin fethi vesilesiyle Kânûnî Sultan Süleyman'a kasideler takdim etmiştir?",
+      "secenekler": [
+        "A) Bağdat (1534)",
+        "B) Şam (1516)",
+        "C) Kahire (1517)",
+        "D) Belgrad (1521)"
+      ],
+      "dogrum": 0,
+      "dogru_cevap": 0,
+      "aciklama": "Kânûnî Sultan Süleyman 1534 yılında Bağdat'ı fethettiğinde Fuzûlî padişaha ve paşalara kasideler takdim etmiştir.",
+      "id": 34
+    },
+    {
+      "soru": "Divan edebiyatında harflerin ebced sayı değerleriyle mısralarda gizlenmiş isimleri bulma sanatına ne ad verilir?",
+      "secenekler": [
+        "A) Muammâ",
+        "B) Lugaz",
+        "C) Müstezad",
+        "D) Tuyuğ"
+      ],
+      "dogrum": 0,
+      "dogru_cevap": 0,
+      "aciklama": "İnsan isimlerini çeşitli ipuçları ve ebced hesaplarıyla beyitlerde gizleme sanatına Muammâ adı verilir.",
+      "id": 35
     }
   ],
   "tezkireler": [
@@ -1717,6 +2072,64 @@
       "onemi": "Osmanlı sahasındaki ilk şuara tezkiresi.",
       "metin": "Acem ve Türk iklîminde nâmı bülend bir üstâddır. Eş'ârı gâyetde latîf ve kelimâtı pâk ü zarîftir. Şiir meclislerinin gülü ve âşıklar bezminin şem'idir.",
       "anahtar_tespit": "Türk ve Doğu edebiyatında erken dönemde kabul edilen hürmet ve şöhret."
+    },
+    {
+      "yazar": "Beyânî Mustafa Efendi",
+      "eser": "Tezkiretü'ş-Şu'arâ (1597)",
+      "onemi": "Fuzûlî'nin Bağdat muhitindeki eşsizliğini ve Irak şairleri arasındaki ser-halkalığını vurgular.",
+      "metin": "Bağdâd fuzelâsının ser-tâcı ve şuarâ-yı 'Irâk'ın ser-bölüğü idi. Eş'âr-ı bî-nazîri cümle memâlik-i Rûm ve Acem'de şöhret bulmuşdur.",
+      "anahtar_tespit": "Irak ve Anadolu havzalarını birleştiren şöhreti ve Bağdat ulemasının ser-tacı oluşu."
+    },
+    {
+      "yazar": "Riyâzî Mehmed Efendi",
+      "eser": "Riyâzü'ş-Şu'arâ (1609)",
+      "onemi": "Fuzûlî'nin sehl-i mümtenî üslubunu ve üç dildeki kudretini edebî tahlile tabi tutar.",
+      "metin": "Nazm-ı pâkinde olan letâfet ü halâvet gayr-ı makdûrdur. Husûsan Türkçe gazeliyâtında olan te'sîr ü sûziş sihr-i helâl mertebesindedir.",
+      "anahtar_tespit": "Sözlerindeki yakıcılık (sûziş) ve helal büyü (sihr-i helâl) derecesindeki belâgatı."
+    },
+    {
+      "yazar": "Gelibolulu Mustafa Âlî",
+      "eser": "Künhü'l-Ahbâr (1599)",
+      "onemi": "XVI. yüzyılın en büyük Osmanlı müverrih ve tenkitçisinin Fuzûlî takdiri.",
+      "metin": "Fuzûlî-i Bağdâdî merhûm fazl u kemâl ile mevsûf ve şi'r-i Rûmî vü Fârisî vü Arabîde fâik u mevsûf bir yegâne-i rûzgâr idi.",
+      "anahtar_tespit": "Üç dilde de çağı aşan fazilet ve kemalat sahibi tek şair oluşu."
+    }
+  ],
+  "muammalar": [
+    {
+      "no": 1,
+      "gizlenen_isim": "Alî (على)",
+      "beyit": "Âh kim kaddim büküldü yâre benzer bir elif / Görmedim ol kaddi bâlâdan gayrı bir lutf u atâ",
+      "ebced_degeri": 110,
+      "cozum_ipucu": "Ayn (70) + Lâm (30) + Yâ (10) = 110. İsm-i Alî ve Şâh-ı Velâyet remzi."
+    },
+    {
+      "no": 2,
+      "gizlenen_isim": "Muhammed (محمد)",
+      "beyit": "Gülşen-i dinde açıldı dört elif tek goncalar / Mîm ü Hâ vü Mîm ü Dâl oldu cihâna nûr-ı zât",
+      "ebced_degeri": 92,
+      "cozum_ipucu": "Mîm (40) + Hâ (8) + Mîm (40) + Dâl (4) = 92. Fahr-i Âlem remzi."
+    },
+    {
+      "no": 3,
+      "gizlenen_isim": "Yûsuf (يوسف)",
+      "beyit": "Kanda bir mahbûb görsem hüsn ile Ken'ân'dadır / Çâha düşmüş zülfün içre mâh-ı tâbândır gönül",
+      "ebced_degeri": 156,
+      "cozum_ipucu": "Yâ (10) + Vâv (6) + Sîn (60) + Fâ (80) = 156. Mısır azizi ve hüsn-i mutlak timsali."
+    },
+    {
+      "no": 4,
+      "gizlenen_isim": "Hasan (حسن)",
+      "beyit": "Hüsn bâğında letâfet nûru zâhir kıldı Hak / Sin ü Nûn ile bezenmiş gül-sitân-ı feyz-i nûr",
+      "ebced_degeri": 118,
+      "cozum_ipucu": "Hâ (8) + Sîn (60) + Nûn (50) = 118. Ehl-i Beyt güzelliği."
+    },
+    {
+      "no": 5,
+      "gizlenen_isim": "Hüseyin (حسين)",
+      "beyit": "Kerbelâ deştinde cân virmiş susuz ol gonca-fem / Yâ vü Nûn içre yazılmış şerh-i sevdâ-yı elem",
+      "ebced_degeri": 128,
+      "cozum_ipucu": "Hâ (8) + Sîn (60) + Yâ (10) + Nûn (50) = 128. Şehîd-i Kerbelâ remzi."
     }
   ]
 }

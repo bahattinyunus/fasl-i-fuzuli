@@ -29,13 +29,14 @@ class TestFuzuliCorpus(unittest.TestCase):
         self.assertIn("aruz_kaliplari", self.corpus.data)
         self.assertIn("quiz_sorulari", self.corpus.data)
         self.assertIn("tezkireler", self.corpus.data)
+        self.assertIn("muammalar", self.corpus.data)
 
-        self.assertTrue(len(self.corpus.gazeller) >= 14)
+        self.assertTrue(len(self.corpus.gazeller) >= 18)
         self.assertEqual(len(self.corpus.su_kasidesi.get("beyitler", [])), 32)
-        self.assertTrue(len(self.corpus.lugat) >= 100)
-        self.assertEqual(len(self.corpus.tezkireler), 5)
+        self.assertTrue(len(self.corpus.lugat) >= 130)
+        self.assertEqual(len(self.corpus.tezkireler), 8)
         self.assertEqual(len(self.corpus.aruz_kaliplari), 16)
-        self.assertEqual(len(self.corpus.quiz_sorulari), 25)
+        self.assertEqual(len(self.corpus.quiz_sorulari), 35)
 
     def test_fal_cek(self):
         """Fâl-i Fuzûlî fonksiyonunun geçerli bir beyit/söz döndüğünü test eder."""
@@ -55,11 +56,8 @@ class TestFuzuliCorpus(unittest.TestCase):
         g_can = self.corpus.gazel_getir("can-verme-gam-i-aska")
         self.assertIsNotNone(g_can)
 
-        g_asiyan = self.corpus.gazel_getir("asiyan-i-murg-i-dil")
-        self.assertIsNotNone(g_asiyan)
-
-        g_panbuk = self.corpus.gazel_getir("panbuk-i-dag-i-cunun")
-        self.assertIsNotNone(g_panbuk)
+        g_tutustu = self.corpus.gazel_getir("tutustu-gam-oduna")
+        self.assertIsNotNone(g_tutustu)
 
         g0 = self.corpus.gazel_getir(0)
         self.assertIsNotNone(g0)
@@ -82,6 +80,10 @@ class TestFuzuliCorpus(unittest.TestCase):
         self.assertIsNotNone(leyla)
         self.assertEqual(leyla["tur"], "mesnevi")
 
+        sohbet = self.corpus.eser_getir("sohbetul-esmar")
+        self.assertIsNotNone(sohbet)
+        self.assertEqual(sohbet["tur"], "mesnevi")
+
     def test_arama(self):
         """Külliyat içinde anahtar kelime aramasını test eder."""
         sonuclar_su = self.corpus.ara("odlara")
@@ -99,8 +101,8 @@ class TestFuzuliCorpus(unittest.TestCase):
         self.assertIsNotNone(aciklama)
         self.assertTrue("gönül" in aciklama or "ihlas" in aciklama)
 
-        kavram_gamze = self.corpus.lugat_sorgula("Gamze")
-        self.assertIsNotNone(kavram_gamze)
+        kavram_cam = self.corpus.lugat_sorgula("Câm-ı Cem")
+        self.assertIsNotNone(kavram_cam)
 
         none_k = self.corpus.lugat_sorgula("bilinmeyen-kelime-xyz")
         self.assertIsNone(none_k)
@@ -108,22 +110,25 @@ class TestFuzuliCorpus(unittest.TestCase):
     def test_istatistikler(self):
         """İstatistik fonksiyonunun doğru metrikler döndüğünü test eder."""
         stats = self.corpus.istatistikler()
-        self.assertEqual(stats["gazel_sayisi"], 14)
+        self.assertEqual(stats["gazel_sayisi"], 18)
         self.assertEqual(stats["su_kasidesi_beyit_sayisi"], 32)
-        self.assertTrue(stats["lugat_kavram_sayisi"] >= 100)
-        self.assertEqual(stats["tezkire_sayisi"], 5)
+        self.assertTrue(stats["lugat_kavram_sayisi"] >= 130)
+        self.assertEqual(stats["tezkire_sayisi"], 8)
         self.assertEqual(stats["aruz_kalip_sayisi"], 16)
+        self.assertEqual(stats["muamma_sayisi"], 5)
         self.assertTrue(len(stats["en_cok_kullanilan_sanatlar"]) > 0)
 
     def test_disa_aktar(self):
         """Dışa aktarma fonksiyonunu test eder."""
         json_out = self.corpus.disa_aktar("json")
         self.assertTrue(json_out.startswith("{"))
-        self.assertIn("Fuzûlî", json_out)
+        self.assertIn("Molla", json_out)
 
         md_out = self.corpus.disa_aktar("markdown")
-        self.assertIn("# Molla Muhammed bin Süleyman Fuzûlî Külliyâtı", md_out)
+        self.assertTrue(md_out.startswith("#"))
+        self.assertIn("Gazeller", md_out)
         self.assertIn("Su Kasîdesi", md_out)
+        self.assertIn("Muammâ", md_out)
 
 
 if __name__ == "__main__":

@@ -1,21 +1,27 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Fasl-ı Fuzûlî - Terminal Komut Satırı Arayüzü (CLI) & Edebiyat Motoru
+Fasl-ı Fuzûlî - Terminal Komut Satırı Arayüzü (CLI) & Edebiyat Motoru v5.0
 
 Kullanım:
     fuzuli fal
     fuzuli gazel [id/index]
     fuzuli su-kasidesi [beyit_no|tum]
-    fuzuli eser [leyla-vu-mecnun|beng-u-bade|sikayetname|hadikatus-sueda|rind-u-zahid|dibace]
+    fuzuli eser [leyla-vu-mecnun|beng-u-bade|sohbetul-esmar|sikayetname|hadikatus-sueda|rind-u-zahid|enisul-kalb|muammeyat|dibace]
     fuzuli rubai [no]
     fuzuli aruz [misra]
     fuzuli takti [misra]
     fuzuli kafiye [misra1] [misra2]
     fuzuli sanat [beyit]
     fuzuli musammat [misra1] [misra2]
+    fuzuli ebced [metin]
+    fuzuli telmih [metin]
+    fuzuli mazmun [metin]
+    fuzuli cinas [metin]
+    fuzuli irsal [metin]
+    fuzuli muamma [no]
     fuzuli nazire [misra|kalip]
-    fuzuli tezkire [ahdi|asik|latifi|kinalizade|sehi]
+    fuzuli tezkire [ahdi|asik|latifi|kinalizade|sehi|beyani|riyazi|ali]
     fuzuli kart [fal|no]
     fuzuli sunucu [--port 8000]
     fuzuli yarisma
@@ -36,7 +42,6 @@ import threading
 from pathlib import Path
 from typing import Optional
 
-# Windows console UTF-8 safety
 if hasattr(sys.stdout, "reconfigure"):
     try:
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -50,7 +55,6 @@ if hasattr(sys.stderr, "reconfigure"):
 
 from araclar.api import FuzuliCorpus
 
-# Terminal Colors & Styling
 class Colors:
     HEADER = "\033[95m"
     BLUE = "\033[94m"
@@ -100,7 +104,7 @@ def cmd_gazel(corpus: FuzuliCorpus, query: Optional[str] = None):
         print("─" * 65)
         for i, g in enumerate(corpus.gazeller, 1):
             tema = g.get('tema', 'Aşk ve İrfan')
-            print(f"  {Colors.YELLOW}[{i:2d}]{Colors.END} {Colors.BOLD}{g['id']:25}{Colors.END} ➔ {g['baslik']} {Colors.DIM}({tema}){Colors.END}")
+            print(f"  {Colors.YELLOW}[{i:2d}]{Colors.END} {Colors.BOLD}{g['id']:28}{Colors.END} ➔ {g['baslik']} {Colors.DIM}({tema}){Colors.END}")
         print("\nBir gazeli incelemek için: python -m araclar.fuzuli_cli gazel [no/id]")
         return
 
@@ -175,10 +179,10 @@ def cmd_eser(corpus: FuzuliCorpus, eser_id: Optional[str] = None):
         print("─" * 65)
         print(f"{Colors.BOLD}Mesnevîler:{Colors.END}")
         for m in corpus.mesneviler:
-            print(f"  • {Colors.YELLOW}{m['id']}{Colors.END} ➔ {m['baslik']} ({m.get('toplam_beyit')} Beyit)")
-        print(f"\n{Colors.BOLD}Mensur ve Mektup Eserleri:{Colors.END}")
+            print(f"  • {Colors.YELLOW}{m['id']:20}{Colors.END} ➔ {m['baslik']} ({m.get('toplam_beyit')} Beyit)")
+        print(f"\n{Colors.BOLD}Mensur, Kasîde ve Edebî Eserler:{Colors.END}")
         for me in corpus.mensur_eserler:
-            print(f"  • {Colors.YELLOW}{me['id']}{Colors.END} ➔ {me['baslik']} ({me.get('tur')})")
+            print(f"  • {Colors.YELLOW}{me['id']:20}{Colors.END} ➔ {me['baslik']} ({me.get('tur', 'Eser')})")
         print("\nBir eseri okumak için: python -m araclar.fuzuli_cli eser [eser_id]")
         return
 
@@ -275,6 +279,12 @@ def cmd_takti(corpus: FuzuliCorpus, misra: str):
         heceler_str = c["metin"]
         sembol_str = " ".join(c["semboller"])
         print(f"{Colors.BOLD}{c['tefile']:<15}{Colors.END} | {Colors.CYAN}{heceler_str:<20}{Colors.END} | {Colors.YELLOW}{sembol_str:<10}{Colors.END} | {c['hedef_desen']}")
+    
+    if res.get("fonetik_tasarruflar"):
+        print("─" * 65)
+        print(f"{Colors.BOLD}Fonetik Tasarruflar & Aruz Sanatları:{Colors.END}")
+        for t in res["fonetik_tasarruflar"]:
+            print(f"  • {Colors.YELLOW}{t['tur']}{Colors.END} ({t['konum']}): {Colors.DIM}{t['aciklama']}{Colors.END}")
     print("═" * 65 + "\n")
 
 
@@ -307,13 +317,138 @@ def cmd_kafiye(corpus: FuzuliCorpus, misra1: str, misra2: Optional[str] = None):
     print("═" * 65 + "\n")
 
 
+def cmd_ebced(corpus: FuzuliCorpus, metin: str):
+    if not metin:
+        print(f"{Colors.RED}Lütfen ebced değeri hesaplanacak bir kelime veya mısra giriniz.{Colors.END}")
+        return
+
+    res = corpus.ebced_hesapla(metin)
+    if "hata" in res:
+        print(f"{Colors.RED}{res['hata']}{Colors.END}")
+        return
+
+    print(f"\n{Colors.CYAN}{Colors.BOLD}🔢 [ EBCED-İ KEBÎR / HİSÂB-I CÜMEL HESAPLAYICI ]{Colors.END}")
+    print("═" * 65)
+    print(f"{Colors.BOLD}Metin        :{Colors.END} {res['metin']}")
+    print(f"{Colors.BOLD}Toplam Ebced :{Colors.END} {Colors.GREEN}{Colors.BOLD}{res['toplam_ebced']}{Colors.END} (Harf: {res['harf_sayisi']}, Kelime: {res['kelime_sayisi']})")
+    print("─" * 65)
+    print(f"{'Kelime':<20} | {'Ebced Değeri':<15} | {'Harf Harf Döküm'}")
+    print("─" * 65)
+    for k in res["kelimeler"]:
+        harfler_str = " + ".join(f"{h['harf']}({h['deger']})" for h in k["harfler"])
+        print(f"{Colors.BOLD}{k['kelime']:<20}{Colors.END} | {Colors.YELLOW}{k['ebced']:<15}{Colors.END} | {harfler_str}")
+
+    if res.get("tarih_eslesmeleri"):
+        print("─" * 65)
+        print(f"{Colors.BOLD}Tarihî Eşleşmeler & Edebî Hatıra:{Colors.END}")
+        for t in res["tarih_eslesmeleri"]:
+            print(f"  • {Colors.GREEN}H. {t['hicri']} / M. {t.get('miladi')}{Colors.END} ➔ {t['olay']}")
+    print("═" * 65 + "\n")
+
+
+def cmd_telmih(corpus: FuzuliCorpus, metin: str):
+    if not metin:
+        print(f"{Colors.RED}Lütfen telmih taranacak bir beyit giriniz.{Colors.END}")
+        return
+
+    res = corpus.telmih_analiz(metin)
+    print(f"\n{Colors.CYAN}{Colors.BOLD}🏛️  [ TELMİH (TARİHÎ / KUTSAL KISSA) TEŞHİS MOTORU ]{Colors.END}")
+    print("═" * 65)
+    print(f"{Colors.BOLD}Metin:{Colors.END} {res['metin']}")
+    print("─" * 65)
+    if not res["telmihler"]:
+        print(f"  {Colors.DIM}Belirgin bir tarihî veya dinî telmih bulunamadı.{Colors.END}")
+    else:
+        for t in res["telmihler"]:
+            print(f"  • {Colors.YELLOW}{Colors.BOLD}{t['kissa']}{Colors.END} ➔ [{', '.join(t['anahtarlar'])}]")
+            print(f"    {Colors.DIM}{t['aciklama']}{Colors.END}")
+    print("═" * 65 + "\n")
+
+
+def cmd_mazmun(corpus: FuzuliCorpus, metin: str):
+    if not metin:
+        print(f"{Colors.RED}Lütfen mazmun taranacak bir beyit giriniz.{Colors.END}")
+        return
+
+    res = corpus.mazmun_analiz(metin)
+    print(f"\n{Colors.CYAN}{Colors.BOLD}🌸 [ KLASİK DÎVÂN MAZMUNLARI VE TEMSİLLERİ ]{Colors.END}")
+    print("═" * 65)
+    print(f"{Colors.BOLD}Metin:{Colors.END} {res['metin']}")
+    print("─" * 65)
+    if not res["mazmunlar"]:
+        print(f"  {Colors.DIM}Klasik mazmun sembolü tespit edilemedi.{Colors.END}")
+    else:
+        for m in res["mazmunlar"]:
+            print(f"  • {Colors.GREEN}{Colors.BOLD}{m['mazmun']}{Colors.END} ➔ [{', '.join(m['kelimeler'])}]")
+            print(f"    {Colors.DIM}{m['aciklama']}{Colors.END}")
+    print("═" * 65 + "\n")
+
+
+def cmd_cinas(corpus: FuzuliCorpus, metin: str):
+    if not metin:
+        print(f"{Colors.RED}Lütfen cinas taranacak bir beyit giriniz.{Colors.END}")
+        return
+
+    res = corpus.cinas_analiz(metin)
+    print(f"\n{Colors.CYAN}{Colors.BOLD}🔤 [ CİNAS VE SESTEŞLİK TAHLİLİ ]{Colors.END}")
+    print("═" * 65)
+    print(f"{Colors.BOLD}Metin:{Colors.END} {res['metin']}")
+    print("─" * 65)
+    if not res["bulunanlar"]:
+        print(f"  {Colors.DIM}Belirgin bir cinaslı kelime oyunu bulunamadı.{Colors.END}")
+    else:
+        for c in res["bulunanlar"]:
+            print(f"  • {Colors.YELLOW}{Colors.BOLD}Kelime: '{c['kelime']}'{Colors.END} ({c['tur']})")
+            print(f"    {Colors.DIM}{c['aciklama']}{Colors.END}")
+    print("═" * 65 + "\n")
+
+
+def cmd_irsal(corpus: FuzuliCorpus, metin: str):
+    if not metin:
+        print(f"{Colors.RED}Lütfen atasözü/darb-ı mesel taranacak bir beyit giriniz.{Colors.END}")
+        return
+
+    res = corpus.irsal_i_mesel_analiz(metin)
+    print(f"\n{Colors.CYAN}{Colors.BOLD}📜 [ İRSÂL-İ MESEL VE HİKMETLİ VECİZE TAHLİLİ ]{Colors.END}")
+    print("═" * 65)
+    print(f"{Colors.BOLD}Metin:{Colors.END} {res['metin']}")
+    print("─" * 65)
+    if not res["meseller"]:
+        print(f"  {Colors.DIM}Belirgin bir darb-ı mesel kalıbı bulunamadı.{Colors.END}")
+    else:
+        for m in res["meseller"]:
+            print(f"  • {Colors.GREEN}{Colors.BOLD}\"{m['ibare']}\"{Colors.END}")
+            print(f"    {Colors.DIM}{m['aciklama']}{Colors.END}")
+    print("═" * 65 + "\n")
+
+
+def cmd_muamma(corpus: FuzuliCorpus, no: Optional[str] = None):
+    print(f"\n{Colors.CYAN}{Colors.BOLD}🧩 [ FUZÛLÎ MUAMMÂ VE LUGAZ KOLEKSİYONU ]{Colors.END}")
+    print("═" * 65)
+    if no and no.isdigit():
+        m = corpus.muamma_getir(int(no))
+        if m:
+            print(f"\n{Colors.YELLOW}{Colors.BOLD}◆ Muammâ #{m['no']} - Gizlenen İsim: {m['gizlenen_isim']} ◆{Colors.END}")
+            print(f"  {Colors.CYAN}\"{m['beyit']}\"{Colors.END}")
+            print(f"  {Colors.BOLD}Ebced Değeri:{Colors.END} {m.get('ebced_degeri')}")
+            print(f"  {Colors.DIM}Çözüm İpucu :{Colors.END} {m.get('cozum_ipucu')}")
+        else:
+            print(f"{Colors.RED}Muammâ bulunamadı.{Colors.END}")
+    else:
+        for m in corpus.muammalar:
+            print(f"\n{Colors.YELLOW}{Colors.BOLD}[#{m['no']}] {m['gizlenen_isim']}{Colors.END} (Ebced: {m.get('ebced_degeri')})")
+            print(f"  {Colors.CYAN}\"{m['beyit']}\"{Colors.END}")
+            print(f"  {Colors.DIM}➔ İpucu:{Colors.END} {m.get('cozum_ipucu')}")
+    print("\n" + "═" * 65 + "\n")
+
+
 def cmd_sanat(corpus: FuzuliCorpus, metin: str):
     if not metin:
         print(f"{Colors.RED}Lütfen edebî sanatları taranacak bir beyit veya mısra giriniz.{Colors.END}")
         return
 
     res = corpus.edebi_sanat_analiz(metin)
-    print(f"\n{Colors.CYAN}{Colors.BOLD}🎨 [ EDEBÎ SANAT TEŞHİS VE TAHLİLİ ]{Colors.END}")
+    print(f"\n{Colors.CYAN}{Colors.BOLD}🎨 [ EDEBÎ SANAT TEŞHİS VE TAHLİLİ (16 Sanat) ]{Colors.END}")
     print("═" * 65)
     print(f"{Colors.BOLD}Metin:{Colors.END} {res['metin']}")
     print(f"{Colors.BOLD}Tespit Edilen Sanat Sayısı:{Colors.END} {res['tespit_sayisi']}")
@@ -324,7 +459,7 @@ def cmd_sanat(corpus: FuzuliCorpus, metin: str):
     else:
         for s in res["sanatlar"]:
             kelimeler_str = ", ".join(s.get("kelimeler", []))
-            print(f"  • {Colors.YELLOW}{Colors.BOLD}{s['sanat']:<12}{Colors.END} ➔ {Colors.GREEN}[{kelimeler_str}]{Colors.END}")
+            print(f"  • {Colors.YELLOW}{Colors.BOLD}{s['sanat']:<16}{Colors.END} ➔ {Colors.GREEN}[{kelimeler_str}]{Colors.END}")
             print(f"    {Colors.DIM}{s['aciklama']}{Colors.END}")
     print("═" * 65 + "\n")
 
@@ -384,7 +519,7 @@ def cmd_nazire(corpus: FuzuliCorpus, query: str):
 
 
 def cmd_tezkire(corpus: FuzuliCorpus, query: Optional[str] = None):
-    print(f"\n{Colors.CYAN}{Colors.BOLD}📜 [ TARİHÎ ŞU'ARÂ TEZKİRELERİNDE FUZÛLÎ ]{Colors.END}")
+    print(f"\n{Colors.CYAN}{Colors.BOLD}📜 [ TARİHÎ ŞU'ARÂ TEZKİRELERİNDE FUZÛLÎ (8 Tezkire) ]{Colors.END}")
     print("═" * 65)
     tezkireler = corpus.tezkire_getir(query)
     if not tezkireler:
@@ -401,14 +536,12 @@ def cmd_tezkire(corpus: FuzuliCorpus, query: Optional[str] = None):
 
 
 def cmd_kart(corpus: FuzuliCorpus, secim: Optional[str] = None):
-    """Estetik çerçeveli beyit kartı üretir."""
     fal = corpus.fal_cek()
     metin = fal.get("metin", "")
     kaynak = fal.get("kaynak", "")
     vezin = fal.get("vezin", "")
     anlam = fal.get("sadelesmis", "")
 
-    # Mısraları böl
     misralar = [m.strip() for m in metin.split("/") if m.strip()]
     if len(misralar) < 2 and "\n" in metin:
         misralar = [m.strip() for m in metin.split("\n") if m.strip()]
@@ -444,7 +577,7 @@ def cmd_sunucu(corpus: FuzuliCorpus, port: int = 8000, no_browser: bool = False)
             super().__init__(*args, directory=str(web_dir), **kwargs)
 
         def log_message(self, format, *args):
-            pass  # Sessiz log
+            pass
 
     url = f"http://localhost:{port}"
     print(f"\n{Colors.GREEN}{Colors.BOLD}🌐 Fasl-ı Fuzûlî Web Sunucusu Başlatılıyor...{Colors.END}")
@@ -515,18 +648,19 @@ def cmd_yarisma(corpus: FuzuliCorpus):
 
 def cmd_istatistik(corpus: FuzuliCorpus):
     ist = corpus.istatistikler()
-    print(f"\n{Colors.CYAN}{Colors.BOLD}📊 [ FASL-I FUZÛLÎ KÜLLİYÂTI İSTATİSTİKLERİ ]{Colors.END}")
+    print(f"\n{Colors.CYAN}{Colors.BOLD}📊 [ FASL-I FUZÛLÎ KÜLLİYÂTI İSTATİSTİKLERİ v5.0 ]{Colors.END}")
     print("═" * 65)
     print(f"  {Colors.BOLD}Şâir-i Âzam                :{Colors.END} {ist['sair']}")
     print(f"  {Colors.BOLD}Seçkin Gazel Sayısı        :{Colors.END} {ist['gazel_sayisi']} gazel ({ist['gazel_beyit_toplami']} beyit)")
     print(f"  {Colors.BOLD}Su Kasîdesi Beyit Sayısı   :{Colors.END} {ist['su_kasidesi_beyit_sayisi']} beyit (Tam Metin)")
-    print(f"  {Colors.BOLD}Mesnevî Sayısı             :{Colors.END} {ist['mesnevi_sayisi']}")
-    print(f"  {Colors.BOLD}Mensur Eser Sayısı         :{Colors.END} {ist['mensur_eser_sayisi']}")
+    print(f"  {Colors.BOLD}Mesnevî Sayısı             :{Colors.END} {ist['mesnevi_sayisi']} mesnevi")
+    print(f"  {Colors.BOLD}Mensur ve Kasîde Eserleri  :{Colors.END} {ist['mensur_eser_sayisi']} eser")
     print(f"  {Colors.BOLD}Rübâi ve Kıt'a Sayısı      :{Colors.END} {ist['rubai_sayisi']}")
     print(f"  {Colors.BOLD}Hikmetli Söz Sayısı        :{Colors.END} {ist['hikmetli_soz_sayisi']}")
+    print(f"  {Colors.BOLD}Muammâ & Lugaz Sayısı      :{Colors.END} {ist.get('muamma_sayisi', 5)} muammâ")
     print(f"  {Colors.BOLD}Lügat Kavram Sayısı        :{Colors.END} {ist['lugat_kavram_sayisi']} kavram")
-    print(f"  {Colors.BOLD}Aruz Kalıp Sayısı          :{Colors.END} {ist.get('aruz_kalip_sayisi', 12)} kalıp")
-    print(f"  {Colors.BOLD}Tarihî Tezkire Kayıtları   :{Colors.END} {ist.get('tezkire_sayisi', 5)} tezkire")
+    print(f"  {Colors.BOLD}Aruz Kalıp Sayısı          :{Colors.END} {ist.get('aruz_kalip_sayisi', 16)} kalıp")
+    print(f"  {Colors.BOLD}Tarihî Tezkire Kayıtları   :{Colors.END} {ist.get('tezkire_sayisi', 8)} tezkire")
     print(f"  {Colors.BOLD}Soru Bankası Kapasitesi    :{Colors.END} {ist['quiz_soru_sayisi']} soru")
     print("─" * 65)
     print(f"  {Colors.BOLD}En Çok Kullanılan Sanatlar :{Colors.END}")
@@ -575,7 +709,7 @@ def cmd_export(corpus: FuzuliCorpus, format_tipi: str = "json"):
 def cmd_interaktif(corpus: FuzuliCorpus):
     print(BANNER)
     print(f"\n{Colors.GREEN}✨ İnteraktif Fuzûlî Kabuğuna Hoş Geldiniz! (Çıkmak için 'q' veya 'exit' yazın){Colors.END}")
-    print("Komutlar: fal, gazel [no], su, eser [ad], aruz [misra], takti [misra], kafiye [m1/m2], sanat [beyit], tezkire [ad], kart, yarisma, ara [kelime], lugat [kelime], istatistik\n")
+    print("Komutlar: fal, gazel [no], su, eser [ad], aruz [misra], takti [misra], ebced [metin], telmih [metin], mazmun [metin], cinas [metin], muamma, kafiye [m1/m2], sanat [beyit], tezkire [ad], kart, yarisma, ara [kelime], lugat [kelime], istatistik\n")
 
     while True:
         try:
@@ -604,6 +738,18 @@ def cmd_interaktif(corpus: FuzuliCorpus):
                 cmd_aruz(corpus, arg or "")
             elif komut == "takti":
                 cmd_takti(corpus, arg or "")
+            elif komut == "ebced":
+                cmd_ebced(corpus, arg or "")
+            elif komut == "telmih":
+                cmd_telmih(corpus, arg or "")
+            elif komut == "mazmun":
+                cmd_mazmun(corpus, arg or "")
+            elif komut == "cinas":
+                cmd_cinas(corpus, arg or "")
+            elif komut == "irsal":
+                cmd_irsal(corpus, arg or "")
+            elif komut == "muamma":
+                cmd_muamma(corpus, arg)
             elif komut == "kafiye":
                 if arg and "/" in arg:
                     p = arg.split("/", 1)
@@ -628,7 +774,7 @@ def cmd_interaktif(corpus: FuzuliCorpus):
             elif komut == "lugat":
                 cmd_lugat(corpus, arg)
             elif komut == "help":
-                print("Komutlar: fal, gazel, su, eser, rubai, aruz, takti, kafiye, sanat, tezkire, kart, yarisma, ara, lugat, istatistik, exit")
+                print("Komutlar: fal, gazel, su, eser, rubai, aruz, takti, ebced, telmih, mazmun, cinas, irsal, muamma, kafiye, sanat, tezkire, kart, yarisma, ara, lugat, istatistik, exit")
             else:
                 print(f"Bilinmeyen komut: '{komut}'. Yardım için 'help' yazabilirsiniz.")
         except (KeyboardInterrupt, EOFError):
@@ -654,91 +800,87 @@ def cmd_bilgi(corpus: FuzuliCorpus):
 
 def main():
     parser = argparse.ArgumentParser(
-        description="Fasl-ı Fuzûlî - Edebiyat ve Külliyât Motoru",
+        description="Fasl-ı Fuzûlî - Edebiyat ve Külliyât Motoru v5.0",
         formatter_class=argparse.RawDescriptionHelpFormatter
     )
     subparsers = parser.add_subparsers(dest="command", help="Alt komutlar")
 
-    # fal
     subparsers.add_parser("fal", help="Fâl-i Fuzûlî: Rastgele hikmetli beyit ve tahlili çek")
 
-    # gazel
     p_gazel = subparsers.add_parser("gazel", help="Gazel listele veya seçilen gazeli oku")
     p_gazel.add_argument("query", nargs="?", default=None, help="Gazel ID veya sıra no")
 
-    # su-kasidesi
     p_sk = subparsers.add_parser("su-kasidesi", help="Su Kasîdesi 32 beyit incele")
     p_sk.add_argument("query", nargs="?", default=None, help="Beyit no (1-32) veya 'tum'")
 
-    # eser
     p_eser = subparsers.add_parser("eser", help="Mesnevî veya Mensur eserleri oku")
-    p_eser.add_argument("eser_id", nargs="?", default=None, help="Eser ID (örn. sikayetname, leyla-vu-mecnun)")
+    p_eser.add_argument("eser_id", nargs="?", default=None, help="Eser ID (örn. sikayetname, leyla-vu-mecnun, sohbetul-esmar, enisul-kalb)")
 
-    # rubai
     p_rubai = subparsers.add_parser("rubai", help="Rübâi ve kıt'aları listele veya oku")
     p_rubai.add_argument("query", nargs="?", default=None, help="Rübâi sıra numarası")
 
-    # aruz
     p_aruz = subparsers.add_parser("aruz", help="Mısranın aruz veznini otomatik tespit et")
     p_aruz.add_argument("misra", help="Analiz edilecek mısra")
 
-    # takti
     p_takti = subparsers.add_parser("takti", help="Aruz vezninin tef'ilelerine göre mısrayı takti' et")
     p_takti.add_argument("misra", help="Taktî' edilecek mısra")
 
-    # kafiye
     p_kafiye = subparsers.add_parser("kafiye", help="İki mısra arasında kafiye ve redif tahlili yap")
     p_kafiye.add_argument("misra1", help="1. Mısra (veya 'm1 / m2')")
     p_kafiye.add_argument("misra2", nargs="?", default=None, help="2. Mısra")
 
-    # sanat
     p_sanat = subparsers.add_parser("sanat", help="Mısra veya beyitteki edebî sanatları otomatik tespit et")
     p_sanat.add_argument("metin", help="Taranacak beyit veya mısra")
 
-    # musammat
+    p_ebced = subparsers.add_parser("ebced", help="Ebced-i Kebîr sayısal değerini hesapla")
+    p_ebced.add_argument("metin", help="Hesaplanacak metin")
+
+    p_telmih = subparsers.add_parser("telmih", help="Metindeki tarihî ve dinî telmihleri teşhis et")
+    p_telmih.add_argument("metin", help="Taranacak metin")
+
+    p_mazmun = subparsers.add_parser("mazmun", help="Metindeki klasik dîvân mazmunlarını teşhis et")
+    p_mazmun.add_argument("metin", help="Taranacak metin")
+
+    p_cinas = subparsers.add_parser("cinas", help="Metindeki cinas ve sesteşlikleri çözümle")
+    p_cinas.add_argument("metin", help="Taranacak metin")
+
+    p_irsal = subparsers.add_parser("irsal", help="Metindeki darb-ı meselleri tespit et")
+    p_irsal.add_argument("metin", help="Taranacak metin")
+
+    p_muamma = subparsers.add_parser("muamma", help="Fuzûlî muammâ ve lugazlarını incele")
+    p_muamma.add_argument("no", nargs="?", default=None, help="Muammâ sıra no")
+
     p_mus = subparsers.add_parser("musammat", help="Mısra veya beyitteki iç kafiye (musammat) tahlili")
     p_mus.add_argument("misra1", help="1. Mısra (veya 'm1 / m2')")
     p_mus.add_argument("misra2", nargs="?", default=None, help="2. Mısra")
 
-    # nazire
     p_naz = subparsers.add_parser("nazire", help="Vezin ve kafiyece akraba/nazire beyitleri ara")
     p_naz.add_argument("query", help="Mısra, beyit veya kalıp adı")
 
-    # tezkire
     p_tez = subparsers.add_parser("tezkire", help="Tarihî şuara tezkirelerindeki Fuzûlî kayıtları")
     p_tez.add_argument("query", nargs="?", default=None, help="Tezkireci veya arama kelimesi")
 
-    # kart
     p_kart = subparsers.add_parser("kart", help="Estetik çerçeveli beyit kartı üret")
     p_kart.add_argument("secim", nargs="?", default=None, help="Beyit seçimi")
 
-    # sunucu
     p_srv = subparsers.add_parser("sunucu", help="Web arayüzünü yerel sunucuda başlat")
     p_srv.add_argument("--port", type=int, default=8000, help="Sunucu portu (Varsayılan: 8000)")
     p_srv.add_argument("--no-browser", action="store_true", help="Tarayıcıyı otomatik açma")
 
-    # yarisma
     subparsers.add_parser("yarisma", help="Fuzûlî Edebiyat Bilgi Yarışmasını başlat")
-
-    # istatistik
     subparsers.add_parser("istatistik", help="Külliyât istatistiklerini görüntüle")
 
-    # ara
     p_ara = subparsers.add_parser("ara", help="Külliyatta kelime veya mazmun ara")
     p_ara.add_argument("kelime", help="Aranacak kelime")
 
-    # lugat
     p_lugat = subparsers.add_parser("lugat", help="Fuzûlî lügatinden kavram sorgula")
     p_lugat.add_argument("kavram", nargs="?", default=None, help="Kavram adı")
 
-    # interaktif
     subparsers.add_parser("interaktif", help="Etkileşimli Terminal Kabuk Modu")
 
-    # export
     p_exp = subparsers.add_parser("export", help="Külliyatı JSON veya Markdown olarak dışa aktar")
     p_exp.add_argument("format", nargs="?", default="json", choices=["json", "markdown", "md"], help="Dışa aktarma formatı")
 
-    # bilgi
     subparsers.add_parser("bilgi", help="Fuzûlî ve külliyât hakkında genel bilgi")
 
     args = parser.parse_args()
@@ -764,6 +906,18 @@ def main():
         cmd_aruz(corpus, args.misra)
     elif args.command == "takti":
         cmd_takti(corpus, args.misra)
+    elif args.command == "ebced":
+        cmd_ebced(corpus, args.metin)
+    elif args.command == "telmih":
+        cmd_telmih(corpus, args.metin)
+    elif args.command == "mazmun":
+        cmd_mazmun(corpus, args.metin)
+    elif args.command == "cinas":
+        cmd_cinas(corpus, args.metin)
+    elif args.command == "irsal":
+        cmd_irsal(corpus, args.metin)
+    elif args.command == "muamma":
+        cmd_muamma(corpus, args.no)
     elif args.command == "kafiye":
         cmd_kafiye(corpus, args.misra1, args.misra2)
     elif args.command == "sanat":

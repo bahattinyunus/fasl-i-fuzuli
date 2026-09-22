@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Fasl-ı Fuzûlî | Molla Fuzûlî Dijital Külliyâtı & Edebiyat Motoru</title>
+  <title>Fasl-ı Fuzûlî | Molla Fuzûlî Dijital Külliyâtı & Edebiyat Motoru v5.0</title>
   <link rel="stylesheet" href="style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,7 +15,7 @@
     <div class="header-overlay"></div>
     <div class="container hero-content">
       <div class="header-top">
-        <span class="badge-gold">فصل فضولی • FASL-I FUZÛLÎ</span>
+        <span class="badge-gold">فصل فضولی • FASL-I FUZÛLÎ v5.0</span>
         <div class="header-actions">
           <button id="btnNeySound" class="btn-theme" title="Mistik Ney & Sükûn Modu (Web Audio)">🎶 Ney & Sükûn</button>
           <button id="themeToggle" class="btn-theme" title="Tema Değiştir">🌙 / ☀️</button>
@@ -28,12 +28,13 @@
         <span>— Molla Fuzûlî (1483 - 1556)</span>
       </blockquote>
       <div class="quick-stats-bar">
-        <div class="stat-pill"><strong>14</strong> Başyapıt Gazel</div>
+        <div class="stat-pill"><strong>18</strong> Başyapıt Gazel</div>
         <div class="stat-pill"><strong>32</strong> Su Kasîdesi Beyti</div>
+        <div class="stat-pill"><strong>3</strong> Mesnevî Şaheseri</div>
         <div class="stat-pill"><strong>16</strong> Aruz Kalıbı</div>
-        <div class="stat-pill"><strong>100+</strong> Lügat & Mazmun</div>
-        <div class="stat-pill"><strong>5</strong> Tarihî Tezkire</div>
-        <div class="stat-pill"><strong>25</strong> Bilgi Yarışması Sorusu</div>
+        <div class="stat-pill"><strong>130+</strong> Lügat & Mazmun</div>
+        <div class="stat-pill"><strong>8</strong> Tarihî Tezkire</div>
+        <div class="stat-pill"><strong>35</strong> Bilgi Yarışması Sorusu</div>
       </div>
     </div>
   </header>
@@ -47,6 +48,7 @@
       <button class="nav-btn" data-tab="aruz">⚖️ Aruz & Taktî'</button>
       <button class="nav-btn" data-tab="kafiye">🎶 Kafiye Analizi</button>
       <button class="nav-btn" data-tab="sanat">🎨 Edebî Sanat</button>
+      <button class="nav-btn" data-tab="ebced">🔢 Ebced Hesabı</button>
       <button class="nav-btn" data-tab="lugat">📖 Dîvân Lügati</button>
       <button class="nav-btn" data-tab="tezkire">📜 Tarihî Tezkireler</button>
       <button class="nav-btn" data-tab="yarisma">🎯 Bilgi Yarışması</button>
@@ -89,10 +91,10 @@
     <!-- Tab 2: Külliyât Okuyucu -->
     <section id="tab-kulliyat" class="tab-pane">
       <div class="sub-nav-bar">
-        <button class="sub-nav-btn active" data-sub="gazeller">Gazeller (14 Şaheser)</button>
+        <button class="sub-nav-btn active" data-sub="gazeller">Gazeller (18 Şaheser)</button>
         <button class="sub-nav-btn" data-sub="su-kasidesi">Su Kasîdesi (32 Beyit)</button>
-        <button class="sub-nav-btn" data-sub="mesneviler">Mesnevîler</button>
-        <button class="sub-nav-btn" data-sub="mensur">Mensur Eserler</button>
+        <button class="sub-nav-btn" data-sub="mesneviler">Mesnevîler (3 Başyapıt)</button>
+        <button class="sub-nav-btn" data-sub="mensur">Mensur & Kasîdeler</button>
         <button class="sub-nav-btn" data-sub="rubailer">Rübâiler & Kıt'alar</button>
       </div>
 
@@ -104,10 +106,10 @@
     <!-- Tab 3: Canlı Arama Motoru -->
     <section id="tab-arama" class="tab-pane">
       <div class="section-card">
-        <h2>🔍 Külliyât Genelinde Arama</h2>
+        <h2>🔍 Külliyât Genelinde Canlı Arama</h2>
         <p class="desc-text">Beyitler, anlamlar, mazmunlar, edebî sanatlar, tezkireler veya lügat kavramları arasında anlık arama yapın.</p>
         <div class="search-input-wrap">
-          <input type="text" id="searchInput" placeholder="Örn: mecnun, ab-ı hayat, canan, ahdi, tezat, istifham..." autocomplete="off">
+          <input type="text" id="searchInput" placeholder="Örn: mecnun, ab-ı hayat, canan, ahdi, tezat, istifham, enisul-kalb..." autocomplete="off">
           <span class="search-icon">🔍</span>
         </div>
         <div id="searchCount" class="search-count-label">Aramaya başlamak için bir kelime yazınız.</div>
@@ -126,7 +128,7 @@
           <button class="btn-preset" data-text="Beni cândan usandırdı cefâdan yâr usanmaz mı">Beni Candan Usandırdı</button>
           <button class="btn-preset" data-text="Sâçma ey göz eşkden gönlümdeki odlara su">Su Kasîdesi Matla</button>
           <button class="btn-preset" data-text="Âşiyân-ı murg-ı dil zülf-i perîşânındadır">Âşiyân-ı Murg-ı Dil</button>
-          <button class="btn-preset" data-text="Panbûk-ı dâğ-ı cünûn içre nihândır bedenim">Panbûk-ı Dâğ-ı Cünûn</button>
+          <button class="btn-preset" data-text="Tutuşdu gam odına şâd gördügün gönlüm">Tutuştu Gam Oduna</button>
           <button class="btn-preset" data-text="Yâ Rab belâ-yı aşk ile kıl âşinâ beni">Leylâ vü Mecnûn</button>
         </div>
 
@@ -141,11 +143,11 @@
       </div>
     </section>
 
-    <!-- Tab 5: Kafiye ve Redif Analizi (YENİ) -->
+    <!-- Tab 5: Kafiye ve Redif Analizi -->
     <section id="tab-kafiye" class="tab-pane">
       <div class="section-card">
         <h2>🎶 Kafiye ve Redif Tahlil Motoru</h2>
-        <p class="desc-text">Karşılaştırmak istediğiniz iki mısrayı girin; sistem sondaki redifi, kafiye sesini, revî harfini ve kafiye türünü (Yarım/Tam/Zengin) tahlil etsin.</p>
+        <p class="desc-text">Karşılaştırmak istediğiniz iki mısrayı girin; sistem sondaki redifi, kafiye sesini ve türünü tahlil etsin.</p>
 
         <div class="kafiye-inputs-grid">
           <div class="input-group">
@@ -168,11 +170,11 @@
       </div>
     </section>
 
-    <!-- Tab: Edebî Sanat Teşhis Motoru -->
+    <!-- Tab 6: Edebî Sanat Teşhis Motoru -->
     <section id="tab-sanat" class="tab-pane">
       <div class="section-card">
-        <h2>🎨 Klasik Belâgat & Edebî Sanat Teşhis Laboratuvarı</h2>
-        <p class="desc-text">İncelemek istediğiniz bir beyit veya mısra girin; yapay zeka ve kurallı analiz motorumuz Tezat, Tenasüp, Hüsn-i Ta'lîl, Teşbih, Teşhis, Tecâhül-i Ârif, İştikak, Mübalağa, İstifham, Nidâ ve Tecrid sanatlarını anında teşhis etsin.</p>
+        <h2>🎨 Klasik Belâgat & Edebî Sanat Teşhis Laboratuvarı (16 Sanat)</h2>
+        <p class="desc-text">Tezat, Tenasüp, Telmih, Mazmun, Hüsn-i Ta'lîl, Teşbih, Teşhis, Tecâhül-i Ârif, İştikak, Mübalağa, İstifham, Nidâ, İrsâl-i Mesel ve Tecrid sanatlarını anında teşhis edin.</p>
 
         <div class="aruz-presets">
           <span>Örnek Beyitler:</span>
@@ -195,21 +197,38 @@
       </div>
     </section>
 
-    <!-- Tab 6: Dîvân Lügati -->
+    <!-- Tab 7: Ebced-i Kebîr (Hisâb-ı Cümel) (YENİ) -->
+    <section id="tab-ebced" class="tab-pane">
+      <div class="section-card">
+        <h2>🔢 Ebced-i Kebîr & Tarih Düşürme Hesaplayıcısı</h2>
+        <p class="desc-text">Bir kelime, mısra veya isim girin; geleneksel Doğu ve Osmanlı ebced cetveline göre sayısal değerini ve tarihî eşleşmelerini anında hesaplasın.</p>
+        
+        <div class="search-input-wrap">
+          <input type="text" id="ebcedInput" placeholder="Örn: Fuzûlî, Ali, Muhammed, Geçti Fuzûlî, Bağdat..." value="Fuzûlî">
+          <button id="btnEbcedHesapla" class="btn-gold">Ebced Değerini Hesapla</button>
+        </div>
+
+        <div id="ebcedSonuc" class="ebced-result-box hidden">
+          <!-- Rendered via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Tab 8: Dîvân Lügati -->
     <section id="tab-lugat" class="tab-pane">
       <div class="section-card">
         <h2>📖 Fuzûlî Dîvân Lügati & Edebî Istılahlar</h2>
-        <p class="desc-text">Dîvân şiirinde geçen tasavvufi remizler, arkaik kavramlar ve mazmunlar rehberi (100+ Madde).</p>
-        <input type="text" id="lugatSearch" class="filter-input" placeholder="Lügatte filtrele (örn: Rind, Fenâ, Serv-i Revân, Şem' ü Pervâne, Vahdet-i Vücûd)...">
+        <p class="desc-text">Dîvân şiirinde geçen tasavvufi remizler, arkaik kavramlar ve mazmunlar rehberi (130+ Madde).</p>
+        <input type="text" id="lugatSearch" class="filter-input" placeholder="Lügatte filtrele (örn: Rind, Fenâ, Serv-i Revân, Câm-ı Cem, Şeb-i Yelda, Vahdet-i Vücûd)...">
         <div id="lugatGrid" class="lugat-grid"></div>
       </div>
     </section>
 
-    <!-- Tab 7: Tarihî Şu'arâ Tezkireleri (YENİ) -->
+    <!-- Tab 9: Tarihî Şu'arâ Tezkireleri -->
     <section id="tab-tezkire" class="tab-pane">
       <div class="section-card">
         <h2>📜 XVI. Yüzyıl Şu'arâ Tezkirelerinde Molla Fuzûlî</h2>
-        <p class="desc-text">Fuzûlî'nin çağdaşı ve ardılı Osmanlı tezkire yazarlarının onun dehâsı, ilmi ve üslûb-ı mahsûsu hakkındaki birincil tarihî şerhleri.</p>
+        <p class="desc-text">Fuzûlî'nin çağdaşı ve ardılı 8 büyük Osmanlı tezkire yazarının (Âşık Çelebi, Ahdî, Latîfî, Kınalızâde, Sehî Bey, Beyânî, Riyâzî, Gelibolulu Âlî) birincil tarihî şerhleri.</p>
         
         <div id="tezkirelerContainer" class="tezkireler-grid">
           <!-- Rendered via JS -->
@@ -217,7 +236,7 @@
       </div>
     </section>
 
-    <!-- Tab 8: Bilgi Yarışması -->
+    <!-- Tab 10: Bilgi Yarışması -->
     <section id="tab-yarisma" class="tab-pane">
       <div class="section-card quiz-card text-center">
         <h2>🎯 Fuzûlî Edebiyat Bilgi Yarışması</h2>
@@ -225,7 +244,7 @@
         
         <div id="quizStartView">
           <div class="quiz-info-box">
-            <p>📌 25 soruluk zengin bankadan 5 rastgele soru • Her soru 20 puan • Açıklamalı şerhler</p>
+            <p>📌 35 soruluk zengin bankadan 5 rastgele soru • Her soru 20 puan • Açıklamalı şerhler</p>
           </div>
           <button id="btnQuizBaslat" class="btn-gold-pulse">Yarışmayı Başlat</button>
         </div>
@@ -257,10 +276,10 @@
       </div>
     </section>
 
-    <!-- Tab 9: İstatistik & Biyografi -->
+    <!-- Tab 11: İstatistik & Biyografi -->
     <section id="tab-istatistik" class="tab-pane">
       <div class="section-card">
-        <h2>📊 Külliyât İstatistikleri & Biyografi</h2>
+        <h2>📊 Külliyât İstatistikleri & Biyografi v5.0</h2>
         <div class="stats-grid" id="statsGrid">
           <!-- Rendered via JS -->
         </div>
@@ -272,8 +291,8 @@
           <p>Klasik Türk edebiyatının ve Doğu dünyasının en büyük lirik şairi olan Fuzûlî, Irak muhitinde (Hille/Bağdat) doğmuş ve Kerbelâ'da veba salgınında vefat etmiştir. Türkçe, Arapça ve Farsça olmak üzere üç dilde dîvân tertip etmiş ve her birinde şairliğin en yüksek mertebesine ulaşmıştır.</p>
           <div class="bio-highlights">
             <div class="bio-item"><strong>Doğum & Muhit:</strong> 1483 / Hille - Bağdat - Necef - Kerbelâ</div>
-            <div class="bio-item"><strong>Edebi Akım:</strong> Âşıkâne Gazel Zirvesi, Tasavvufî Lirizm, Sehl-i Mümteni</div>
-            <div class="bio-item"><strong>Başyapıtlar:</strong> Türkçe Dîvân, Su Kasîdesi, Leylâ vü Mecnûn, Şikâyetnâme, Hadîkatü's-Süedâ, Beng ü Bâde, Rind ü Zâhid</div>
+            <div class="bio-item"><strong>Edebi Akım:</strong> Âşıkâne Gazel Zirvesi, Tasavvufî Lirizm, Sehl-i Mümteni, Sebk-i Hindî Öncülüğü</div>
+            <div class="bio-item"><strong>Başyapıtlar:</strong> Türkçe Dîvân, Su Kasîdesi, Leylâ vü Mecnûn, Sohbetü'l-Esmâr, Şikâyetnâme, Hadîkatü's-Süedâ, Beng ü Bâde, Rind ü Zâhid, Enîsü'l-Kalb</div>
           </div>
         </div>
       </div>
@@ -284,7 +303,7 @@
   <!-- Footer -->
   <footer class="main-footer">
     <div class="container footer-content">
-      <p><strong>Fasl-ı Fuzûlî</strong> • Molla Muhammed Fuzûlî Dijital Külliyâtı & Edebiyat Motoru</p>
+      <p><strong>Fasl-ı Fuzûlî</strong> • Molla Muhammed Fuzûlî Dijital Külliyâtı & Edebiyat Motoru v5.0</p>
       <p class="footer-sub">Açık Kaynak Kodlu Edebiyat & Yazılım İnisiyatifi • MIT Lisansı</p>
     </div>
   </footer>

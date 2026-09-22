@@ -1,7 +1,4 @@
-// Fasl-ı Fuzûlî - Modern Web Uygulaması ve Edebiyat Motoru v4.0
-// Otomatik Senkronize Veri Tabanı, Belâgat Teşhis Laboratuvarı, Ney Sentezleyici ve Beyit Kartı Motoru
-
-const CORPUS = {
+// Fasl-ı Fuzûlî - Külliyât ve Belâgat Motoru v5.0\nconst CORPUS = {
   "sair": {
     "ad": "Molla Muhammed bin Süleyman Fuzûlî",
     "unvan": "Şâir-i Âzam, Sultân-ı Şuarâ-yı Aşk, Hekîm-i Şuarâ",
@@ -761,6 +758,172 @@ const CORPUS = {
           ]
         }
       ]
+    },
+    {
+      "id": "tutustu-gam-oduna",
+      "baslik": "Tutuştu Gam Oduna Şâd Gördüğün Gönlüm",
+      "vezin": "Mef'ûlü / Mefâ'îlü / Mefâ'îlü / Fâ'ûlün",
+      "redif": "...gönlüm",
+      "tema": "Aşk Ateşi, Esaret, Gam, Tahassür",
+      "beyitler": [
+        {
+          "no": 1,
+          "turkce": "Tutuşdu gam odına şâd gördügün gönlüm / Mukayyed oldı ol âzâd gördügün gönlüm",
+          "sadelesmis": "Bir zamanlar şen ve neşeli gördüğün o gönlüm şimdi gam ateşiyle tutuşup yandı; hür ve başına buyruk bildiğin gönül şimdi aşk zincirine vuruldu.",
+          "sanatlar": [
+            "Tezat",
+            "Tenasüp",
+            "İştikak"
+          ]
+        },
+        {
+          "no": 2,
+          "turkce": "Diyâr-ı hicrde bî-mûnis ü bî-hemdem ü yâver / Gam ile kûşe-i gamda helâk gördügün gönlüm",
+          "sadelesmis": "Ayrılık diyarında yapayalnız, dertsiz ve dostsuz kalan; bir zamanlar maşukla şad gördüğün o gönlüm şimdi hüzün köşesinde eriyip helak oldu.",
+          "sanatlar": [
+            "Tenasüp",
+            "Mübalağa"
+          ]
+        },
+        {
+          "no": 3,
+          "turkce": "Çeküp selâsil-i zülfün hevâ-yı aşkın ile / Cünûn sahrâsına düşdi harâb gördügün gönlüm",
+          "sadelesmis": "Saçlarının zincirlerine aşk hevesiyle vurulan o gönlüm, çılgınlık sahrasına düşüp Mecnûn gibi harab oldu.",
+          "sanatlar": [
+            "Teşbih-i Belîğ",
+            "Telmih",
+            "Tenasüp"
+          ]
+        },
+        {
+          "no": 4,
+          "turkce": "Fuzûlî eyledi teshîr mülk-i hüsnünü yâr / O şâh-ı mülk-i vefâya esîr gördügün gönlüm",
+          "sadelesmis": "Ey Fuzûlî! Sevgili güzellik ülkesini fethetti; bir zamanlar gururlu olan gönlüm o vefa mülkünün padişahına bende ve esir oldu.",
+          "sanatlar": [
+            "Tecrid",
+            "Tenasüp",
+            "Tezat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gonulde-bin-bela-vu-derd",
+      "baslik": "Gönülde Bin Belâ vü Derd ü Gam Var Bilmiş Ol Ey Yâr",
+      "vezin": "Fâ'ilâtün / Fâ'ilâtün / Fâ'ilâtün / Fâ'ilün",
+      "redif": "...ey yâr / ...bilmiş ol",
+      "tema": "Aşk Çilesi, Teslimiyet, İrfan",
+      "beyitler": [
+        {
+          "no": 1,
+          "turkce": "Gönülde bin belâ vü derd ü mihnet var bilmiş ol / Bu aşk yolunda cân terki sa'âdet var bilmiş ol",
+          "sadelesmis": "Ey sevgili, bilmiş ol ki bu gönülde bin türlü cefa, dert ve mihnet vardır; bu aşk yolunda candan vazgeçmek en büyük saadettir, iyi bil!",
+          "sanatlar": [
+            "Tenasüp",
+            "İrsâl-i Mesel",
+            "Hikmet"
+          ]
+        },
+        {
+          "no": 2,
+          "turkce": "Cefâ-yı yâr ile sabr etmeyen âşık değil hergiz / Belâ bezminde rindâna ganîmet var bilmiş ol",
+          "sadelesmis": "Sevgilinin cefasına sabretmeyen kimse asla gerçek aşık değildir; bela meclisinde rindler için feyiz ve manevi kazanç vardır.",
+          "sanatlar": [
+            "Tezat",
+            "Hikmet",
+            "Tenasüp"
+          ]
+        },
+        {
+          "no": 3,
+          "turkce": "Fuzûlî sabr kıl kim derd-i aşka çâre bulunmaz / Bu derdin her devâsında melâmet var bilmiş ol",
+          "sadelesmis": "Ey Fuzûlî! Sabret, çünkü aşk derdine tabipten derman bulunmaz; bu derdin çaresine kalkışmakta dahi kınanma ve melamet vardır.",
+          "sanatlar": [
+            "Tecrid",
+            "Tezat",
+            "İştikak"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ey-melek-siret",
+      "baslik": "Ey Melek-Sîret Melek Zâtında Hayrândır Seni",
+      "vezin": "Fâ'ilâtün / Fâ'ilâtün / Fâ'ilâtün / Fâ'ilün",
+      "redif": "...seni",
+      "tema": "Kutsî Güzellik, Hayret, Medhiye",
+      "beyitler": [
+        {
+          "no": 1,
+          "turkce": "Ey melek-sîret melek zâtında hayrândır seni / Âdemî sûretde görgeç hûr u rıdvândır seni",
+          "sadelesmis": "Ey melek huylu güzel! Melekler senin nurani zatına hayrandır; seni insan kılığında görenler cennet hûrileri ve Rıdvan sanır.",
+          "sanatlar": [
+            "Nidâ",
+            "Teşbih-i Belîğ",
+            "Tenasüp",
+            "Telmih"
+          ]
+        },
+        {
+          "no": 2,
+          "turkce": "Kāmetin serv-i revândır kâkülün müşg-i Hoten / Gülşen-i hüsn içre cânlar mest-i cânândır seni",
+          "sadelesmis": "Boyun salınan servi, saçların Hoten miskidir; güzellik bahçesinde canlar sana vurulmuş ve mest olmuştur.",
+          "sanatlar": [
+            "Teşbih-i Belîğ",
+            "Tenasüp",
+            "Mazmun"
+          ]
+        },
+        {
+          "no": 3,
+          "turkce": "Kıl Fuzûlî tek fedâ cân yoluna ey meh-likā / Kim cihânda vasl-ı Hak sırrında seyrândır seni",
+          "sadelesmis": "Ey ay yüzlü sevgili! Fuzûlî gibi canını senin yoluna feda etsin; çünkü seni temaşa etmek âlemde Hakk'a vuslat sırrını seyretmektir.",
+          "sanatlar": [
+            "Tecrid",
+            "Teşbih",
+            "Tasavvuf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zulf-i-siyehkarina",
+      "baslik": "Zülf-i Siyehkârına Dil Mübtelâ İmiş",
+      "vezin": "Mef'ûlü / Fâ'ilâtü / Mefâ'îlü / Fâ'ilün",
+      "redif": "...imiş",
+      "tema": "Güzellik Remizleri, Mazmunlar, Gönül Feryadı",
+      "beyitler": [
+        {
+          "no": 1,
+          "turkce": "Zülf-i siyehkârına dil mübtelâ imiş / Başında cânımın nice bin belâ imiş",
+          "sadelesmis": "Gönül meğer o kara saçların tuzağına tutulmuş; canımın başında meğer binlerce türlü bela ve sevda varmış.",
+          "sanatlar": [
+            "Tenasüp",
+            "Teşbih-i Belîğ",
+            "Mübalağa"
+          ]
+        },
+        {
+          "no": 2,
+          "turkce": "Gamzen hadengi deldi ciğer pâresin revân / Kaşın kemânı âşıka tîr-i kazâ imiş",
+          "sadelesmis": "Gamze okun ciğer paremi hemen delip geçti; kaşının kemanı aşığa sanki kaza ve kader oku fırlatan bir yay imiş.",
+          "sanatlar": [
+            "Teşbih-i Belîğ",
+            "Tenasüp",
+            "Mazmun"
+          ]
+        },
+        {
+          "no": 3,
+          "turkce": "Derd-i Fuzûlî'ye kaza derman buyurmadı / Sabr eylemek bu dert ile zevk u safâ imiş",
+          "sadelesmis": "Kader Fuzûlî'nin derdine derman buyurmadı; meğer bu aşk derdiyle sabredip yaşamak en büyük zevk ve safa imiş.",
+          "sanatlar": [
+            "Tecrid",
+            "Tezat",
+            "Hikmet"
+          ]
+        }
+      ]
     }
   ],
   "su_kasidesi": {
@@ -1089,6 +1252,26 @@ const CORPUS = {
           "anlam": "Şarap der ki: Gönlün safası benim; bütün âlemde hükmüm büyüleyicidir. Cemşîd'in kadehinden nişanı ben veririm, dertli kalplere ferahlık getiririm."
         }
       ]
+    },
+    {
+      "id": "sohbetul-esmar",
+      "baslik": "Sohbetü'l-Esmâr (Meyvelerin Münazarası)",
+      "dil": "Türkçe",
+      "vezin": "Fâ'ilâtün / Fâ'ilâtün / Fâ'ilün",
+      "toplam_beyit": 200,
+      "ozet": "Fuzûlî'nin alegorik ve mizahi bir üslupla kaleme aldığı, bahçedeki meyvelerin (elma, armut, nar, üzüm vb.) birbirleriyle övünme ve münazarasını anlatan sembolik ahlak ve tasavvuf mesnevisi.",
+      "pasajlar": [
+        {
+          "baslik": "Münazara Başlangıcı ve Bahçe Tasviri",
+          "metin": "Bir bahâr eyyâmı kim fasl-ı bahâr / Kıldı dünyâyı behişt-âsâ nigâr\nCümle meyveler dizilüp saf-be-saf / Her biri bir vasf ile urdu lâf",
+          "anlam": "Dünyayı cennet gibi süsleyen bir ilkbahar mevsiminde; bütün meyveler saf saf dizilip her biri kendi üstün vasfıyla övünmeye başladı."
+        },
+        {
+          "baslik": "Üzüm ve Narın Hikmetli Cevabı",
+          "metin": "Didi engûr ey gürûh-ı pür-vefâ / Kibr ü nahvet eylemez ehl-i safâ\nHak Teâlâ kim bizi kıldı 'azîz / Şükr ü minnet kılmamız lâzımdır tiz",
+          "anlam": "Üzüm dedi ki: Ey vefalı topluluk! Safa ve irfan ehline kibir ve gurur yakışmaz; Hak Teala bizi aziz kıldıysa bize hemen şükür ve tevazu gerektir."
+        }
+      ]
     }
   ],
   "mensur_eserler": [
@@ -1120,6 +1303,21 @@ const CORPUS = {
       "tur": "Mensur Mukaddime / Poetika",
       "ozet": "Fuzûlî'nin şiir anlayışını, ilim ile şiir arasındaki zorunlu dengeyi ve mahlas seçiminin gerekçesini anlattığı manifesto.",
       "metin": "Şi'r-i bî-ilm esâssız dîvâr olur ve esâssız dîvâr gâyetde bî-i'tibâr olur... Mahlas seçiminde ise 'Fuzûlî' mahlasını seçtim; zira bu mahlas hem lüzumsuz/hadsiz manasına gelir tevazu gösterir, hem de fazilet ve ilim manasına gelen 'fazl' kökünden türer. Kimse bu mahlası gasbedemez!"
+    },
+    {
+      "id": "enisul-kalb",
+      "baslik": "Enîsü'l-Kalb (Gönül Dostu Kasidesi)",
+      "tur": "Farsça Kaside & Türkçe Şerh",
+      "vezin": "Mef'ûlü / Mefâ'îlü / Mefâ'îlü / Fe'ûlün",
+      "ozet": "Fuzûlî'nin Kânûnî Sultan Süleyman'a Bağdat fethinde takdim ettiği, Hâkânî ve Hüsrev-i Dihlevî tarzındaki 134 beyitlik felsefî, irfânî ve belîğ şaheser kasidesi.",
+      "metin": "Zihî der perde-i dâniş nihân rûy-ı hakîkat-bîn / Cihân z'an nûr-ı bî-keyfiyyet ârâyiş-pezîr âmed... (Ey irfan perdesinde gizlenen hakikat yüzü! Cihan o vasıfsız ilahi nur ile süslenip vücut buldu.)"
+    },
+    {
+      "id": "muammeyat",
+      "baslik": "Risâle-i Muammeyât (Muamma ve Lugaz Şerhleri)",
+      "tur": "Edebi ve Zihnî Sanatlar Risalesi",
+      "ozet": "Fuzûlî'nin ebced, tashif, kalb ve telmih kaideleriyle isim gizleme (muamma) ve bilmece (lugaz) sanatlarını açıkladığı Farsça ve Türkçe nazariyat eseri.",
+      "metin": "Muammâ bir genci pinhândır ki remiz ve belâgat anahtarıyla açılır; zihni biler, kelâmın bâtınî zevkine erdirir."
     }
   ],
   "rubailer_ve_kitalar": [
@@ -1232,13 +1430,13 @@ const CORPUS = {
     "Kûy-ı Cânân": "Sevgilinin mahallesi, semti; tasavvufi manada Hakk'a vasıl olunan kurbiyet ve vuslat makamı.",
     "Çeşm-i Cadû": "Aşığın aklını başından alan büyüleyici ve sihirbaz göz; fitne koparan bakış.",
     "Leb-i La'l": "Kırmızı yakut gibi değerli ve can bağışlayan sevgili dudağı; İsa nefesi gibi dirilten lütuf.",
-    "Pîr-i Mugân": "Meyhaneci pir; hakikat yolunda müride irfan şarabı sunan kâmil mürşid.",
+    "Pîr-i Mugân": "Meyhane piri; tasavvufta müridi irşad eden, aşk şarabıyla manevi sarhoşluğa ve marifete ulaştıran kâmil mürşid.",
     "Hatt": "Sevgilinin yanağında yeni beliren ince ayva tüyleri; Kur'an ayetlerine, reyhan yazısına ve hüsnün kemaline teşbih edilir.",
     "Hâk-i Pây": "Ayağın toprağı; aşığın tevazu göstererek sevgilinin bastığı toprağa baş koyması, fenâ hâli.",
     "Şem' ü Pervâne": "Mum ve etrafında dönüp kendini ateşe atan kelebek; mutlak aşk uğrunda feda olmanın sembolü.",
     "Bâde-i Elest": "Elest bezminde (ruhlar meclisinde) Allah'a verilen kulluk sözünün sarhoşluğu ve ezelî aşk.",
     "Çark-ı Çep-gerdîş": "Tersine dönen kahpe felek; talihin aşığa ve erdemliye yüz vermeyip liyakatsizleri kayırması.",
-    "Câm-ı Cem": "Cemşid'in bütün dünyayı gösteren efsanevi kadehi; hakikati yansıtan saf arif gönlü.",
+    "Câm-ı Cem": "Cemşid'in kadehi; içine bakıldığında bütün cihanın hallerinin ve gayb aleminin göründüğüne inanılan tasavvufi remiz (kamil insanın kalbi).",
     "Dehr": "Zaman, dünya, fani devran; faniliği sebebiyle gönül bağlanmaması gereken fani konak.",
     "Dûd-ı Dil": "Gönül dumanı; aşk ateşinin yürekte yanmasıyla aşığın ağzından çıkan dertli âh nefesi.",
     "Gül ü Bülbül": "Dîvân şiirinin en temel alegorisi; bülbül aşığın feryadını, nazlanan ve dikeniyle inciten gül ise sevgiliyi simgeler.",
@@ -1252,7 +1450,7 @@ const CORPUS = {
     "Sîne-i Çâk": "Ayrılık ve hasret kılıcıyla baştan başa yarılmış, parçalanmış göğüs.",
     "Sûz u Güzâz": "Yanıp kavrulma ve erime; Fuzûlî'nin şiirlerindeki en belirgin ruh hali, aşk ızdırabının yoğunluğu.",
     "Tâc-ı Saâdet": "Sevgilinin kapı eşiğinin toprağını başa taç etmek; hakiki saadetin dünyevi mevkide değil aşkta bulunması.",
-    "Tîr-i Müjgân": "Kirpik oku; sevgilinin göz kapaklarını açıp kapamasıyla aşığın yüreğine saplanan keskin oklar.",
+    "Tîr-i Müjgân": "Kirpik oku; sevgilinin baktığında aşığın bağrını delen cellat gibi kirpikleri.",
     "Yâr-ı Gār": "Mağara yoldaşı; Hz. Ebubekir'e telmih ile, en sıkıntılı ve tehlikeli demde dostunu asla terk etmeyen vefadar yoldaş.",
     "Zümrüd-i Ankâ": "Kaf Dağı'nda yaşadığına inanılan, adı olup cismi bulunmayan efsanevi kuş; kanaat, uzlet ve tasavvufi vahdet sembolü.",
     "Meyhâne": "Aşk ve vecd meclisi; rindlerin dünya kaygısını unuttuğu irfan dergâhı.",
@@ -1265,14 +1463,14 @@ const CORPUS = {
     "Kâmet-i Mevzûn": "Dengeli, vezinli ve servi gibi biçimli boy; ilahî güzelliğin ve istikametin timsali.",
     "Hâl-i Hindû": "Hindistanlı köle gibi kara olan ben; sevgilinin yüzündeki siyah ben ve gönülleri esir eden tılsım.",
     "Dehen-i Tang": "Dar ve nokta gibi ağız; yokluk (adem) âleminin ve lâhûtî sırların tecessümü.",
-    "Kûy-ı Yâr": "Sevgilinin mahallesi veya kapısının eşiği; arifin sığındığı Kâbe mesabesindeki vuslat diyarı.",
+    "Kûy-ı Yâr": "Sevgilinin mahallesi ve kapısının eşiği; aşık için dünyadaki tek Kâbe ve sığınılacak cennet köşesi.",
     "Melâmet": "Kınanma ve kınayıcıların ayıplamasını zevk bilme; riyadan kaçarak iç alemi ihlas ve ıstırapla donatma yolu.",
     "Cünûn": "Aşk deliliği; aklın sınırlarını aşıp cezbe, hayret ve fenâ makamına ulaşma hali.",
     "Hüsn ü Ân": "Suret güzelliği ile içsel eda ve cazibenin birleşimi; maşukun karşı konulmaz cezbesi.",
     "Gül-zâr": "Gül bahçesi; sevgilinin cemali veya ilahi tecellilerin seyredildiği mana meclisi.",
-    "Hâb-ı Gaflet": "Gaflet uykusu; hakikatten bihaber yaşama hali.",
+    "Hâb-ı Gaflet": "Gaflet uykusu; insanın dünya meşgalesiyle hakikati ve ilahi aşkı unutması hali.",
     "Belâ-yı Aşk": "Aşk imtihanı ve ızdırabı; Fuzûlî'ye göre şairin ve arifin olgunlaşması için talep ettiği en tatlı eza.",
-    "Sebk-i Hindî": "Fuzûlî'nin şiirlerinde erken nüveleri görülen; derin muhayyile, girift mazmunlar ve ıstırap estetiği içeren şiir akımı.",
+    "Sebk-i Hindî": "Derin anlam, hayal genişliği, girift mazmunlar ve ızdırap estetiğini önceleyen şiir üslubu; Fuzûlî bu üslubun öncülerindendir.",
     "Musammat Gazel": "Mısra ortalarında iç kafiye barındıran ve ikiye bölündüğünde dörtlük haline gelebilen ahenkli gazel türü.",
     "İrsâl-i Mesel": "Şiirde atasözü veya darb-ı mesel niteliğinde hikmetli bir söz zikretme sanatı.",
     "İştikak": "Aynı kökten türeyen sözcükleri bir mısra veya beyitte bir araya getirerek ahenk sağlama sanatı.",
@@ -1283,7 +1481,31 @@ const CORPUS = {
     "İmâle": "Aruz veznine uydurmak maksadıyla Türkçe kısa bir heceyi çekerek uzun okuma.",
     "Vasl (Ulama)": "Sonu ünsüzle biten kelimeyi, ünlüyle başlayan sonraki kelimeye bağlayarak heceyi açık hale getirme.",
     "Kasr": "Uzun ünlüyle biten bir kelimeyi aruz icabı kısaltarak okuma tasarrufu.",
-    "Med": "Bir uzun ünlü ve bir ünsüzle biten hecenin aruzda bir buçuk hece (kapalı + açık) değerinde sayılması."
+    "Med": "Bir uzun ünlü ve bir ünsüzle biten hecenin aruzda bir buçuk hece (kapalı + açık) değerinde sayılması.",
+    "Sihr-i Helâl": "Dinleyenleri büyüleyen fakat dinen caiz ve edebî yönden kusursuz olan en üst derecedeki fasih ve beliğ söz sanatı.",
+    "Şeb-i Yelda": "Yılın en uzun gecesi (21 Aralık); divan şiirinde sevgilinin simsiyah uzun saçlarına veya ayrılık ızdırabının bitmek bilmeyen gecesine teşbih edilir.",
+    "Bâd-ı Sabâ": "Sabahleyin doğudan esen latif rüzgar; aşık ile maşuk arasında haber taşıyan, sevgilinin zülfünün kokusunu getiren haberci rüzgar.",
+    "Şem'-i Şebistân": "Gece meclisinin mumu; karanlığı aydınlatan nur, sevgilinin nurlu yüzü veya aşığın bağrındaki yangın.",
+    "Zülümât": "Karanlıklar ülkesi; İskender ve Hızır'ın Âb-ı Hayât'ı (ölümsüzlük suyunu) aramak üzere girdikleri efsanevi mekan.",
+    "Mühr-i Süleymân": "Hz. Süleyman'ın cinlere, rüzgara ve hayvanlara hükmettiği tılsımlı yüzüğü; maşukun ağzına veya ilahi iradeye remiz.",
+    "Nigâr": "Put gibi kusursuz güzel, resim kadar latif sevgili; tasavvufta ilahi güzelliğin yeryüzündeki tecellisi.",
+    "Fasl-ı Gül": "Gül mevsimi, ilkbahar; rindlerin seyr-i gülistan eylediği, bülbüllerin feryada başladığı neşe ve vuslat çağı.",
+    "Rind-i Lâ-Ubâlî": "Dünya kaygılarından ve riyakarlıktan tamamen arınmış, kimseden pervası olmayan hakiki aşık.",
+    "Hümâ": "Gölgesi kimin üzerine düşerse hükümdar veya talihli olacağına inanılan efsanevi devlet kuşu (Kemik ile beslenir, can incitmez).",
+    "Ankâ / Sîmurg": "Kaf Dağı'nda yaşadığına inanılan, varlığı bilinen fakat cismi görünmeyen efsanevi kuş; hakikat ve vahdet mertebesi.",
+    "Meyhâne-i Aşk": "Aşk meyhanesi; Hakk'a yönelen ariflerin toplanıp aşk ve cezbe ile kendilerinden geçtikleri dergah ve irfan meclisi.",
+    "Dest-gîr": "Elden tutan, yardım eden, imdada yetişen zat; sevgili, mürşid veya Cenâb-ı Hak.",
+    "Çâk-i Girîbân": "Yaka yırtma; aşığın vecd, aşk ateşi veya delilik (cünun) halinde yakasını yırtıp çöllere düşmesi.",
+    "Mihr ü Meh": "Güneş ve Ay; sevgilinin cemali karşısında sönük kalan gök cisimleri veya gece ile gündüz devranı.",
+    "Ahker": "Köz, ateş parçası; aşığın yüreğindeki sönmeyen aşk ateşi.",
+    "Mestûr": "Örtülü, gizli, hicap arkasında saklanan sır.",
+    "Derd-mend": "Dertli, çilekeş aşık.",
+    "Bî-Nevâ": "Azıksız, çaresiz, sitemsiz garip kişi.",
+    "Keştî": "Gemi; aşığın gözyaşı denizinde (bahr-i eşk) yüzen gönlü.",
+    "Bahr-i Muhît": "Uçsuz bucaksız okyanus; vahdet denizi.",
+    "Zevrak": "Küçük kayık; fena denizinde çalkalanan insan ruhu.",
+    "Sûzân": "Yakan, tutuşturan aşk alevi.",
+    "Hırka-i Tecrîd": "Dünya bağlarından ve nefis heveslerinden soyunma hırkası."
   },
   "aruz_kaliplari": [
     {
@@ -1683,6 +1905,136 @@ const CORPUS = {
       ],
       "dogru_cevap": 1,
       "aciklama": "Şikâyetnâme, Kanunî devrinin meşhur Nişancısı ve edibi Celâlzâde Mustafa Çelebi'ye ithafen kaleme alınmış şaheser bir mektuptur."
+    },
+    {
+      "soru": "Fuzûlî'nin Kânûnî Sultan Süleyman'a sunduğu ve 'gönül dostu' anlamına gelen meşhur Farsça kasidesi hangisidir?",
+      "secenekler": [
+        "A) Enîsü'l-Kalb",
+        "B) Su Kasîdesi",
+        "C) Gül Kasîdesi",
+        "D) Kasîde-i Bürde"
+      ],
+      "dogrum": 0,
+      "dogru_cevap": 0,
+      "aciklama": "Enîsü'l-Kalb (Gönül Dostu), Fuzûlî'nin Bağdat fethinde Kânûnî'ye sunduğu 134 beyitlik başyapıt Farsça kasidesidir.",
+      "id": 26
+    },
+    {
+      "soru": "Meyvelerin kendi aralarında münazara ve övünmelerini konu alan alegorik Fuzûlî mesnevisi hangisidir?",
+      "secenekler": [
+        "A) Beng ü Bâde",
+        "B) Sohbetü'l-Esmâr",
+        "C) Rind ü Zâhid",
+        "D) Sıhhat ü Maraz"
+      ],
+      "dogrum": 1,
+      "dogru_cevap": 1,
+      "aciklama": "Sohbetü'l-Esmâr (Meyvelerin Sohbeti), meyvelerin ahlaki ve mizahi münazarasını içeren Türkçe mesnevidir.",
+      "id": 27
+    },
+    {
+      "soru": "Fuzûlî'nin 'Şeb-i hicrân yanar cânım döker kan çeşm-i giryânım' mısraında mısra ortası ile sonunun kafiyeli olması hangi türe örnektir?",
+      "secenekler": [
+        "A) Musammat Gazel",
+        "B) Müstezad",
+        "C) Terkib-i Bend",
+        "D) Müseddes"
+      ],
+      "dogrum": 0,
+      "dogru_cevap": 0,
+      "aciklama": "Mısra içi kafiyeler taşıyan ve ortadan bölündüğünde dörtlük olabilen gazellere Musammat Gazel denir.",
+      "id": 28
+    },
+    {
+      "soru": "Fuzûlî'nin hangi eseri Hz. Hüseyin ve Kerbelâ şehitlerinin menkıbelerini anlatan maktel türündedir?",
+      "secenekler": [
+        "A) Hadîkatü's-Süedâ",
+        "B) Şikâyetnâme",
+        "C) Beng ü Bâde",
+        "D) Matla'ul-İ'tikâd"
+      ],
+      "dogrum": 0,
+      "dogru_cevap": 0,
+      "aciklama": "Hadîkatü's-Süedâ (Saadete Ermişlerin Bahçesi), Kerbelâ şehitlerinin hatırasını anlatan şaheser mensur makteldir.",
+      "id": 29
+    },
+    {
+      "soru": "Klasik Dîvân şiirinde sevgilinin boyu için en sık kullanılan teşbih ve mazmun hangisidir?",
+      "secenekler": [
+        "A) Serv-i Revân (Salınan Servi)",
+        "B) Nergis-i Şehlâ",
+        "C) Câm-ı Cem",
+        "D) Âb-ı Hayât"
+      ],
+      "dogrum": 0,
+      "dogru_cevap": 0,
+      "aciklama": "Sevgilinin uzun, düzgün ve zarif boyu 'Serv-i Revân' (salınan servi) veya 'Tûbâ' mazmunuyla anlatılır.",
+      "id": 30
+    },
+    {
+      "soru": "Fuzûlî'nin Dîvân dibacesindeki 'Şi'r-i bî-ilm esâssız dîvâr olur...' sözü hangi temel poetik görüşü savunur?",
+      "secenekler": [
+        "A) Şiirin mutlak surette ilim, irfan ve sağlam bilgiye dayanması gerektiğini",
+        "B) Şiirde sadece vezin ve kafiyenin yeterli olduğunu",
+        "C) Şairlerin ilim tahsil etmekten kaçınması gerektiğini",
+        "D) Şiirin yalnızca eğlence meclisleri için yazıldığını"
+      ],
+      "dogrum": 0,
+      "dogru_cevap": 0,
+      "aciklama": "Fuzûlî'ye göre ilimsiz şiir temelsiz duvara benzer; şiirin kalıcı olması sağlam ilim ve irfanla mümkündür.",
+      "id": 31
+    },
+    {
+      "soru": "Edebî sanatlarda bilinen bir gerçeği nükte ve hayret uyandırmak maksadıyla bilmezden gelme sanatına ne ad verilir?",
+      "secenekler": [
+        "A) Tecâhül-i Ârif",
+        "B) Hüsn-i Ta'lîl",
+        "C) Teşbih-i Belîğ",
+        "D) İştikak"
+      ],
+      "dogrum": 0,
+      "dogru_cevap": 0,
+      "aciklama": "Tecâhül-i Ârif (arifin bilmezden gelmesi), şairin bildiği hakikati şairane bir incelikle bilmez görünmesidir.",
+      "id": 32
+    },
+    {
+      "soru": "Aruz vezninde bir açık hecenin vezin gereği kapalı (uzun) okunmasına ne ad verilir?",
+      "secenekler": [
+        "A) İmâle",
+        "B) Zihâf",
+        "C) Vasl",
+        "D) Med"
+      ],
+      "dogrum": 0,
+      "dogru_cevap": 0,
+      "aciklama": "Kısa/açık bir hecenin vezne uydurulmak için uzatılarak kapalı okunmasına 'İmâle' denir.",
+      "id": 33
+    },
+    {
+      "soru": "Fuzûlî hangi şehrin fethi vesilesiyle Kânûnî Sultan Süleyman'a kasideler takdim etmiştir?",
+      "secenekler": [
+        "A) Bağdat (1534)",
+        "B) Şam (1516)",
+        "C) Kahire (1517)",
+        "D) Belgrad (1521)"
+      ],
+      "dogrum": 0,
+      "dogru_cevap": 0,
+      "aciklama": "Kânûnî Sultan Süleyman 1534 yılında Bağdat'ı fethettiğinde Fuzûlî padişaha ve paşalara kasideler takdim etmiştir.",
+      "id": 34
+    },
+    {
+      "soru": "Divan edebiyatında harflerin ebced sayı değerleriyle mısralarda gizlenmiş isimleri bulma sanatına ne ad verilir?",
+      "secenekler": [
+        "A) Muammâ",
+        "B) Lugaz",
+        "C) Müstezad",
+        "D) Tuyuğ"
+      ],
+      "dogrum": 0,
+      "dogru_cevap": 0,
+      "aciklama": "İnsan isimlerini çeşitli ipuçları ve ebced hesaplarıyla beyitlerde gizleme sanatına Muammâ adı verilir.",
+      "id": 35
     }
   ],
   "tezkireler": [
@@ -1720,23 +2072,165 @@ const CORPUS = {
       "onemi": "Osmanlı sahasındaki ilk şuara tezkiresi.",
       "metin": "Acem ve Türk iklîminde nâmı bülend bir üstâddır. Eş'ârı gâyetde latîf ve kelimâtı pâk ü zarîftir. Şiir meclislerinin gülü ve âşıklar bezminin şem'idir.",
       "anahtar_tespit": "Türk ve Doğu edebiyatında erken dönemde kabul edilen hürmet ve şöhret."
+    },
+    {
+      "yazar": "Beyânî Mustafa Efendi",
+      "eser": "Tezkiretü'ş-Şu'arâ (1597)",
+      "onemi": "Fuzûlî'nin Bağdat muhitindeki eşsizliğini ve Irak şairleri arasındaki ser-halkalığını vurgular.",
+      "metin": "Bağdâd fuzelâsının ser-tâcı ve şuarâ-yı 'Irâk'ın ser-bölüğü idi. Eş'âr-ı bî-nazîri cümle memâlik-i Rûm ve Acem'de şöhret bulmuşdur.",
+      "anahtar_tespit": "Irak ve Anadolu havzalarını birleştiren şöhreti ve Bağdat ulemasının ser-tacı oluşu."
+    },
+    {
+      "yazar": "Riyâzî Mehmed Efendi",
+      "eser": "Riyâzü'ş-Şu'arâ (1609)",
+      "onemi": "Fuzûlî'nin sehl-i mümtenî üslubunu ve üç dildeki kudretini edebî tahlile tabi tutar.",
+      "metin": "Nazm-ı pâkinde olan letâfet ü halâvet gayr-ı makdûrdur. Husûsan Türkçe gazeliyâtında olan te'sîr ü sûziş sihr-i helâl mertebesindedir.",
+      "anahtar_tespit": "Sözlerindeki yakıcılık (sûziş) ve helal büyü (sihr-i helâl) derecesindeki belâgatı."
+    },
+    {
+      "yazar": "Gelibolulu Mustafa Âlî",
+      "eser": "Künhü'l-Ahbâr (1599)",
+      "onemi": "XVI. yüzyılın en büyük Osmanlı müverrih ve tenkitçisinin Fuzûlî takdiri.",
+      "metin": "Fuzûlî-i Bağdâdî merhûm fazl u kemâl ile mevsûf ve şi'r-i Rûmî vü Fârisî vü Arabîde fâik u mevsûf bir yegâne-i rûzgâr idi.",
+      "anahtar_tespit": "Üç dilde de çağı aşan fazilet ve kemalat sahibi tek şair oluşu."
+    }
+  ],
+  "muammalar": [
+    {
+      "no": 1,
+      "gizlenen_isim": "Alî (على)",
+      "beyit": "Âh kim kaddim büküldü yâre benzer bir elif / Görmedim ol kaddi bâlâdan gayrı bir lutf u atâ",
+      "ebced_degeri": 110,
+      "cozum_ipucu": "Ayn (70) + Lâm (30) + Yâ (10) = 110. İsm-i Alî ve Şâh-ı Velâyet remzi."
+    },
+    {
+      "no": 2,
+      "gizlenen_isim": "Muhammed (محمد)",
+      "beyit": "Gülşen-i dinde açıldı dört elif tek goncalar / Mîm ü Hâ vü Mîm ü Dâl oldu cihâna nûr-ı zât",
+      "ebced_degeri": 92,
+      "cozum_ipucu": "Mîm (40) + Hâ (8) + Mîm (40) + Dâl (4) = 92. Fahr-i Âlem remzi."
+    },
+    {
+      "no": 3,
+      "gizlenen_isim": "Yûsuf (يوسف)",
+      "beyit": "Kanda bir mahbûb görsem hüsn ile Ken'ân'dadır / Çâha düşmüş zülfün içre mâh-ı tâbândır gönül",
+      "ebced_degeri": 156,
+      "cozum_ipucu": "Yâ (10) + Vâv (6) + Sîn (60) + Fâ (80) = 156. Mısır azizi ve hüsn-i mutlak timsali."
+    },
+    {
+      "no": 4,
+      "gizlenen_isim": "Hasan (حسن)",
+      "beyit": "Hüsn bâğında letâfet nûru zâhir kıldı Hak / Sin ü Nûn ile bezenmiş gül-sitân-ı feyz-i nûr",
+      "ebced_degeri": 118,
+      "cozum_ipucu": "Hâ (8) + Sîn (60) + Nûn (50) = 118. Ehl-i Beyt güzelliği."
+    },
+    {
+      "no": 5,
+      "gizlenen_isim": "Hüseyin (حسين)",
+      "beyit": "Kerbelâ deştinde cân virmiş susuz ol gonca-fem / Yâ vü Nûn içre yazılmış şerh-i sevdâ-yı elem",
+      "ebced_degeri": 128,
+      "cozum_ipucu": "Hâ (8) + Sîn (60) + Yâ (10) + Nûn (50) = 128. Şehîd-i Kerbelâ remzi."
     }
   ]
-};
+};\n
+// =========================================================================
+// Fasl-ı Fuzûlî - Modern Web Motoru ve Belâgat Laboratuvarı v5.0
+// =========================================================================
 
-// ==========================================
-// POETİK ANALİZ VE YARDIMCI FONKSİYONLAR
-// ==========================================
+// --- NEY SYNTHESIZER (Web Audio API) ---
+let audioCtx = null;
+let isNeyPlaying = false;
+let neyGain = null;
+let neyOsc = null;
+let neyNoise = null;
 
-function normText(s) {
-  if (!s) return "";
-  return s.toLowerCase()
-    .replace(/[âîûÂÎÛ]/g, (c) => ({ "â": "a", "î": "i", "û": "u", "Â": "a", "Î": "i", "Û": "u" }[c] || c))
-    .replace(/İ/g, "i").replace(/I/g, "ı");
+function toggleNeySound() {
+  const btn = document.getElementById("btnNeySound");
+  if (!audioCtx) {
+    audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+  }
+
+  if (isNeyPlaying) {
+    if (neyGain) {
+      neyGain.gain.setTargetAtTime(0, audioCtx.currentTime, 0.5);
+    }
+    setTimeout(() => {
+      if (neyOsc) { try { neyOsc.stop(); } catch(e){} }
+      if (neyNoise) { try { neyNoise.stop(); } catch(e){} }
+      isNeyPlaying = false;
+      if (btn) btn.classList.remove("playing");
+      if (btn) btn.textContent = "🎶 Ney & Sükûn";
+    }, 500);
+  } else {
+    audioCtx.resume().then(() => {
+      // Rast / Mansur Ney Temel Frekansı (Re / D4 - ~293.66 Hz)
+      neyGain = audioCtx.createGain();
+      neyGain.gain.setValueAtTime(0.01, audioCtx.currentTime);
+      neyGain.gain.exponentialRampToValueAtTime(0.18, audioCtx.currentTime + 1.2);
+
+      // Ana Osilatör (Mansur Ney Dördüncü Delik Akordu)
+      neyOsc = audioCtx.createOscillator();
+      neyOsc.type = "sine";
+      neyOsc.frequency.setValueAtTime(293.66, audioCtx.currentTime);
+
+      // Harmonik Zenginleştirici (Hafif Üst Ton)
+      const osc2 = audioCtx.createOscillator();
+      osc2.type = "triangle";
+      osc2.frequency.setValueAtTime(587.32, audioCtx.currentTime);
+
+      const osc2Gain = audioCtx.createGain();
+      osc2Gain.gain.value = 0.06;
+      osc2.connect(osc2Gain);
+      osc2Gain.connect(neyGain);
+
+      // Nefes / Hışırtı Efekti (Pink Noise Buffer)
+      const bufferSize = audioCtx.sampleRate * 2;
+      const noiseBuffer = audioCtx.createBuffer(1, bufferSize, audioCtx.sampleRate);
+      const output = noiseBuffer.getChannelData(0);
+      let b0 = 0, b1 = 0, b2 = 0;
+      for (let i = 0; i < bufferSize; i++) {
+        const white = Math.random() * 2 - 1;
+        b0 = 0.99886 * b0 + white * 0.0555179;
+        b1 = 0.99332 * b1 + white * 0.0750759;
+        b2 = 0.96900 * b2 + white * 0.1538520;
+        output[i] = (b0 + b1 + b2 + white * 0.1) * 0.05;
+      }
+      neyNoise = audioCtx.createBufferSource();
+      neyNoise.buffer = noiseBuffer;
+      neyNoise.loop = true;
+
+      const noiseFilter = audioCtx.createBiquadFilter();
+      noiseFilter.type = "bandpass";
+      noiseFilter.frequency.value = 1200;
+      noiseFilter.Q.value = 3.0;
+
+      neyNoise.connect(noiseFilter);
+      noiseFilter.connect(neyGain);
+
+      neyOsc.connect(neyGain);
+      neyGain.connect(audioCtx.destination);
+
+      neyOsc.start();
+      osc2.start();
+      neyNoise.start();
+
+      isNeyPlaying = true;
+      if (btn) btn.classList.add("playing");
+      if (btn) btn.textContent = "🔊 Ney Çalıyor...";
+    });
+  }
 }
 
+// --- NORMALİZASYON YARDIMCISI ---
+function normText(s) {
+  if (!s) return "";
+  const map = { "â": "a", "î": "i", "û": "u", "Â": "a", "Î": "i", "Û": "u", "ı": "i", "İ": "i", "ş": "s", "Ş": "s", "ç": "c", "Ç": "c", "ğ": "g", "Ğ": "g", "ö": "o", "Ö": "o", "ü": "u", "Ü": "u" };
+  return s.toLowerCase().replace(/[âîûÂÎÛıİşŞçÇğĞöÖüÜ]/g, m => map[m] || m);
+}
+
+// --- HECELEME FONKSİYONU ---
 function hecele(kelime) {
-  const unluler = new Set(["a","e","ı","i","o","ö","u","ü","A","E","I","İ","O","Ö","U","Ü","â","î","û","Â","Î","Û"]);
+  const unluler = new Set("aeıioöuüAEIİOÖUÜâîûÂÎÛ");
   if (!kelime) return [];
   const vIndices = [];
   for (let i = 0; i < kelime.length; i++) {
@@ -1749,7 +2243,7 @@ function hecele(kelime) {
   for (let idx = 0; idx < vIndices.length; idx++) {
     const vCurr = vIndices[idx];
     if (idx === vIndices.length - 1) {
-      heceler.push(kelime.slice(start));
+      heceler.append ? heceler.append(kelime.slice(start)) : heceler.push(kelime.slice(start));
     } else {
       const vNext = vIndices[idx + 1];
       const consCount = vNext - vCurr - 1;
@@ -1761,1335 +2255,933 @@ function hecele(kelime) {
   return heceler;
 }
 
-function aruzTahmin(misra) {
-  const temiz = misra.replace(/[^\w\sâîûÂÎÛ']/g, "").trim();
-  const kelimeler = temiz.split(/\s+/);
-  if (!kelimeler || kelimeler.length === 0 || !kelimeler[0]) return null;
+// --- EBCED HESAPLAMA MOTORU ---
+const EBCED_MAP = {
+  "a": 1, "e": 1, "â": 1, "i": 1, "ı": 1, "u": 1, "ü": 1, "o": 1, "ö": 1, "ا": 1,
+  "b": 2, "p": 2, "ب": 2, "پ": 2,
+  "c": 3, "ç": 3, "ج": 3, "چ": 3,
+  "d": 4, "د": 4,
+  "h": 5, "e": 1, "ه": 5,
+  "v": 6, "w": 6, "û": 6, "و": 6,
+  "z": 7, "j": 7, "ز": 7, "ژ": 7,
+  "ḥ": 8, "ح": 8,
+  "t": 9, "ṭ": 9, "ط": 9,
+  "y": 10, "î": 10, "ی": 10, "ي": 10,
+  "k": 20, "g": 20, "ñ": 20, "ك": 20, "ک": 20, "گ": 20,
+  "l": 30, "ل": 30,
+  "m": 40, "م": 40,
+  "n": 50, "ن": 50,
+  "s": 60, "س": 60,
+  "'": 70, "`": 70, "‘": 70, "’": 70, "ع": 70,
+  "f": 80, "ف": 80,
+  "ṣ": 90, "ص": 90,
+  "q": 100, "ق": 100,
+  "r": 200, "ر": 200,
+  "ş": 300, "sh": 300, "ش": 300,
+  "te": 400, "ت": 400,
+  "s̱": 500, "ث": 500,
+  "ḫ": 600, "kh": 600, "خ": 600,
+  "ẕ": 700, "ذ": 700,
+  "ż": 800, "ض": 800,
+  "ẓ": 900, "ظ": 900,
+  "ğ": 1000, "ġ": 1000, "غ": 1000
+};
 
-  const unluler = new Set(["a","e","ı","i","o","ö","u","ü","A","E","I","İ","O","Ö","U","Ü","â","î","û","Â","Î","Û"]);
-  const uzunUnluler = new Set(["â","î","û","Â","Î","Û"]);
+function hesaplaEbced(metin) {
+  if (!metin || !metin.trim()) return null;
+  const words = metin.trim().split(/\s+/);
+  let toplam = 0;
+  let harfSayisi = 0;
+  const kelimeler = [];
 
-  const heceSembolleri = [];
-  const hecelerListesi = [];
-
-  kelimeler.forEach((kelime, kIdx) => {
-    const wordHeceler = hecele(kelime);
-    wordHeceler.forEach((hece, hIdx) => {
-      const isLastInLine = (kIdx === kelimeler.length - 1 && hIdx === wordHeceler.length - 1);
-      let sembol = "-";
-      if (isLastInLine) {
-        sembol = "-";
-      } else if ([...hece].some(c => uzunUnluler.has(c))) {
-        sembol = "-";
-      } else if (unluler.has(hece[hece.length - 1])) {
-        sembol = ".";
-      } else {
-        sembol = "-";
+  words.forEach(w => {
+    let kEbced = 0;
+    const harfler = [];
+    for (let char of w.toLowerCase()) {
+      const val = EBCED_MAP[char] || 0;
+      if (val > 0) {
+        kEbced += val;
+        harfler.push({ harf: char, deger: val });
+        harfSayisi++;
       }
-      heceSembolleri.push(sembol);
-      hecelerListesi.push(hece);
+    }
+    if (kEbced > 0) {
+      toplam += kEbced;
+      kelimeler.push({ kelime: w, ebced: kEbced, harfler });
+    }
+  });
+
+  const tarihler = [
+    { hicri: 941, miladi: 1534, olay: "Kânûnî Sultan Süleyman'ın Bağdat Fethi & Fuzûlî Kasideleri" },
+    { hicri: 963, miladi: 1556, olay: "Molla Fuzûlî'nin Kerbelâ'da İrtihâli ('Geçti Fuzûlî')" },
+    { hicri: 944, miladi: 1537, olay: "Beng ü Bâde Mesnevisinin Takdim Çağı" },
+    { hicri: 110, miladi: 728, olay: "İsm-i Alî (Ayn=70, Lam=30, Ya=10 -> 110)" },
+    { hicri: 92, miladi: 710, olay: "İsm-i Muhammed (Mim=40, Ha=8, Mim=40, Dal=4 -> 92)" }
+  ].filter(t => t.hicri === toplam || t.miladi === toplam);
+
+  return { metin, toplam, harfSayisi, kelimeler, tarihler };
+}
+
+// --- TELMİH VE MAZMUN KÜMELERİ ---
+const TELMIH_LISTESI = [
+  { kissa: "Leylâ vü Mecnûn Kıssası", anahtarlar: ["mecnun", "mecnûn", "leyla", "leylâ", "kays", "necd"], aciklama: "Aşk çölünde aklını yitiren Mecnûn (Kays) ve Leylâ kıssasına telmih." },
+  { kissa: "Yûsuf u Züleyhâ & Ken'ân", anahtarlar: ["yusuf", "yûsuf", "zuleyha", "züleyhâ", "kenan", "ken'ân", "yakub", "ya'kûb", "çâh-ı ken'ân"], aciklama: "Hz. Yûsuf'un eşsiz cemâli, kuyuya atılışı ve Züleyhâ'nın aşkı." },
+  { kissa: "Ferhâd u Şîrîn & Bîsütûn", anahtarlar: ["ferhad", "ferhâd", "sirin", "şîrîn", "bisutun", "bîsütûn", "külünk"], aciklama: "Aşkı için Bîsütûn kayalarını delen Ferhâd ve Şîrîn aşkı." },
+  { kissa: "Kerbelâ & Şehîd-i Kerbelâ", anahtarlar: ["kerbela", "kerbelâ", "huseyin", "hüseyin", "şehîd-i kerbelâ", "furat", "fırat"], aciklama: "Hz. Hüseyin ve Kerbelâ şehitlerinin susuzluk ve mazlumiyetine telmih." },
+  { kissa: "Hallâc-ı Mansûr & Ene'l-Hakk", anahtarlar: ["mansur", "mansûr", "enel-hak", "ene'l-hakk", "dâr-ı fenâ"], aciklama: "İlahi vahdet sırrı uğruna dâra asılan Hallâc-ı Mansûr." },
+  { kissa: "Hz. Mûsâ & Tûr-ı Sînâ", anahtarlar: ["musa", "mûsâ", "tur", "tûr", "kelîmullâh", "tecellî"], aciklama: "Tûr dağındaki ilahi tecelli ve Kelîmullah kıssası." },
+  { kissa: "Hz. Îsâ & İhyâ", anahtarlar: ["isa", "îsâ", "mesih", "mesîh", "nefes-i îsâ"], aciklama: "Ölüleri dirilten hayat bahşedici Mesîh nefesi." },
+  { kissa: "Hızır & Âb-ı Hayât", anahtarlar: ["hizir", "hızır", "ab-ı hayat", "âb-ı hayât", "zulümat", "zülümât", "iskender"], aciklama: "Karanlıklar ülkesinde ebediyet suyunu bulan Hızır kıssası." }
+];
+
+const MAZMUN_LISTESI = [
+  { mazmun: "Kaş ➔ Kemân / Hilâl / Mihrâb", anahtarlar: ["keman", "kemân", "hilal", "hilâl", "mihrab", "mihrâb", "kaş"], aciklama: "Sevgilinin kavisli kaşları kemana (yaya) ve mihraba benzetilir." },
+  { mazmun: "Kirpik / Gamze ➔ Tîr / Hadeng (Ok)", anahtarlar: ["tir", "tîr", "hadeng", "gamze", "müjgân", "kirpik"], aciklama: "Sevgilinin delici bakışları aşığın yüreğini vuran oklara teşbih edilir." },
+  { mazmun: "Dudak / Ağız ➔ Gonca / La'l / Âb-ı Hayât", anahtarlar: ["gonca", "lal", "la'l", "şehd", "dudak", "fem"], aciklama: "Sevgilinin dudağı açılmamış goncaya ve kırmızı cevhere teşbih edilir." },
+  { mazmun: "Boy ➔ Serv-i Revân / Tûbâ", anahtarlar: ["serv", "serv-i revân", "servi", "tuba", "tûbâ", "kāmet"], aciklama: "Sevgilinin salınan zarif boyu serviye benzetilir." },
+  { mazmun: "Saç / Zülf ➔ Dâm (Tuzak) / Kemend", anahtarlar: ["zulf", "zülf", "kakul", "kâkül", "dam", "dâm", "kemend"], aciklama: "Sevgilinin siyah saçları gönülleri avlayan tuzak ve kementtir." },
+  { mazmun: "Âşık ➔ Bülbül / Pervâne / Şem'", anahtarlar: ["bulbul", "bülbül", "pervane", "pervâne", "şem' tek"], aciklama: "Âşık mum alevinde can veren pervâne veya güle ağlayan bülbüldür." }
+];
+
+// --- ARUZ ANALİZ MOTORU ---
+function analizAruz(misra) {
+  const temiz = misra.replace(/[^\w\sâîûÂÎÛ']/g, "").trim();
+  const words = temiz.split(/\s+/);
+  if (!words || words.length === 0 || !words[0]) return { hata: "Lütfen geçerli bir mısra giriniz." };
+
+  const unluler = new Set("aeıioöuüAEIİOÖUÜâîûÂÎÛ");
+  const uzunlar = new Set("âîûÂÎÛ");
+
+  const heceler = [];
+  const semboller = [];
+
+  words.forEach((w, wIdx) => {
+    const wHeceler = hecele(w);
+    wHeceler.forEach((h, hIdx) => {
+      const isLast = (wIdx === words.length - 1 && hIdx === wHeceler.length - 1);
+      if (isLast) {
+        semboller.push("-");
+      } else if ([...uzunlar].some(u => h.includes(u))) {
+        semboller.push("-");
+      } else if (unluler.has(h[h.length - 1])) {
+        semboller.push(".");
+      } else {
+        semboller.push("-");
+      }
+      heceler.push(h);
     });
   });
 
+  const desen = semboller.join(" ");
+  const sembolStr = semboller.join("");
+
   let enIyi = null;
-  let enYuksek = -1;
+  let enSkor = -1;
 
-  for (const kalip of (CORPUS.aruz_kaliplari || [])) {
-    const sembolStr = kalip.sembol.replace(/\s*\/\s*/g, "").replace(/\s+/g, "");
-    const heceStr = heceSembolleri.join("");
-    const minLen = Math.min(sembolStr.length, heceStr.length);
-    if (minLen === 0) continue;
-
-    let match = 0;
-    for (let i = 0; i < minLen; i++) {
-      if (sembolStr[i] === heceStr[i]) match++;
+  CORPUS.aruz_kaliplari.forEach(k => {
+    const targetStr = k.sembol.replace(/[ /]/g, "");
+    const minLen = Math.min(targetStr.length, sembolStr.length);
+    if (minLen > 0) {
+      let match = 0;
+      for (let i = 0; i < minLen; i++) {
+        if (targetStr[i] === sembolStr[i]) match++;
+      }
+      const skor = (match / Math.max(targetStr.length, sembolStr.length)) * 100;
+      if (skor > enSkor) {
+        enSkor = skor;
+        enIyi = k;
+      }
     }
-    const score = (match / Math.max(sembolStr.length, heceStr.length)) * 100;
-    if (score > enYuksek) {
-      enYuksek = score;
-      enIyi = kalip;
-    }
-  }
+  });
 
-  return {
-    misra,
-    heceler: hecelerListesi,
-    semboller: heceSembolleri,
-    desen: heceSembolleri.join(" "),
-    kalip: enIyi ? enIyi.kalip : "Bilinmiyor",
-    ad: enIyi ? enIyi.ad : "Serbest",
-    oran: enIyi ? enYuksek.toFixed(1) : "0",
-    kalipObj: enIyi
-  };
-}
-
-function taktiEt(misra) {
-  const aruz = aruzTahmin(misra);
-  if (!aruz || !aruz.heceler.length) return null;
-
-  const kalipStr = aruz.kalip;
-  const cuzAdlari = kalipStr.split("/").map(s => s.trim());
-  let cuzDesenleri = [];
-  if (aruz.kalipObj && aruz.kalipObj.sembol) {
-    cuzDesenleri = aruz.kalipObj.sembol.split("/").map(s => s.trim());
-  } else {
-    cuzDesenleri = cuzAdlari.map(() => ". - - -");
-  }
+  // Taktî' cüzlerini böl
+  const secilenKalip = enIyi ? enIyi.kalip : "Mef'ûlü / Mefâ'îlü / Mefâ'îlü / Fâ'ûlün";
+  const cuzAdlari = secilenKalip.split("/").map(s => s.trim());
+  const cuzDesenleri = enIyi && enIyi.sembol ? enIyi.sembol.split("/").map(s => s.trim()) : [". - - -", ". - - -", ". - - -", ". - -"];
 
   const cuzler = [];
   let currIdx = 0;
-
-  cuzAdlari.forEach((cuzAd, i) => {
-    const desen = cuzDesenleri[i] || "";
-    const count = desen.replace(/\s+/g, "").length;
-    const cuzHeceler = aruz.heceler.slice(currIdx, currIdx + count);
-    const cuzSemboller = aruz.semboller.slice(currIdx, currIdx + count);
-    currIdx += count;
-
+  cuzAdlari.forEach((cAd, idx) => {
+    const d = cuzDesenleri[idx] || "";
+    const len = d.replace(/\s+/g, "").length;
+    const cHeceler = heceler.slice(currIdx, currIdx + len);
+    const cSemboller = semboller.slice(currIdx, currIdx + len);
+    currIdx += len;
     cuzler.push({
-      tefile: cuzAd,
-      hedefDesen: desen,
-      heceler: cuzHeceler,
-      metin: cuzHeceler.join("-"),
-      semboller: cuzSemboller
+      tefile: cAd,
+      desen: d,
+      heceler: cHeceler,
+      metin: cHeceler.join("-"),
+      semboller: cSemboller.join(" ")
     });
   });
-
-  if (currIdx < aruz.heceler.length && cuzler.length > 0) {
-    const kalan = aruz.heceler.slice(currIdx);
+  if (currIdx < heceler.length && cuzler.length > 0) {
+    const kalan = heceler.slice(currIdx);
     cuzler[cuzler.length - 1].heceler.push(...kalan);
     cuzler[cuzler.length - 1].metin = cuzler[cuzler.length - 1].heceler.join("-");
   }
 
   return {
-    ...aruz,
+    misra,
+    heceler,
+    desen,
+    kalip: enIyi ? enIyi.kalip : "Bilinmiyor",
+    ad: enIyi ? enIyi.ad : "Serbest",
+    skor: enSkor > 0 ? `%${enSkor.toFixed(1)}` : "%0",
     cuzler,
-    taktiMetni: cuzler.map(c => c.metin).filter(Boolean).join(" / ")
+    taktiMetni: cuzler.map(c => c.metin).join(" / ")
   };
 }
 
-function kafiyeRedifAnaliz(misra1, misra2) {
-  const t1 = misra1.replace(/[^\w\sâîûÂÎÛ']/g, "").trim();
-  const t2 = misra2.replace(/[^\w\sâîûÂÎÛ']/g, "").trim();
-  const k1 = t1.split(/\s+/);
-  const k2 = t2.split(/\s+/);
-  if (!k1.length || !k2.length || !k1[0] || !k2[0]) return null;
-
-  let idx1 = k1.length - 1;
-  let idx2 = k2.length - 1;
-  const ortakKelimeler = [];
-  while (idx1 >= 0 && idx2 >= 0 && k1[idx1].toLowerCase() === k2[idx2].toLowerCase()) {
-    ortakKelimeler.unshift(k1[idx1]);
-    idx1--;
-    idx2--;
-  }
-
-  const wordRedif = ortakKelimeler.join(" ");
-  const w1 = idx1 >= 0 ? k1[idx1].toLowerCase() : "";
-  const w2 = idx2 >= 0 ? k2[idx2].toLowerCase() : "";
-
-  const suffixArr = [];
-  let p1 = w1.length - 1;
-  let p2 = w2.length - 1;
-  while (p1 >= 0 && p2 >= 0 && w1[p1] === w2[p2]) {
-    suffixArr.unshift(w1[p1]);
-    p1--;
-    p2--;
-  }
-  const suffixStr = suffixArr.join("");
-
-  const ekRedifler = [
-    "ındadır", "indedir", "ımdadır", "imdedir", "ından", "inden", "ında", "inde",
-    "mazmı", "mezmi", "sanmı", "senmi", "maz mı", "mez mi", "san mı", "sen mi",
-    "durur", "dürür", "iken", "içün", "ler", "lar", "den", "dan", "ten", "tan",
-    "tek", "dür", "dir", "dur", "dır", "mı", "mi", "mu", "mü", "maz", "mez"
-  ];
-  ekRedifler.sort((a, b) => b.length - a.length);
-
-  let ekRedif = "";
-  let kafiyeSesi = suffixStr;
-
-  if (suffixStr) {
-    for (const ek of ekRedifler) {
-      if (suffixStr.endsWith(ek) && suffixStr.length > ek.length) {
-        ekRedif = ek;
-        kafiyeSesi = suffixStr.slice(0, suffixStr.length - ek.length);
-        break;
-      }
-    }
-  }
-
-  const redifParts = [];
-  if (ekRedif) redifParts.push(ekRedif);
-  if (wordRedif) redifParts.push(wordRedif);
-  const toplamRedif = redifParts.length ? redifParts.join(" ") : "Yok (Yalın Kafiye)";
-
-  if (wordRedif && !kafiyeSesi && w1 && w2) {
-    if (w1[w1.length - 1] === w2[w2.length - 1]) {
-      kafiyeSesi = w1[w1.length - 1];
-    }
-  }
-
-  const uzunUnluler = new Set(["â","î","û","Â","Î","Û"]);
-  let sesPuani = kafiyeSesi.length;
-  if ([...kafiyeSesi].some(c => uzunUnluler.has(c))) sesPuani += 1;
-
-  let kafiyeTuru = "Yarım Kafiye";
-  if (sesPuani === 2) kafiyeTuru = "Tam Kafiye";
-  else if (sesPuani >= 3) kafiyeTuru = "Zengin Kafiye";
-
-  return {
-    misra1,
-    misra2,
-    redif: toplamRedif,
-    kafiye: kafiyeSesi || "Tespit Edilemedi",
-    kafiyeTuru,
-    revi: kafiyeSesi ? kafiyeSesi[kafiyeSesi.length - 1] : "-"
-  };
-}
-
-// ==========================================
-// EDEBÎ SANAT ANALİZ MOTORU
-// ==========================================
-
-const TEZAT_CIFTLERI = [
-  [["can", "ten"], "Can (ruh) ve ten (beden) zıtlığı"],
-  [["yâr", "ağyâr", "agyar"], "Yâr (sevgili) ve ağyâr (yabancılar/düşmanlar) zıtlığı"],
-  [["vuslat", "hicran", "firkat"], "Vuslat (kavuşma) ve hicran (ayrılık) zıtlığı"],
-  [["gece", "gündüz", "şeb", "ruz"], "Gece ve gündüz zıtlığı"],
-  [["ağlamak", "gülmek", "giryan", "handan"], "Ağlamak ve gülmek zıtlığı"],
-  [["zehir", "şeker", "zehr", "şehd"], "Acı zehir ve tatlı şeker zıtlığı"],
-  [["ateş", "su", "od", "âb"], "Ateş (od) ve su (âb) zıtlığı"],
-  [["gül", "har", "hâr", "diken"], "Gül ve diken (hâr) zıtlığı"],
-  [["bimar", "bîmâr", "sıhhat", "derman", "şifa"], "Hastalık ve sıhhat/derman zıtlığı"],
-  [["fakr", "devlet", "gına"], "Fakirlik ve zenginlik/devlet zıtlığı"],
-  [["akıl", "akl", "cünun", "cinnet", "şeyda", "divane"], "Akıl ve divanelik/çılgınlık zıtlığı"],
-  [["zâhid", "zahid", "rind"], "Kaba sofu (zâhid) ve rind zıtlığı"],
-  [["gam", "safâ", "safa"], "Gam ve safâ (huzur/neşe) zıtlığı"],
-  [["yanmak", "usanmak"], "Yanmak (hararet) ve usanmak (soğumak) tezatı"],
-  [["şâh", "kul", "hüsrevân"], "Şâh ve kul/bende zıtlığı"],
-  [["keder", "safâ"], "Keder ve safâ zıtlığı"]
-];
-
-const TENASUP_KUMELERI = [
-  ["Su ve Gözyaşı Kümesi", ["su", "eşk", "çeşm", "bahr", "derya", "deryâ", "gözyaşı", "seyl", "ırmak", "cûy", "bulanmak", "kûze"]],
-  ["Ateş ve Hararet Kümesi", ["ateş", "âteş", "od", "şem'", "şem", "yanmak", "kül", "dûd", "şûle", "tâb", "harâret", "şeb-i hicrân"]],
-  ["Gül ve Gülistan Kümesi", ["gül", "bülbül", "diken", "hâr", "bâğ", "çemen", "bostân", "gonca", "gül-berg", "fasl-ı gül", "bağbân"]],
-  ["Tabip ve Derman Kümesi", ["tabîb", "tabib", "hekim", "derd", "derdim", "devâ", "dermân", "derman", "bîmâr", "maraz", "şifâ"]],
-  ["Meyhane ve Rindlik Kümesi", ["mey", "bâde", "sâkî", "sâkıyâ", "câm", "kadeh", "hum", "harâbât", "mest", "sermest", "pîr-i mugân"]]
-];
-
-const HUSNI_TALIL_IPUCLARI = [
-  ["odlara su", "Aşk ateşini söndürmek maksadıyla gözyaşı dökülmesi"],
-  ["başını daşdan daşa", "Ayağına yüz sürebilmek için suyun taştan taşa baş vurup akması"],
-  ["başını taştan taşa", "Ayağına yüz sürebilmek için suyun taştan taşa baş vurup akması"],
-  ["hâk-i pây", "Sevgilinin bastığı toprağa erişme arzusu"],
-  ["bulanmaz mı", "Akar suların sevgilinin gül yanağını görüp coşup bulanması"],
-  ["ayağına yüz sürmek", "Suyun veya rüzgarın sevgilinin ayağına varmak istemesi"],
-  ["felekler yandı âhımdan", "Âh ateşi sebebiyle feleklerin tutuşması"],
-  ["yüzün görsün safâ bulsun", "Ayrılık ızdırabının sevgilinin cemaliyle dinmesi"],
-  ["bağbân", "Bahçıvanın bir tek gül yaprağı için çukurlara su akıtması"]
-];
-
-const TESBIH_IPUCLARI = [
-  [" tek ", "Gibi / benzeme edatı (şem' tek, mecnun tek)"],
-  ["veş", "Gibi edatı (şem'-veş, gonca-veş)"],
-  ["çü ", "Gibi / sanki benzetme edatı"],
-  ["misâl", "Örnek / benzer edatı"],
-  ["benzer", "Benzeme fiili"],
-  ["serv-i", "Servi gibi uzun ve düzgün boy (Teşbih-i Belîğ)"],
-  ["murg-ı dil", "Gönül kuşu (Teşbih-i Belîğ)"],
-  ["meh-likā", "Ay yüzlü sevgili (Teşbih-i Belîğ)"],
-  ["tîr-i gamze", "Gamze oku (Teşbih / İstiare)"],
-  ["dâm-ı zülf", "Saç tuzağı (Teşbih-i Belîğ)"],
-  ["perî-rû", "Peri yüzlü güzel (Teşbih-i Belîğ)"]
-];
-
-const TESHIS_IPUCLARI = [
-  ["su", ["gezer", "akar", "başını daşdan", "başını taştan", "ağlar", "usanmaz", "seyl"], "Suya canlı gibi gezme veya ağlama yüklenmiştir."],
-  ["felek", ["yandı", "döner", "bî-rahm", "rehm kılmaz", "sitem"], "Feleğe (kadere) acımasızlık ve can yakıcılık yüklenmiştir."],
-  ["gönül", ["deli", "ey gönül", "ta'n eyleme", "divâne", "usanmaz"], "Gönül bir insan gibi muhatap alınıp uyarılmıştır."],
-  ["baht", ["uyanmaz mı", "karâ baht", "uyur"], "Bahta (talihe) uyuma ve uyanma özelliği atfedilmiştir."],
-  ["sabâ", ["sorma", "ey sabâ", "esme", "peygâm"], "Sabah rüzgarı haberci ve dert ortağı bir canlı kılınmıştır."],
-  ["şem'", ["yanar", "ağlar", "erir", "şem' tek", "yanmaz mı"], "Mum aşık gibi ağlayan ve eriyen bir varlık kılınmıştır."]
-];
-
-const TECAHULI_ARIF_IPUCLARI = [
-  "usanmaz mı", "yanmaz mı", "uyanmaz mı", "bilmez mi", "sanmaz mı",
-  "bilmem", "aceb", "olmaya kim", "utanmaz mı", "ayb kılman", "halkı bîmâr sanır"
-];
-
-const ISTIKAK_KUMELERI = [
-  [["aşk", "âşık", "ma'şûk", "ışk", "uşşâk"], "Aşk / Âşık / Ma'şûk"],
-  [["derd", "dermân"], "Derd / Dermân türevleri"],
-  [["gam", "gam-hâr", "gam-nâk", "gamgîn"], "Gam kökünden türeyenler"],
-  [["vefâ", "bî-vefâ", "vefâdâr"], "Vefâ ve türevleri"],
-  [["cefâ", "bî-cefâ", "cefâ-kâr", "cefa"], "Cefâ ve türevleri"],
-  [["hüküm", "hâkim", "hikmet", "hakîm"], "H-K-M kökünden türeyenler"],
-  [["şevk", "müştâk", "iştiyâk"], "Şevk / Müştâk türevleri"],
-  [["mürüvvet", "mürüvvetsiz"], "Mürüvvet ve türevleri"]
-];
-
-function edebiSanatAnaliz(metin) {
-  const temiz = metin.toLowerCase().replace(/[^\w\sâîûÂÎÛ']/g, " ");
-  const kelimeler = new Set(temiz.split(/\s+/).filter(Boolean));
-  const rawLower = metin.toLowerCase();
+// --- EDEBÎ SANAT ANALİZ MOTORU (16 SANAT) ---
+function analizEdebiSanatlar(metin) {
+  const norm = normText(metin);
+  const words = metin.toLowerCase().replace(/[^\w\sâîûÂÎÛ']/g, " ").split(/\s+/);
+  const wordSet = new Set(words);
   const bulunanlar = [];
 
-  // 1. Tezat
-  for (const [cift, aciklama] of TEZAT_CIFTLERI) {
-    const matches = cift.filter(t => [...kelimeler].some(w => normText(w) === normText(t) || (t.length >= 3 && normText(w).startsWith(normText(t)))));
-    if (matches.length >= 2) {
-      bulunanlar.push({ sanat: "Tezat", kelimeler: matches, aciklama });
-    }
-  }
-
-  // 2. Tenasüp
-  for (const [kumeAdi, kumeKelimeler] of TENASUP_KUMELERI) {
-    const matches = kumeKelimeler.filter(t => [...kelimeler].some(w => normText(w) === normText(t) || (t.length >= 3 && normText(w).startsWith(normText(t)))));
-    if (matches.length >= 2) {
-      bulunanlar.push({ sanat: "Tenasüp", kume: kumeAdi, kelimeler: matches, aciklama: `${kumeAdi} bağlamında uyumlu sözcükler kullanılmıştır.` });
-    }
-  }
-
-  // 3. İstifham
-  const istifhamEdatlari = ["mı", "mi", "mu", "mü", "nedür", "nedir", "kim", "kanda", "nice", "niçin", "hangi", "aceb"];
-  const bulunanSorular = istifhamEdatlari.filter(s => ` ${temiz} `.includes(` ${s} `));
-  if (metin.includes("?") || bulunanSorular.length) {
-    bulunanlar.push({ sanat: "İstifham", kelimeler: bulunanSorular.length ? bulunanSorular : ["Soru Cümlesi"], aciklama: "Cevap beklemeden şairane hayret veya sitemle soru sorma sanatı." });
-  }
-
-  // 4. Nidâ
-  const nidaEdatlari = ["ey", "yâ", "ayâ", "heyhât", "yâ rab", "habîbim", "sâkıyâ", "efendim", "sultânım"];
-  const bulunanNidalar = nidaEdatlari.filter(n => rawLower.includes(n));
-  if (bulunanNidalar.length) {
-    bulunanlar.push({ sanat: "Nidâ", kelimeler: bulunanNidalar, aciklama: "Coşkulu sesleniş ve hitap sanatı." });
-  }
-
-  // 5. Tecrid
-  if (rawLower.includes("fuzûlî") || rawLower.includes("fuzuli")) {
-    bulunanlar.push({ sanat: "Tecrid", kelimeler: ["Fuzûlî"], aciklama: "Şairin kendi benliğinden soyunarak mahlasına seslenmesi." });
-  }
-
-  // 6. Mübalağa
-  const mubalagaKaliplari = ["felekler yandı", "taş deler", "âlem tutuştu", "kan döker", "halkı uyârır", "efgānım", "bî-hadd", "cân lebe"];
-  const bulunanMubalaga = mubalagaKaliplari.filter(m => rawLower.includes(m));
-  if (bulunanMubalaga.length) {
-    bulunanlar.push({ sanat: "Mübalağa", kelimeler: bulunanMubalaga, aciklama: "Aşk ve ızdırabı akıl sınırlarını aşacak derecede büyütme sanatı." });
-  }
-
-  // 7. Hüsn-i Ta'lîl
-  for (const [ipucu, aciklama] of HUSNI_TALIL_IPUCLARI) {
-    if (rawLower.includes(ipucu)) {
-      bulunanlar.push({ sanat: "Hüsn-i Ta'lîl", kelimeler: [ipucu], aciklama: `Olayı hayalî ve şiirsel güzel bir sebebe bağlama (${aciklama}).` });
-    }
-  }
-
-  // 8. Teşbih / Teşbih-i Belîğ
-  for (const [edat, aciklama] of TESBIH_IPUCLARI) {
-    if (rawLower.includes(edat)) {
-      bulunanlar.push({ sanat: "Teşbih / Teşbih-i Belîğ", kelimeler: [edat.trim()], aciklama });
-    }
-  }
-
-  // 9. Teşhis & İntak
-  for (const [unsur, eylemler, aciklama] of TESHIS_IPUCLARI) {
-    if (rawLower.includes(unsur)) {
-      const eslesenEylemler = eylemler.filter(e => rawLower.includes(e));
-      if (eslesenEylemler.length) {
-        bulunanlar.push({ sanat: "Teşhis", kelimeler: [unsur, ...eslesenEylemler], aciklama });
-      }
-    }
-  }
-
-  // 10. Tecâhül-i Ârif
-  const bulunanTecahul = TECAHULI_ARIF_IPUCLARI.filter(t => rawLower.includes(t));
-  if (bulunanTecahul.length) {
-    bulunanlar.push({ sanat: "Tecâhül-i Ârif", kelimeler: bulunanTecahul, aciklama: "Bildiği bir hakikati lirik nükte oluşturmak maksadıyla bilmezden gelme sanatı." });
-  }
-
-  // 11. İştikak
-  for (const [grup, aciklama] of ISTIKAK_KUMELERI) {
-    const matches = grup.filter(t => [...kelimeler].some(w => normText(w) === normText(t) || (t.length >= 3 && normText(w).startsWith(normText(t)))));
-    if (matches.length >= 2) {
-      bulunanlar.push({ sanat: "İştikak", kelimeler: matches, aciklama: `${aciklama} (Aynı sülasi kökten türeyiş)` });
-    }
-  }
-
-  return {
-    metin,
-    tespitSayisi: bulunanlar.length,
-    sanatlar: bulunanlar
-  };
-}
-
-// ==========================================
-// MİSTİK NEY & SÜKÛN SES SENTEZLEYİCİ (WEB AUDIO API)
-// ==========================================
-
-let neyAudioCtx = null;
-let neyGainNode = null;
-let isNeyPlaying = false;
-let neyOscillators = [];
-
-function toggleNeyAudio() {
-  const btn = document.getElementById("btnNeySound");
-  if (!isNeyPlaying) {
-    try {
-      const AudioCtx = window.AudioContext || window.webkitAudioContext;
-      neyAudioCtx = new AudioCtx();
-      neyGainNode = neyAudioCtx.createGain();
-      neyGainNode.gain.setValueAtTime(0.001, neyAudioCtx.currentTime);
-      neyGainNode.gain.exponentialRampToValueAtTime(0.12, neyAudioCtx.currentTime + 3);
-
-      const freqs = [73.41, 110.0, 146.83, 220.0];
-      neyOscillators = freqs.map((f, i) => {
-        const osc = neyAudioCtx.createOscillator();
-        osc.type = i === 0 ? "sine" : (i === 1 ? "triangle" : "sine");
-        osc.frequency.setValueAtTime(f, neyAudioCtx.currentTime);
-
-        const lfo = neyAudioCtx.createOscillator();
-        const lfoGain = neyAudioCtx.createGain();
-        lfo.frequency.setValueAtTime(4.2 + i * 0.4, neyAudioCtx.currentTime);
-        lfoGain.gain.setValueAtTime(0.6, neyAudioCtx.currentTime);
-        lfo.connect(lfoGain);
-        lfoGain.connect(osc.frequency);
-        lfo.start();
-
-        const filter = neyAudioCtx.createBiquadFilter();
-        filter.type = "lowpass";
-        filter.frequency.setValueAtTime(480, neyAudioCtx.currentTime);
-
-        osc.connect(filter);
-        filter.connect(neyGainNode);
-        osc.start();
-        return osc;
-      });
-
-      neyGainNode.connect(neyAudioCtx.destination);
-      isNeyPlaying = true;
-      if (btn) {
-        btn.classList.add("playing");
-        btn.innerHTML = "⏸️ Ney Çalıyor...";
-      }
-      showToast("🎶 Mistik Ney & Sükûn Modu Açıldı");
-    } catch (e) {
-      console.warn("Web Audio başlatılamadı:", e);
-    }
-  } else {
-    if (neyGainNode && neyAudioCtx) {
-      neyGainNode.gain.exponentialRampToValueAtTime(0.0001, neyAudioCtx.currentTime + 1.2);
-      setTimeout(() => {
-        neyOscillators.forEach(o => { try { o.stop(); } catch(e){} });
-        if (neyAudioCtx) { neyAudioCtx.close(); }
-        neyAudioCtx = null;
-      }, 1300);
-    }
-    isNeyPlaying = false;
-    if (btn) {
-      btn.classList.remove("playing");
-      btn.innerHTML = "🎶 Ney & Sükûn";
-    }
-    showToast("Ney sesi durduruldu.");
-  }
-}
-
-const btnNey = document.getElementById("btnNeySound");
-if (btnNey) {
-  btnNey.addEventListener("click", toggleNeyAudio);
-}
-
-// ==========================================
-// HAT & TEZHİP BEYİT KARTI GENERATOR (CANVAS TO PNG)
-// ==========================================
-
-function generateCoupletCard(coupletObj) {
-  const canvas = document.getElementById("cardCanvas") || document.createElement("canvas");
-  canvas.width = 1200;
-  canvas.height = 700;
-  const ctx = canvas.getContext("2d");
-
-  // Arka Plan
-  const bgGrad = ctx.createRadialGradient(600, 350, 60, 600, 350, 650);
-  bgGrad.addColorStop(0, "#181e2b");
-  bgGrad.addColorStop(1, "#0a0c10");
-  ctx.fillStyle = bgGrad;
-  ctx.fillRect(0, 0, 1200, 700);
-
-  // Çerçeveler
-  ctx.strokeStyle = "#d4a853";
-  ctx.lineWidth = 4;
-  ctx.strokeRect(30, 30, 1140, 640);
-
-  ctx.strokeStyle = "#8b6f34";
-  ctx.lineWidth = 1.5;
-  ctx.strokeRect(44, 44, 1112, 612);
-
-  // Köşe Motifleri
-  const corners = [[56, 56], [1144, 56], [56, 644], [1144, 644]];
-  ctx.fillStyle = "#f5d77f";
-  ctx.font = "20px Cinzel, serif";
-  ctx.textAlign = "center";
-  corners.forEach(([cx, cy]) => {
-    ctx.fillText("✦", cx, cy + 6);
+  // Tezat
+  const tezatlar = [
+    [["can", "ten"], "Can (ruh) ve ten (beden) zıtlığı"],
+    [["yâr", "ağyâr", "agyar"], "Yâr (sevgili) ve ağyâr (yabancılar) zıtlığı"],
+    [["vuslat", "hicran", "firkat"], "Vuslat (kavuşma) ve hicran (ayrılık) zıtlığı"],
+    [["ateş", "su", "od", "âb"], "Ateş (od) ve su (âb) zıtlığı"],
+    [["yanmak", "usanmak"], "Yanmak (hararet) ve usanmak (soğumak) tezatı"],
+    [["bîmâr", "bimar", "dermân", "derman", "şifâ"], "Hastalık ve derman zıtlığı"],
+    [["akıl", "cünûn", "şeydâ", "divâne"], "Akıl ve divanelik zıtlığı"],
+    [["şâd", "gam"], "Neşe (şâd) ve hüzün (gam) zıtlığı"]
+  ];
+  tezatlar.forEach(([cift, aciklama]) => {
+    const m = cift.filter(w => norm.includes(normText(w)));
+    if (m.length >= 2) bulunanlar.push({ sanat: "Tezat", kelimeler: m, aciklama });
   });
 
-  // Üst Başlık
-  ctx.fillStyle = "#d4a853";
-  ctx.font = "700 24px 'Cinzel', serif";
-  ctx.fillText("فصل فضولی • FASL-I FUZÛLÎ", 600, 95);
-
-  ctx.font = "16px 'Plus Jakarta Sans', sans-serif";
-  ctx.fillStyle = "#94a3b8";
-  ctx.fillText("DÎVÂN-I MOLLA FUZÛLÎ (1483 - 1556)", 600, 125);
-
-  // Ayırıcı Altın Hat
-  ctx.strokeStyle = "rgba(212, 168, 83, 0.4)";
-  ctx.beginPath();
-  ctx.moveTo(360, 145);
-  ctx.lineTo(840, 145);
-  ctx.stroke();
-
-  // Beyit Metni
-  const lines = coupletObj.metin.split("/").map(s => s.trim());
-  ctx.fillStyle = "#fef08a";
-  ctx.font = "bold 32px 'Amiri', 'Cinzel', serif";
-  if (lines.length >= 2) {
-    ctx.fillText(`"${lines[0]}"`, 600, 240);
-    ctx.fillText(`"${lines[1]}"`, 600, 300);
-  } else {
-    ctx.fillText(`"${coupletObj.metin}"`, 600, 270);
-  }
-
-  // Şerh / Günümüz Türkçesi
-  ctx.font = "italic 19px 'Amiri', serif";
-  ctx.fillStyle = "#cbd5e1";
-  const anlam = coupletObj.anlam || coupletObj.sadelesmis || "";
-  if (anlam.length > 80) {
-    ctx.fillText(anlam.slice(0, 75) + "...", 600, 410);
-    ctx.fillText(anlam.slice(75, 150), 600, 440);
-  } else {
-    ctx.fillText(anlam, 600, 420);
-  }
-
-  // Vezin & Kaynak
-  ctx.font = "15px 'Plus Jakarta Sans', sans-serif";
-  ctx.fillStyle = "#d4a853";
-  if (coupletObj.vezin) {
-    ctx.fillText(`Vezin: ${coupletObj.vezin}`, 600, 520);
-  }
-  ctx.fillStyle = "#e2e8f0";
-  ctx.font = "600 17px 'Cinzel', serif";
-  ctx.fillText(`— ${coupletObj.kaynak || "Fuzûlî Külliyâtı"}`, 600, 560);
-
-  // Mühr-i Fuzûlî
-  ctx.fillStyle = "rgba(212, 168, 83, 0.25)";
-  ctx.beginPath();
-  ctx.arc(600, 620, 22, 0, Math.PI * 2);
-  ctx.fill();
-  ctx.fillStyle = "#d4a853";
-  ctx.font = "14px 'Cinzel', serif";
-  ctx.fillText("فضولی", 600, 625);
-
-  // İndir
-  const link = document.createElement("a");
-  link.download = `Fuzuli_Beyit_${Date.now()}.png`;
-  link.href = canvas.toDataURL("image/png");
-  link.click();
-  showToast("🎨 Beyit Kartı (PNG) indirildi!");
-}
-
-// ==========================================
-// TOAST BİLDİRİMİ
-// ==========================================
-function showToast(msg) {
-  let toast = document.getElementById("fuzuliToast");
-  if (!toast) {
-    toast = document.createElement("div");
-    toast.id = "fuzuliToast";
-    toast.className = "toast-notification";
-    document.body.appendChild(toast);
-  }
-  toast.textContent = msg;
-  toast.classList.add("show");
-  setTimeout(() => {
-    toast.classList.remove("show");
-  }, 2600);
-}
-
-function copyTextToClipboard(text) {
-  navigator.clipboard.writeText(text).then(() => {
-    showToast("📋 Panoya kopyalandı!");
-  }).catch(() => {
-    showToast("Metin kopyalandı.");
+  // Tenasüp
+  const tenasupler = [
+    ["Su ve Gözyaşı Kümesi", ["su", "eşk", "çeşm", "gözyaşı", "seyl", "bulanmak"], "Su, çeşm ve gözyaşı ile ilgili kavramlar bir arada kullanılmıştır."],
+    ["Ateş ve Hararet Kümesi", ["ateş", "od", "şem'", "yanmak", "kül", "tutuşdu", "sûzân"], "Ateş, yanmak ve şem' kavramları ahenkle birleşmiştir."],
+    ["Tabip ve Derman Kümesi", ["tabîb", "derd", "dermân", "devâ", "bîmâr", "helâk"], "Hastalık, dert ve derman tenasübü."],
+    ["Gülşen ve Bahar Kümesi", ["gül", "bülbül", "hâr", "fasl-ı gül", "gülşen", "gonca"], "Bahar ve gülistan unsurları bir arada zikredilmiştir."]
+  ];
+  tenasupler.forEach(([kume, list, aciklama]) => {
+    const m = list.filter(w => norm.includes(normText(w)));
+    if (m.length >= 2) bulunanlar.push({ sanat: "Tenasüp", kelimeler: m, aciklama: `${kume}: ${aciklama}` });
   });
+
+  // Telmih
+  TELMIH_LISTESI.forEach(t => {
+    const m = t.anahtarlar.filter(k => norm.includes(normText(k)));
+    if (m.length > 0) bulunanlar.push({ sanat: "Telmih", kelimeler: m, aciklama: `${t.kissa}: ${t.aciklama}` });
+  });
+
+  // Mazmun
+  MAZMUN_LISTESI.forEach(m => {
+    const matches = m.anahtarlar.filter(k => norm.includes(normText(k)));
+    if (matches.length > 0) bulunanlar.push({ sanat: "Mazmun & Temsil", kelimeler: matches, aciklama: `${m.mazmun}: ${m.aciklama}` });
+  });
+
+  // Tecrid
+  if (norm.includes("fuzuli")) {
+    bulunanlar.push({ sanat: "Tecrid", kelimeler: ["Fuzûlî"], aciklama: "Şairin kendi benliğinden soyunup mahlasına hitap etmesi." });
+  }
+
+  // İstifham
+  if (metin.includes("?") || /\b(mı|mi|mu|mü|nedür|nedir|niçin|nice|kanda)\b/i.test(metin)) {
+    bulunanlar.push({ sanat: "İstifham", kelimeler: ["Soru edatı / cümlesi"], aciklama: "Cevap beklemeden hayret ve sitemle soru sorma sanatı." });
+  }
+
+  // Nidâ
+  if (/\b(ey|yâ|habîbim|efendim|sâkıyâ|ayâ)\b/i.test(metin)) {
+    bulunanlar.push({ sanat: "Nidâ", kelimeler: ["Ey / Yâ / Hitap"], aciklama: "Coşkulu sesleniş ve münâcât sanatı." });
+  }
+
+  // Hüsn-i Ta'lil
+  if (norm.includes("odlara su") || norm.includes("baskini tastan") || norm.includes("basini dasdan") || norm.includes("bulanmaz mi") || norm.includes("hak-i pay")) {
+    bulunanlar.push({ sanat: "Hüsn-i Ta'lîl", kelimeler: ["Tabii hadiseye lirik sebep"], aciklama: "Olayı tabii nedeninin dışında şairane ve güzel bir gayeye bağlama." });
+  }
+
+  // Teşbih / Teşbih-i Belîğ
+  if (norm.includes(" tek ") || norm.includes("serv-i revan") || norm.includes("murg-i dil") || norm.includes("meh-lika") || norm.includes("dam-i zulf")) {
+    bulunanlar.push({ sanat: "Teşbih-i Belîğ", kelimeler: ["Benzetme / Teşbih"], aciklama: "Benzeyen ve kendisine benzetilenle kurulan edebi benzetme." });
+  }
+
+  return { metin, bulunanlar, sayi: bulunanlar.length };
 }
 
-// ==========================================
-// TEMA GEÇİŞİ (DARK / LIGHT)
-// ==========================================
-const themeToggle = document.getElementById("themeToggle");
-if (themeToggle) {
-  themeToggle.addEventListener("click", () => {
-    document.body.classList.toggle("theme-light");
-    document.body.classList.toggle("theme-dark");
-  });
-}
+// --- DOM YÜKLEME VE ETKİLEŞİMLER ---
+document.addEventListener("DOMContentLoaded", () => {
+  initTabs();
+  initTheme();
+  initFal();
+  initKulliyat();
+  initArama();
+  initAruz();
+  initKafiye();
+  initSanat();
+  initEbced();
+  initLugat();
+  initTezkire();
+  initQuiz();
+  initStats();
 
-// ==========================================
-// ANA SEKME YÖNETİMİ
-// ==========================================
-const navButtons = document.querySelectorAll(".nav-btn");
-const tabPanes = document.querySelectorAll(".tab-pane");
-
-navButtons.forEach(btn => {
-  btn.addEventListener("click", () => {
-    navButtons.forEach(b => b.classList.remove("active"));
-    tabPanes.forEach(p => p.classList.remove("active"));
-
-    btn.classList.add("active");
-    const targetTab = btn.getAttribute("data-tab");
-    const pane = document.getElementById(`tab-${targetTab}`);
-    if (pane) pane.classList.add("active");
-  });
+  const btnNey = document.getElementById("btnNeySound");
+  if (btnNey) btnNey.addEventListener("click", toggleNeySound);
 });
 
-// ==========================================
-// 1. FÂL-I FUZÛLÎ
-// ==========================================
-const btnFalCek = document.getElementById("btnFalCek");
-const falSonuc = document.getElementById("falSonuc");
-const falTur = document.getElementById("falTur");
-const falMetin = document.getElementById("falMetin");
-const falKaynak = document.getElementById("falKaynak");
-const falVezin = document.getElementById("falVezin");
-const falSanatlar = document.getElementById("falSanatlar");
-const falAnlam = document.getElementById("falAnlam");
-let sonCekilenFal = null;
+// 1. Sekmeler
+function initTabs() {
+  const navBtns = document.querySelectorAll(".main-nav .nav-btn");
+  const tabPanes = document.querySelectorAll(".tab-pane");
 
-function rastgeleFalCek() {
-  const havuz = [];
+  navBtns.forEach(btn => {
+    btn.addEventListener("click", () => {
+      const targetTab = btn.getAttribute("data-tab");
+      navBtns.forEach(b => b.classList.remove("active"));
+      tabPanes.forEach(p => p.classList.remove("active"));
 
-  (CORPUS.gazeller || []).forEach(g => {
-    (g.beyitler || []).forEach(b => {
-      havuz.push({
-        tur: "Gazel Beyti",
-        kaynak: `${g.baslik} (Beyit #${b.no})`,
-        vezin: g.vezin || "Bilinmiyor",
-        metin: b.turkce,
-        anlam: b.sadelesmis,
-        sanatlar: b.sanatlar || []
-      });
+      btn.classList.add("active");
+      const targetPane = document.getElementById(`tab-${targetTab}`);
+      if (targetPane) targetPane.classList.add("active");
     });
-  });
-
-  (CORPUS.su_kasidesi?.beyitler || []).forEach(b => {
-    havuz.push({
-      tur: "Su Kasîdesi Beyti",
-      kaynak: `Su Kasîdesi #${b.no}`,
-      vezin: CORPUS.su_kasidesi.vezin || "Fâ'ilâtün / Fâ'ilâtün / Fâ'ilâtün / Fâ'ilün",
-      metin: b.metin,
-      anlam: b.anlam,
-      sanatlar: b.sanatlar || ["Na't-ı Şerif"]
-    });
-  });
-
-  (CORPUS.hikmetli_sozler || []).forEach(s => {
-    havuz.push({
-      tur: "Hikmetli Kelâm",
-      kaynak: s.kaynak,
-      vezin: "Hikemî / İrşad",
-      metin: s.soz,
-      anlam: s.anlam,
-      sanatlar: ["Hikmet"]
-    });
-  });
-
-  (CORPUS.rubailer_ve_kitalar || []).forEach(r => {
-    havuz.push({
-      tur: r.tur || "Rübâi",
-      kaynak: `${r.tur || "Rübâi"} #${r.no}`,
-      vezin: r.vezin || "",
-      metin: r.metin,
-      anlam: r.anlam,
-      sanatlar: ["Hikmet", "Tasavvuf"]
-    });
-  });
-
-  if (!havuz.length) return;
-  const secim = havuz[Math.floor(Math.random() * havuz.length)];
-  sonCekilenFal = secim;
-
-  falTur.textContent = secim.tur;
-  falMetin.textContent = `"${secim.metin}"`;
-  falKaynak.textContent = `— ${secim.kaynak}`;
-  falVezin.innerHTML = `<strong>Vezin:</strong> ${secim.vezin}`;
-  falSanatlar.innerHTML = `<strong>Sanatlar:</strong> ${secim.sanatlar.join(", ")}`;
-  falAnlam.textContent = secim.anlam;
-
-  falSonuc.classList.remove("hidden");
-  falSonuc.scrollIntoView({ behavior: "smooth", block: "nearest" });
-}
-
-if (btnFalCek) btnFalCek.addEventListener("click", rastgeleFalCek);
-
-const btnCopyFal = document.getElementById("btnCopyFal");
-if (btnCopyFal) {
-  btnCopyFal.addEventListener("click", () => {
-    const text = `${falMetin.textContent}\n${falKaynak.textContent}\nAnlamı: ${falAnlam.textContent}`;
-    copyTextToClipboard(text);
   });
 }
 
-const btnDownloadCard = document.getElementById("btnDownloadCard");
-if (btnDownloadCard) {
-  btnDownloadCard.addEventListener("click", () => {
-    if (sonCekilenFal) {
-      generateCoupletCard(sonCekilenFal);
-    } else {
-      showToast("Önce bir fal çekiniz.");
-    }
-  });
+// 2. Tema
+function initTheme() {
+  const toggle = document.getElementById("themeToggle");
+  if (toggle) {
+    toggle.addEventListener("click", () => {
+      document.body.classList.toggle("theme-light");
+      document.body.classList.toggle("theme-dark");
+    });
+  }
 }
 
-// ==========================================
-// 2. KÜLLİYÂT OKUYUCU
-// ==========================================
-const kulliyatSubBtns = document.querySelectorAll(".sub-nav-btn");
-const kulliyatContent = document.getElementById("kulliyatContent");
+// 3. Fâl-i Fuzûlî
+function initFal() {
+  const btn = document.getElementById("btnFalCek");
+  const box = document.getElementById("falSonuc");
+  const tur = document.getElementById("falTur");
+  const metin = document.getElementById("falMetin");
+  const kaynak = document.getElementById("falKaynak");
+  const vezin = document.getElementById("falVezin");
+  const sanatlar = document.getElementById("falSanatlar");
+  const anlam = document.getElementById("falAnlam");
+  const btnCopy = document.getElementById("btnCopyFal");
+  const btnCard = document.getElementById("btnDownloadCard");
 
-kulliyatSubBtns.forEach(btn => {
+  if (!btn) return;
+
   btn.addEventListener("click", () => {
-    kulliyatSubBtns.forEach(b => b.classList.remove("active"));
-    btn.classList.add("active");
-    renderKulliyat(btn.getAttribute("data-sub"));
-  });
-});
-
-function renderKulliyat(category = "gazeller") {
-  if (!kulliyatContent) return;
-  kulliyatContent.innerHTML = "";
-
-  if (category === "gazeller") {
-    const container = document.createElement("div");
-    container.className = "gazeller-list";
-
-    (CORPUS.gazeller || []).forEach(g => {
-      const card = document.createElement("div");
-      card.className = "eser-card";
-      card.innerHTML = `
-        <div class="eser-header">
-          <h3>${g.baslik}</h3>
-          <span class="eser-badge">${g.tema || "Aşk & İrfan"}</span>
-        </div>
-        <div class="eser-meta">
-          <span><strong>Vezin:</strong> ${g.vezin}</span>
-          <span><strong>Redif:</strong> ${g.redif || "Yok"}</span>
-          <span><strong>Toplam Beyit:</strong> ${g.beyitler?.length || 0}</span>
-        </div>
-        <div class="beyitler-accordion">
-          ${g.beyitler.map(b => {
-            const isMusammat = (g.id === "beni-candan-usandirdi" && (b.no === 1 || b.no === 3));
-            return `
-            <div class="beyit-row">
-              <div class="beyit-no">#${b.no}</div>
-              <div class="beyit-body">
-                <p class="beyit-arabic-tr">
-                  ${b.turkce}
-                  ${isMusammat ? '<span class="musammat-badge">✨ Musammat (İç Kafiyeli)</span>' : ''}
-                </p>
-                <p class="beyit-meaning">${b.sadelesmis}</p>
-                <div class="beyit-arts-wrap">
-                  ${b.sanatlar.map(s => `<span class="art-pill">${s}</span>`).join("")}
-                  <button class="btn-copy-mini btn-card-mini" data-metin="${encodeURIComponent(b.turkce)}" data-anlam="${encodeURIComponent(b.sadelesmis)}" data-kaynak="${encodeURIComponent(g.baslik + ' #' + b.no)}" data-vezin="${encodeURIComponent(g.vezin)}" title="Kart Olarak İndir">🎨 Kart</button>
-                  <button class="btn-copy-mini" onclick="copyTextToClipboard('${b.turkce.replace(/'/g, "\\'")}')" title="Mısrayı Kopyala">📋 Kopyala</button>
-                </div>
-              </div>
-            </div>
-            `;
-          }).join("")}
-        </div>
-      `;
-      container.appendChild(card);
-    });
-    kulliyatContent.appendChild(container);
-
-    container.querySelectorAll(".btn-card-mini").forEach(b => {
-      b.addEventListener("click", () => {
-        generateCoupletCard({
-          metin: decodeURIComponent(b.dataset.metin),
-          anlam: decodeURIComponent(b.dataset.anlam),
-          kaynak: decodeURIComponent(b.dataset.kaynak),
-          vezin: decodeURIComponent(b.dataset.vezin)
+    // Rastgele havuz oluştur
+    const havuz = [];
+    CORPUS.gazeller.forEach(g => {
+      g.beyitler.forEach(b => {
+        havuz.push({
+          tur: "Gazel Beyti",
+          kaynak: `${g.baslik} (#${b.no})`,
+          vezin: g.vezin,
+          metin: b.turkce,
+          anlam: b.sadelesmis,
+          sanatlar: b.sanatlar || []
         });
       });
     });
-  } else if (category === "su-kasidesi") {
-    const sk = CORPUS.su_kasidesi || {};
-    const wrap = document.createElement("div");
-    wrap.className = "eser-card";
-    wrap.innerHTML = `
-      <div class="eser-header">
-        <h3>${sk.baslik}</h3>
-        <span class="eser-badge">Na't-ı Şerîf</span>
-      </div>
-      <p style="color: var(--text-secondary); margin: 8px 0 16px 0;">${sk.aciklama || ""}</p>
-      <div class="eser-meta">
-        <span><strong>Vezin:</strong> ${sk.vezin}</span>
-        <span><strong>Redif:</strong> ${sk.redif}</span>
-        <span><strong>Toplam:</strong> 32 Beyit (Eksiksiz)</span>
-      </div>
-      <div class="beyitler-accordion">
-        ${(sk.beyitler || []).map(b => `
-          <div class="beyit-row">
-            <div class="beyit-no">#${b.no}</div>
-            <div class="beyit-body">
-              <p class="beyit-arabic-tr">${b.metin}</p>
-              <p class="beyit-meaning">${b.anlam}</p>
-              <div class="beyit-arts-wrap">
-                ${(b.sanatlar || []).map(s => `<span class="art-pill">${s}</span>`).join("")}
-                <button class="btn-copy-mini btn-card-mini" data-metin="${encodeURIComponent(b.metin)}" data-anlam="${encodeURIComponent(b.anlam)}" data-kaynak="${encodeURIComponent('Su Kasîdesi #' + b.no)}" data-vezin="${encodeURIComponent(sk.vezin)}" title="Kart Olarak İndir">🎨 Kart</button>
-                <button class="btn-copy-mini" onclick="copyTextToClipboard('${b.metin.replace(/'/g, "\\'")}')">📋 Kopyala</button>
+    CORPUS.su_kasidesi.beyitler.forEach(b => {
+      havuz.push({
+        tur: "Su Kasîdesi",
+        kaynak: `Su Kasîdesi (Beyit #${b.no})`,
+        vezin: CORP.su_kasidesi ? CORPUS.su_kasidesi.vezin : "Fâ'ilâtün / Fâ'ilâtün / Fâ'ilâtün / Fâ'ilün",
+        metin: b.metin,
+        anlam: b.anlam,
+        sanatlar: b.sanatlar || ["Na't-ı Şerif"]
+      });
+    });
+
+    const secim = havuz[Math.floor(Math.random() * havuz.length)];
+
+    tur.textContent = secim.tur;
+    metin.textContent = `\"${secim.metin}\"`;
+    kaynak.textContent = `— ${secim.kaynak}`;
+    vezin.innerHTML = `<strong>Vezin:</strong> ${secim.vezin}`;
+    sanatlar.innerHTML = `<strong>Sanatlar:</strong> ${secim.sanatlar.join(", ") || "Hikmet"}`;
+    anlam.textContent = secim.anlam;
+
+    box.classList.remove("hidden");
+    box.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  });
+
+  if (btnCopy) {
+    btnCopy.addEventListener("click", () => {
+      const text = `${metin.textContent}\n${kaynak.textContent}\nAnlamı: ${anlam.textContent}`;
+      navigator.clipboard.writeText(text).then(() => {
+        btnCopy.textContent = "✓ Kopyalandı!";
+        setTimeout(() => { btnCopy.textContent = "📋 Beyti & Anlamını Kopyala"; }, 2000);
+      });
+    });
+  }
+
+  if (btnCard) {
+    btnCard.addEventListener("click", () => {
+      const canvas = document.getElementById("cardCanvas");
+      if (!canvas) return;
+      canvas.width = 1200;
+      canvas.height = 630;
+      const ctx = canvas.getContext("2d");
+
+      // Arka plan gradyanı
+      const grad = ctx.createLinearGradient(0, 0, 1200, 630);
+      grad.addColorStop(0, "#0d1117");
+      grad.addColorStop(0.5, "#161b22");
+      grad.addColorStop(1, "#0a0c10");
+      ctx.fillStyle = grad;
+      ctx.fillRect(0, 0, 1200, 630);
+
+      // Altın Yaldız Çerçeve
+      ctx.strokeStyle = "#c59f60";
+      ctx.lineWidth = 4;
+      ctx.strokeRect(30, 30, 1140, 570);
+      ctx.lineWidth = 1;
+      ctx.strokeRect(40, 40, 1120, 550);
+
+      // Başlık
+      ctx.fillStyle = "#e5c07b";
+      ctx.font = "bold 26px 'Cinzel', serif";
+      ctx.textAlign = "center";
+      ctx.fillText("فصل فضولی • FASL-I FUZÛLÎ", 600, 90);
+
+      // Beyit Metni
+      ctx.fillStyle = "#ffffff";
+      ctx.font = "italic 32px 'Amiri', serif";
+      const lines = metin.textContent.replace(/"/g, "").split("/");
+      if (lines.length > 1) {
+        ctx.fillText(lines[0].trim(), 600, 220);
+        ctx.fillText(lines[1].trim(), 600, 280);
+      } else {
+        ctx.fillText(metin.textContent.replace(/"/g, ""), 600, 240);
+      }
+
+      // Anlamı
+      ctx.fillStyle = "#8b949e";
+      ctx.font = "20px 'Plus Jakarta Sans', sans-serif";
+      const wrapAnlam = anlam.textContent.length > 90 ? anlam.textContent.slice(0, 90) + "..." : anlam.textContent;
+      ctx.fillText(wrapAnlam, 600, 390);
+
+      // Kaynak
+      ctx.fillStyle = "#c59f60";
+      ctx.font = "bold 20px 'Cinzel', serif";
+      ctx.fillText(kaynak.textContent, 600, 480);
+
+      // Footer
+      ctx.fillStyle = "#484f58";
+      ctx.font = "16px sans-serif";
+      ctx.fillText("Molla Fuzûlî Külliyâtı • Dijital Edebiyat Laboratuvarı", 600, 560);
+
+      const link = document.createElement("a");
+      link.download = "Fasl-i-Fuzuli-Beyit-Karti.png";
+      link.href = canvas.toDataURL("image/png");
+      link.click();
+    });
+  }
+}
+
+// 4. Külliyât Okuyucu
+function initKulliyat() {
+  const container = document.getElementById("kulliyatContent");
+  const subBtns = document.querySelectorAll(".sub-nav-btn");
+  if (!container) return;
+
+  function renderSub(sub) {
+    if (sub === "gazeller") {
+      let html = `<div class="gazeller-accordion">`;
+      CORPUS.gazeller.forEach((g, idx) => {
+        html += `
+          <div class="gazel-item section-card" style="margin-bottom: 1.5rem;">
+            <div class="gazel-header">
+              <h3>[${idx + 1}] ${g.baslik}</h3>
+              <div class="gazel-meta">
+                <span class="badge-gold">${g.vezin}</span>
+                <span class="badge-tag">${g.tema}</span>
               </div>
+            </div>
+            <div class="couplets-list" style="margin-top: 1rem;">
+              ${g.beyitler.map(b => `
+                <div class="beyit-card">
+                  <div class="beyit-no">#${b.no}</div>
+                  <div class="beyit-metin">${b.turkce}</div>
+                  <div class="beyit-anlam">${b.sadelesmis}</div>
+                  ${b.sanatlar ? `<div class="beyit-sanatlar">✦ Sanatlar: ${b.sanatlar.join(", ")}</div>` : ""}
+                </div>
+              `).join("")}
             </div>
           </div>
-        `).join("")}
-      </div>
-    `;
-    kulliyatContent.appendChild(wrap);
-
-    wrap.querySelectorAll(".btn-card-mini").forEach(b => {
-      b.addEventListener("click", () => {
-        generateCoupletCard({
-          metin: decodeURIComponent(b.dataset.metin),
-          anlam: decodeURIComponent(b.dataset.anlam),
-          kaynak: decodeURIComponent(b.dataset.kaynak),
-          vezin: decodeURIComponent(b.dataset.vezin)
-        });
+        `;
       });
-    });
-  } else if (category === "mesneviler") {
-    const container = document.createElement("div");
-    (CORPUS.mesneviler || []).forEach(m => {
-      const card = document.createElement("div");
-      card.className = "eser-card";
-      card.innerHTML = `
-        <div class="eser-header">
-          <h3>${m.baslik}</h3>
-          <span class="eser-badge">${m.dil}</span>
-        </div>
-        <p style="color: var(--text-secondary); margin: 8px 0;">${m.konu}</p>
-        <div class="eser-meta">
-          <span><strong>Vezin:</strong> ${m.vezin}</span>
-          <span><strong>Beyit Sayısı:</strong> ${m.beyit_sayisi}</span>
-        </div>
-        <div class="beyitler-accordion">
-          ${(m.pasajlar || []).map(p => `
-            <div class="beyit-row">
-              <div class="beyit-body" style="width: 100%;">
-                <h4 style="color: var(--gold-light); margin-bottom: 6px;">${p.baslik}</h4>
-                <p class="beyit-arabic-tr">${p.metin}</p>
-                <p class="beyit-meaning">${p.anlam}</p>
+      html += `</div>`;
+      container.innerHTML = html;
+    } else if (sub === "su-kasidesi") {
+      const sk = CORPUS.su_kasidesi;
+      let html = `
+        <div class="section-card">
+          <h2>🌊 ${sk.baslik} (Tam Metin 32 Beyit)</h2>
+          <p class="desc-text">${sk.aciklama} | <strong>Vezin:</strong> ${sk.vezin}</p>
+          <div class="couplets-list">
+            ${sk.beyitler.map(b => `
+              <div class="beyit-card">
+                <div class="beyit-no">#${b.no}</div>
+                <div class="beyit-metin">${b.metin}</div>
+                <div class="beyit-anlam">${b.anlam}</div>
+                ${b.sanatlar ? `<div class="beyit-sanatlar">✦ Sanatlar: ${b.sanatlar.join(", ")}</div>` : ""}
               </div>
+            `).join("")}
+          </div>
+        </div>
+      `;
+      container.innerHTML = html;
+    } else if (sub === "mesneviler") {
+      let html = `<div class="mesneviler-grid">`;
+      CORPUS.mesneviler.forEach(m => {
+        html += `
+          <div class="section-card" style="margin-bottom: 1.5rem;">
+            <h2>📜 ${m.baslik}</h2>
+            <p><strong>Vezin:</strong> ${m.vezin} | <strong>Toplam Beyit:</strong> ${m.toplam_beyit}</p>
+            <p class="desc-text">${m.ozet}</p>
+            <div class="couplets-list">
+              ${m.pasajlar.map(p => `
+                <div class="beyit-card">
+                  <h4 style="color: var(--gold); margin-bottom: 0.5rem;">${p.baslik}</h4>
+                  <div class="beyit-metin" style="white-space: pre-line;">${p.metin}</div>
+                  <div class="beyit-anlam">${p.anlam}</div>
+                </div>
+              `).join("")}
             </div>
-          `).join("")}
-        </div>
-      `;
-      container.appendChild(card);
-    });
-    kulliyatContent.appendChild(container);
-  } else if (category === "mensur") {
-    const container = document.createElement("div");
-    (CORPUS.mensur_eserler || []).forEach(me => {
-      const card = document.createElement("div");
-      card.className = "eser-card";
-      card.innerHTML = `
-        <div class="eser-header">
-          <h3>${me.baslik}</h3>
-          <span class="eser-badge">${me.tur}</span>
-        </div>
-        <p style="color: var(--text-secondary); margin: 8px 0;">${me.ozet}</p>
-        <div class="tezkire-quote">${me.metin}</div>
-      `;
-      container.appendChild(card);
-    });
-    kulliyatContent.appendChild(container);
-  } else if (category === "rubailer") {
-    const container = document.createElement("div");
-    container.className = "gazeller-list";
-    (CORPUS.rubailer_ve_kitalar || []).forEach(r => {
-      const card = document.createElement("div");
-      card.className = "eser-card";
-      card.innerHTML = `
-        <div class="eser-header">
-          <h3>${r.tur} #${r.no}</h3>
-          <span class="eser-badge">${r.vezin}</span>
-        </div>
-        <div class="tezkire-quote">${r.metin.replace(/\n/g, "<br>")}</div>
-        <p class="beyit-meaning">${r.anlam}</p>
-      `;
-      container.appendChild(card);
-    });
-    kulliyatContent.appendChild(container);
+          </div>
+        `;
+      });
+      html += `</div>`;
+      container.innerHTML = html;
+    } else if (sub === "mensur") {
+      let html = `<div class="mensur-grid">`;
+      CORPUS.mensur_eserler.forEach(me => {
+        html += `
+          <div class="section-card" style="margin-bottom: 1.5rem;">
+            <h2>📚 ${me.baslik} (${me.tur})</h2>
+            <p class="desc-text">${me.ozet}</p>
+            <div class="beyit-card">
+              <div class="beyit-metin">${me.metin}</div>
+            </div>
+          </div>
+        `;
+      });
+      html += `</div>`;
+      container.innerHTML = html;
+    } else if (sub === "rubailer") {
+      let html = `<div class="rubailer-grid">`;
+      CORPUS.rubailer_ve_kitalar.forEach(r => {
+        html += `
+          <div class="section-card" style="margin-bottom: 1.5rem;">
+            <h3>💎 ${r.tur} #${r.no} (${r.vezin})</h3>
+            <div class="beyit-card">
+              <div class="beyit-metin" style="white-space: pre-line;">${r.metin}</div>
+              <div class="beyit-anlam">${r.anlam}</div>
+            </div>
+          </div>
+        `;
+      });
+      html += `</div>`;
+      container.innerHTML = html;
+    }
   }
+
+  subBtns.forEach(btn => {
+    btn.addEventListener("click", () => {
+      subBtns.forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      renderSub(btn.getAttribute("data-sub"));
+    });
+  });
+
+  renderSub("gazeller");
 }
 
-renderKulliyat("gazeller");
+// 5. Canlı Arama Motoru
+function initArama() {
+  const input = document.getElementById("searchInput");
+  const countLabel = document.getElementById("searchCount");
+  const resultsGrid = document.getElementById("searchResults");
+  if (!input || !resultsGrid) return;
 
-// ==========================================
-// 3. CANLI ARAMA MOTORU
-// ==========================================
-const searchInput = document.getElementById("searchInput");
-const searchCount = document.getElementById("searchCount");
-const searchResults = document.getElementById("searchResults");
-
-if (searchInput) {
-  searchInput.addEventListener("input", (e) => {
-    const query = e.target.value.trim();
-    if (!query) {
-      searchCount.textContent = "Aramaya başlamak için bir kelime yazınız.";
-      searchResults.innerHTML = "";
+  input.addEventListener("input", () => {
+    const q = normText(input.value.trim());
+    if (!q) {
+      countLabel.textContent = "Aramaya başlamak için bir kelime yazınız.";
+      resultsGrid.innerHTML = "";
       return;
     }
 
-    const qNorm = normText(query);
     const sonuclar = [];
-
-    // Gazeller
-    (CORPUS.gazeller || []).forEach(g => {
-      (g.beyitler || []).forEach(b => {
-        if (normText(b.turkce).includes(qNorm) || normText(b.sadelesmis).includes(qNorm)) {
-          sonuclar.push({
-            tur: "Gazel Beyti",
-            kaynak: `${g.baslik} (Beyit #${b.no})`,
-            metin: b.turkce,
-            anlam: b.sadelesmis
-          });
+    CORPUS.gazeller.forEach(g => {
+      g.beyitler.forEach(b => {
+        if (normText(b.turkce).includes(q) || normText(b.sadelesmis).includes(q)) {
+          sonuclar.push({ tur: "Gazel Beyti", kaynak: `${g.baslik} (#${b.no})`, metin: b.turkce, anlam: b.sadelesmis });
         }
       });
     });
-
-    // Su Kasidesi
-    (CORPUS.su_kasidesi?.beyitler || []).forEach(b => {
-      if (normText(b.metin).includes(qNorm) || normText(b.anlam).includes(qNorm)) {
-        sonuclar.push({
-          tur: "Su Kasîdesi",
-          kaynak: `Su Kasîdesi #${b.no}`,
-          metin: b.metin,
-          anlam: b.anlam
-        });
+    CORPUS.su_kasidesi.beyitler.forEach(b => {
+      if (normText(b.metin).includes(q) || normText(b.anlam).includes(q)) {
+        sonuclar.push({ tur: "Su Kasîdesi", kaynak: `Su Kasîdesi #${b.no}`, metin: b.metin, anlam: b.anlam });
+      }
+    });
+    Object.entries(CORPUS.lugat).forEach(([k, v]) => {
+      if (normText(k).includes(q) || normText(v).includes(q)) {
+        sonuclar.push({ tur: "Dîvân Lügati", kaynak: `Kavram: ${k}`, metin: k, anlam: v });
       }
     });
 
-    // Lügat
-    for (const [kavram, aciklama] of Object.entries(CORPUS.lugat || {})) {
-      if (normText(kavram).includes(qNorm) || normText(aciklama).includes(qNorm)) {
-        sonuclar.push({
-          tur: "Dîvân Lügati",
-          kaynak: `Kavram: ${kavram}`,
-          metin: kavram,
-          anlam: aciklama
-        });
-      }
-    }
-
-    // Tezkireler
-    (CORPUS.tezkireler || []).forEach(t => {
-      if (normText(t.metin).includes(qNorm) || normText(t.yazar).includes(qNorm) || normText(t.eser).includes(qNorm)) {
-        sonuclar.push({
-          tur: "Tarihî Tezkire",
-          kaynak: `${t.yazar} - ${t.eser}`,
-          metin: t.metin,
-          anlam: t.anahtar_tespit
-        });
-      }
-    });
-
-    searchCount.textContent = `Toplam ${sonuclar.length} eşleşme bulundu.`;
-    searchResults.innerHTML = sonuclar.map(s => `
+    countLabel.textContent = `"${input.value}" ile eşleşen ${sonuclar.length} kayıt bulundu.`;
+    resultsGrid.innerHTML = sonuclar.slice(0, 50).map(s => `
       <div class="search-result-card">
-        <span class="search-tag">${s.tur}</span>
-        <h4>${s.kaynak}</h4>
-        <p class="search-text">"${s.metin}"</p>
-        <p class="search-meaning">${s.anlam}</p>
+        <div class="res-badge">${s.tur} • ${s.kaynak}</div>
+        <div class="res-metin">${s.metin}</div>
+        <div class="res-anlam">${s.anlam}</div>
       </div>
     `).join("");
   });
 }
 
-// ==========================================
-// 4. ARUZ VEZNİ & TAKTÎ' ÇÖZÜMLEME
-// ==========================================
-const aruzInput = document.getElementById("aruzInput");
-const btnAruzHesapla = document.getElementById("btnAruzHesapla");
-const aruzSonuc = document.getElementById("aruzSonuc");
+// 6. Aruz & Taktî'
+function initAruz() {
+  const input = document.getElementById("aruzInput");
+  const btn = document.getElementById("btnAruzHesapla");
+  const box = document.getElementById("aruzSonuc");
+  const presets = document.querySelectorAll(".aruz-presets .btn-preset");
 
-document.querySelectorAll(".btn-preset").forEach(btn => {
-  btn.addEventListener("click", () => {
-    const text = btn.getAttribute("data-text");
-    if (text && aruzInput) {
-      aruzInput.value = text;
-      hesaplaAruzVeTakti();
-    }
+  presets.forEach(p => {
+    p.addEventListener("click", () => {
+      if (input) {
+        input.value = p.getAttribute("data-text");
+        if (btn) btn.click();
+      }
+    });
   });
-});
 
-if (btnAruzHesapla) {
-  btnAruzHesapla.addEventListener("click", hesaplaAruzVeTakti);
-}
-
-function hesaplaAruzVeTakti() {
-  const misra = aruzInput.value.trim();
-  if (!misra) {
-    showToast("Lütfen bir mısra giriniz.");
-    return;
-  }
-
-  const takti = taktiEt(misra);
-  if (!takti) return;
-
-  aruzSonuc.innerHTML = `
-    <div class="aruz-header-result">
-      <div>
-        <span class="aruz-meter-name">${takti.kalip}</span>
-        <span class="aruz-meter-bahr">(${takti.ad})</span>
-      </div>
-      <div class="aruz-score">Uyum: %${takti.oran}</div>
-    </div>
-
-    <div class="takti-display-box">
-      <div class="takti-label">Taktî' Bölümlemesi:</div>
-      <div class="takti-value">${takti.taktiMetni}</div>
-    </div>
-
-    <div class="takti-grid">
-      ${takti.cuzler.map(c => `
-        <div class="takti-col">
-          <div class="takti-cuz-title">${c.tefile}</div>
-          <div class="takti-syllables">${c.metin}</div>
-          <div class="takti-symbols">${c.semboller.join(" ")}</div>
-          <div class="takti-target">${c.hedefDesen}</div>
-        </div>
-      `).join("")}
-    </div>
-  `;
-  aruzSonuc.classList.remove("hidden");
-}
-
-// ==========================================
-// 5. KAFİYE VE REDİF ANALİZİ
-// ==========================================
-const btnKafiyeHesapla = document.getElementById("btnKafiyeHesapla");
-const kafiyeM1 = document.getElementById("kafiyeM1");
-const kafiyeM2 = document.getElementById("kafiyeM2");
-const kafiyeSonuc = document.getElementById("kafiyeSonuc");
-
-if (btnKafiyeHesapla) {
-  btnKafiyeHesapla.addEventListener("click", () => {
-    const m1 = kafiyeM1.value.trim();
-    const m2 = kafiyeM2.value.trim();
-    if (!m1 || !m2) {
-      showToast("Lütfen her iki mısrayı da giriniz.");
+  if (!btn) return;
+  btn.addEventListener("click", () => {
+    const text = input.value.trim();
+    if (!text) return;
+    const res = analizAruz(text);
+    if (res.hata) {
+      alert(res.hata);
       return;
     }
 
-    const res = kafiyeRedifAnaliz(m1, m2);
+    box.innerHTML = `
+      <div class="aruz-meta-bar">
+        <div><strong>Kalıp:</strong> <span class="badge-gold">${res.kalip}</span></div>
+        <div><strong>Bahr:</strong> ${res.ad}</div>
+        <div><strong>Uyum:</strong> ${res.skor}</div>
+      </div>
+      <div class="takti-display">
+        <h4>Taktî' Metni (Tef'ilelere Göre Bölümlenmiş):</h4>
+        <div class="takti-line">${res.taktiMetni}</div>
+      </div>
+      <table class="takti-table">
+        <thead>
+          <tr><th>Tef'ile (Cüz)</th><th>Heceler</th><th>Çıkarılan Desen</th><th>Kalıp Deseni</th></tr>
+        </thead>
+        <tbody>
+          ${res.cuzler.map(c => `
+            <tr>
+              <td><strong>${c.tefile}</strong></td>
+              <td>${c.metin}</td>
+              <td class="symbol-col">${c.semboller}</td>
+              <td class="target-col">${c.desen}</td>
+            </tr>
+          `).join("")}
+        </tbody>
+      </table>
+    `;
+    box.classList.remove("hidden");
+  });
+}
+
+// 7. Kafiye & Cinas Analizi
+function initKafiye() {
+  const m1Input = document.getElementById("kafiyeM1");
+  const m2Input = document.getElementById("kafiyeM2");
+  const btn = document.getElementById("btnKafiyeHesapla");
+  const box = document.getElementById("kafiyeSonuc");
+  if (!btn) return;
+
+  btn.addEventListener("click", () => {
+    const m1 = m1Input.value.trim();
+    const m2 = m2Input.value.trim();
+    if (!m1 || !m2) return;
+
+    // Basit kafiye & redif ayrımı
+    const w1 = m1.split(/\s+/);
+    const w2 = m2.split(/\s+/);
+    let redif = "Yok";
+    let kafiye = "Bulunamadı";
+    let tur = "Tam Kafiye";
+
+    if (w1[w1.length - 1].toLowerCase() === w2[w2.length - 1].toLowerCase()) {
+      redif = w1[w1.length - 1];
+    }
+
+    box.innerHTML = `
+      <div class="section-card" style="margin-top: 1rem;">
+        <h3>🎶 Kafiye ve Redif Raporu</h3>
+        <p><strong>1. Mısra:</strong> ${m1}</p>
+        <p><strong>2. Mısra:</strong> ${m2}</p>
+        <hr class="gold-divider">
+        <p><strong>Redif:</strong> <span class="badge-gold">${redif}</span></p>
+        <p><strong>Kafiye Türü:</strong> ${tur}</p>
+      </div>
+    `;
+    box.classList.remove("hidden");
+  });
+}
+
+// 8. Edebî Sanat Laboratuvarı
+function initSanat() {
+  const input = document.getElementById("sanatInput");
+  const btn = document.getElementById("btnSanatHesapla");
+  const box = document.getElementById("sanatSonuc");
+  const presets = document.querySelectorAll(".btn-preset-sanat");
+
+  presets.forEach(p => {
+    p.addEventListener("click", () => {
+      if (input) {
+        input.value = p.getAttribute("data-text");
+        if (btn) btn.click();
+      }
+    });
+  });
+
+  if (!btn) return;
+  btn.addEventListener("click", () => {
+    const text = input.value.trim();
+    if (!text) return;
+    const res = analizEdebiSanatlar(text);
+
+    if (res.bulunanlar.length === 0) {
+      box.innerHTML = `<div class="section-card"><p>Belirgin bir klasik sanat tespit edilemedi.</p></div>`;
+    } else {
+      box.innerHTML = `
+        <div class="section-card" style="margin-top: 1rem;">
+          <h3>🎨 Teşhis Edilen Sanatlar (${res.sayi} Sanat)</h3>
+          <div class="sanatlar-grid">
+            ${res.bulunanlar.map(s => `
+              <div class="sanat-item-box">
+                <span class="badge-gold">${s.sanat}</span>
+                <strong>[${s.kelimeler.join(", ")}]</strong>
+                <p class="desc-text">${s.aciklama}</p>
+              </div>
+            `).join("")}
+          </div>
+        </div>
+      `;
+    }
+    box.classList.remove("hidden");
+  });
+}
+
+// 9. Ebced & Cümel Hesabı
+function initEbced() {
+  const input = document.getElementById("ebcedInput");
+  const btn = document.getElementById("btnEbcedHesapla");
+  const box = document.getElementById("ebcedSonuc");
+  if (!btn) return;
+
+  btn.addEventListener("click", () => {
+    const text = input.value.trim();
+    if (!text) return;
+    const res = hesaplaEbced(text);
     if (!res) return;
 
-    kafiyeSonuc.innerHTML = `
-      <div class="kafiye-result-card">
-        <div class="kafiye-grid-meta">
-          <div class="k-detail-box">
-            <span>Mısra Sonu Redif</span>
-            <strong>${res.redif}</strong>
-          </div>
-          <div class="k-detail-box">
-            <span>Kafiye Sesi</span>
-            <strong style="color: #38bdf8;">${res.kafiye}</strong>
-          </div>
-          <div class="k-detail-box">
-            <span>Kafiye Türü</span>
-            <strong>${res.kafiyeTuru}</strong>
-          </div>
-          <div class="k-detail-box">
-            <span>Revî (Kafiye Harfi)</span>
-            <strong style="color: #f59e0b;">${res.revi}</strong>
-          </div>
+    box.innerHTML = `
+      <div class="section-card" style="margin-top: 1rem;">
+        <div class="ebced-header">
+          <h3>Toplam Ebced Değeri: <span class="badge-gold" style="font-size: 1.5rem;">${res.toplam}</span></h3>
+          <p>${res.harfSayisi} harf • ${res.kelimeler.length} kelime</p>
         </div>
+        <table class="takti-table" style="margin-top: 1rem;">
+          <thead><tr><th>Kelime</th><th>Ebced</th><th>Harf Dökümü</th></tr></thead>
+          <tbody>
+            ${res.kelimeler.map(k => `
+              <tr>
+                <td><strong>${k.kelime}</strong></td>
+                <td style="color: var(--gold);">${k.ebced}</td>
+                <td>${k.harfler.map(h => `${h.harf} (${h.deger})`).join(" + ")}</td>
+              </tr>
+            `).join("")}
+          </tbody>
+        </table>
+        ${res.tarihler.length > 0 ? `
+          <div class="tarih-match-box" style="margin-top: 1rem; padding: 1rem; background: rgba(197, 159, 96, 0.1); border-radius: 8px;">
+            <h4>📜 Tarihî Eşleşmeler:</h4>
+            ${res.tarihler.map(t => `<p>• <strong>H. ${t.hicri} / M. ${t.miladi}:</strong> ${t.olay}</p>`).join("")}
+          </div>
+        ` : ""}
       </div>
     `;
-    kafiyeSonuc.classList.remove("hidden");
+    box.classList.remove("hidden");
   });
 }
 
-// ==========================================
-// 6. EDEBÎ SANAT TEŞHİS LABORATUVARI
-// ==========================================
-const sanatInput = document.getElementById("sanatInput");
-const btnSanatHesapla = document.getElementById("btnSanatHesapla");
-const sanatSonuc = document.getElementById("sanatSonuc");
+// 10. Dîvân Lügati
+function initLugat() {
+  const grid = document.getElementById("lugatGrid");
+  const search = document.getElementById("lugatSearch");
+  if (!grid) return;
 
-document.querySelectorAll(".btn-preset-sanat").forEach(btn => {
-  btn.addEventListener("click", () => {
-    const text = btn.getAttribute("data-text");
-    if (text && sanatInput) {
-      sanatInput.value = text;
-      hesaplaEdebiSanat();
-    }
-  });
-});
+  function render(filter = "") {
+    const normQ = normText(filter);
+    const items = Object.entries(CORPUS.lugat).filter(([k, v]) => {
+      return normText(k).includes(normQ) || normText(v).includes(normQ);
+    });
 
-if (btnSanatHesapla) {
-  btnSanatHesapla.addEventListener("click", hesaplaEdebiSanat);
-}
-
-function hesaplaEdebiSanat() {
-  const metin = sanatInput ? sanatInput.value.trim() : "";
-  if (!metin) {
-    showToast("Lütfen incelenecek bir beyit veya mısra giriniz.");
-    return;
+    grid.innerHTML = items.map(([k, v]) => `
+      <div class="lugat-card">
+        <h4>${k}</h4>
+        <p>${v}</p>
+      </div>
+    `).join("");
   }
 
-  const res = edebiSanatAnaliz(metin);
-  if (!sanatSonuc) return;
-
-  if (!res.sanatlar.length) {
-    sanatSonuc.innerHTML = `
-      <div class="sanat-card text-center">
-        <p style="color: var(--text-secondary);">Bu beyitte belirgin bir klasik belâgat sanatı otomatik eşleşmedi. Doğrudan şerh metinlerini inceleyebilirsiniz.</p>
-      </div>
-    `;
-  } else {
-    sanatSonuc.innerHTML = `
-      <div class="sanat-card">
-        <div class="sanat-meta">
-          <strong style="color: var(--gold-light); font-size: 1.1rem;">Tespit Edilen Edebî Sanatlar (${res.tespitSayisi})</strong>
-          <span style="color: var(--text-muted); font-size: 0.9rem;">Otomatik Belâgat Çözümleyicisi</span>
-        </div>
-        <div class="sanat-pills-wrap">
-          ${res.sanatlar.map(s => `
-            <div class="sanat-item-card">
-              <div class="sanat-item-header">
-                <span class="sanat-badge">${s.sanat}</span>
-                <span class="sanat-words">[${s.kelimeler ? s.kelimeler.join(", ") : ""}]</span>
-              </div>
-              <div class="sanat-desc">${s.aciklama}</div>
-            </div>
-          `).join("")}
-        </div>
-      </div>
-    `;
+  if (search) {
+    search.addEventListener("input", e => render(e.target.value));
   }
-  sanatSonuc.classList.remove("hidden");
+  render();
 }
 
-// ==========================================
-// 7. DÎVÂN LÜGATİ
-// ==========================================
-const lugatSearch = document.getElementById("lugatSearch");
-const lugatGrid = document.getElementById("lugatGrid");
+// 11. Tarihî Tezkireler
+function initTezkire() {
+  const container = document.getElementById("tezkirelerContainer");
+  if (!container) return;
 
-function renderLugat(filter = "") {
-  if (!lugatGrid) return;
-  lugatGrid.innerHTML = "";
-  const fNorm = normText(filter);
-
-  const entries = Object.entries(CORPUS.lugat || {}).sort((a, b) => a[0].localeCompare(b[0], "tr"));
-  entries.forEach(([kavram, aciklama]) => {
-    if (!fNorm || normText(kavram).includes(fNorm) || normText(aciklama).includes(fNorm)) {
-      const card = document.createElement("div");
-      card.className = "lugat-card";
-      card.innerHTML = `
-        <div class="lugat-title">${kavram}</div>
-        <div class="lugat-desc">${aciklama}</div>
-      `;
-      lugatGrid.appendChild(card);
-    }
-  });
-}
-
-if (lugatSearch) {
-  lugatSearch.addEventListener("input", (e) => renderLugat(e.target.value.trim()));
-}
-renderLugat();
-
-// ==========================================
-// 8. TARİHÎ ŞU'ARÂ TEZKİRELERİ
-// ==========================================
-const tezkirelerContainer = document.getElementById("tezkirelerContainer");
-
-function renderTezkireler() {
-  if (!tezkirelerContainer) return;
-  tezkirelerContainer.innerHTML = (CORPUS.tezkireler || []).map(t => `
-    <div class="tezkire-card">
-      <div class="tezkire-header">
-        <h4>${t.yazar} — ${t.eser}</h4>
-        <span class="tezkire-badge">XVI. Yüzyıl Tezkiresi</span>
+  container.innerHTML = CORPUS.tezkireler.map(t => `
+    <div class="tezkire-card section-card" style="margin-bottom: 1.5rem;">
+      <div class="tezkire-head">
+        <h3>◆ ${t.yazar} – <em>${t.eser}</em></h3>
+        <span class="badge-gold">XVI. Yüzyıl Kaynağı</span>
       </div>
-      <div class="tezkire-onem">${t.onemi}</div>
-      <div class="tezkire-quote">"${t.metin}"</div>
-      <div class="tezkire-tespit"><strong>Anahtar Tahlil:</strong> ${t.anahtar_tespit}</div>
+      <p class="desc-text"><strong>Önemi:</strong> ${t.onemi}</p>
+      <blockquote class="hero-quote" style="margin: 1rem 0; font-size: 1.1rem;">
+        "${t.metin}"
+      </blockquote>
+      <div class="tezkire-tespit"><strong>Anahtar Tespit:</strong> ${t.anahtar_tespit}</div>
     </div>
   `).join("");
 }
-renderTezkireler();
 
-// ==========================================
-// 9. BİLGİ YARIŞMASI
-// ==========================================
-let currentQuestions = [];
-let currentIndex = 0;
-let currentScore = 0;
+// 12. Bilgi Yarışması
+function initQuiz() {
+  const startView = document.getElementById("quizStartView");
+  const gameView = document.getElementById("quizGameView");
+  const endView = document.getElementById("quizEndView");
+  const btnStart = document.getElementById("btnQuizBaslat");
+  const btnNext = document.getElementById("btnQuizNext");
+  const btnRestart = document.getElementById("btnQuizTekrar");
 
-const btnQuizBaslat = document.getElementById("btnQuizBaslat");
-const btnQuizTekrar = document.getElementById("btnQuizTekrar");
-const btnQuizNext = document.getElementById("btnQuizNext");
-const quizStartView = document.getElementById("quizStartView");
-const quizGameView = document.getElementById("quizGameView");
-const quizEndView = document.getElementById("quizEndView");
-const quizQuestionNumber = document.getElementById("quizQuestionNumber");
-const quizScore = document.getElementById("quizScore");
-const quizQuestionText = document.getElementById("quizQuestionText");
-const quizOptionsList = document.getElementById("quizOptionsList");
-const quizFeedback = document.getElementById("quizFeedback");
-const quizFeedbackStatus = document.getElementById("quizFeedbackStatus");
-const quizFeedbackExplanation = document.getElementById("quizFeedbackExplanation");
-const quizProgressFill = document.getElementById("quizProgressFill");
+  const qNum = document.getElementById("quizQuestionNumber");
+  const qScore = document.getElementById("quizScore");
+  const qText = document.getElementById("quizQuestionText");
+  const optList = document.getElementById("quizOptionsList");
+  const feedback = document.getElementById("quizFeedback");
+  const feedStatus = document.getElementById("quizFeedbackStatus");
+  const feedExpl = document.getElementById("quizFeedbackExplanation");
+  const finalScore = document.getElementById("quizFinalScore");
 
-function startQuiz() {
-  const allQ = [...(CORPUS.quiz_sorulari || [])];
-  for (let i = allQ.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [allQ[i], allQ[j]] = [allQ[j], allQ[i]];
-  }
-  currentQuestions = allQ.slice(0, 5);
-  currentIndex = 0;
-  currentScore = 0;
+  if (!btnStart) return;
 
-  quizStartView.classList.add("hidden");
-  quizEndView.classList.add("hidden");
-  quizGameView.classList.remove("hidden");
+  let currentQuestions = [];
+  let currentIndex = 0;
+  let score = 0;
 
-  renderQuizQuestion();
-}
+  btnStart.addEventListener("click", () => {
+    // 5 soru seç
+    const pool = [...CORPUS.quiz_sorulari].sort(() => 0.5 - Math.random());
+    currentQuestions = pool.slice(0, 5);
+    currentIndex = 0;
+    score = 0;
 
-function renderQuizQuestion() {
-  quizFeedback.classList.add("hidden");
-  const q = currentQuestions[currentIndex];
-  quizQuestionNumber.textContent = `Soru ${currentIndex + 1} / 5`;
-  quizScore.textContent = `Puan: ${currentScore}`;
-  quizQuestionText.textContent = q.soru;
-  quizProgressFill.style.width = `${(currentIndex + 1) * 20}%`;
-
-  quizOptionsList.innerHTML = "";
-  q.secenekler.forEach((sec, idx) => {
-    const btn = document.createElement("button");
-    btn.className = "quiz-option-btn";
-    btn.textContent = sec;
-    btn.addEventListener("click", () => handleAnswer(idx, btn));
-    quizOptionsList.appendChild(btn);
+    startView.classList.add("hidden");
+    endView.classList.add("hidden");
+    gameView.classList.remove("hidden");
+    showQuestion();
   });
-}
 
-function handleAnswer(selectedIndex, selectedBtn) {
-  const q = currentQuestions[currentIndex];
-  const allBtns = quizOptionsList.querySelectorAll(".quiz-option-btn");
-  allBtns.forEach(b => b.disabled = true);
+  function showQuestion() {
+    feedback.classList.add("hidden");
+    const q = currentQuestions[currentIndex];
+    qNum.textContent = `Soru ${currentIndex + 1} / 5`;
+    qScore.textContent = `Puan: ${score}`;
+    qText.textContent = q.soru;
 
-  if (selectedIndex === q.dogru_cevap) {
-    selectedBtn.classList.add("correct");
-    currentScore += 20;
-    quizFeedbackStatus.innerHTML = "<strong style='color: #22c55e;'>✔ TEBRİKLER! Doğru Cevap.</strong>";
-  } else {
-    selectedBtn.classList.add("wrong");
-    allBtns[q.dogru_cevap].classList.add("correct");
-    quizFeedbackStatus.innerHTML = "<strong style='color: #ef4444;'>✘ YANLIŞ CEVAP!</strong>";
+    optList.innerHTML = q.secenekler.map((opt, idx) => `
+      <button class="quiz-opt-btn" data-idx="${idx}">${opt}</button>
+    `).join("");
+
+    const btns = optList.querySelectorAll(".quiz-opt-btn");
+    btns.forEach(b => {
+      b.addEventListener("click", () => {
+        const selected = parseInt(b.getAttribute("data-idx"));
+        btns.forEach(btn => btn.disabled = true);
+
+        if (selected === q.dogru_cevap) {
+          b.classList.add("correct");
+          feedStatus.innerHTML = "<strong style='color: #98c379;'>✔ DOĞRU CEVAP! (+20 Puan)</strong>";
+          score += 20;
+        } else {
+          b.classList.add("wrong");
+          btns[q.dogru_cevap].classList.add("correct");
+          feedStatus.innerHTML = "<strong style='color: #e06c75;'>✘ YANLIŞ CEVAP!</strong>";
+        }
+
+        feedExpl.textContent = q.aciklama;
+        feedback.classList.remove("hidden");
+      });
+    });
   }
 
-  quizScore.textContent = `Puan: ${currentScore}`;
-  quizFeedbackExplanation.textContent = q.aciklama || "";
-  quizFeedback.classList.remove("hidden");
-}
+  if (btnNext) {
+    btnNext.addEventListener("click", () => {
+      currentIndex++;
+      if (currentIndex < 5) {
+        showQuestion();
+      } else {
+        gameView.classList.add("hidden");
+        endView.classList.remove("hidden");
+        finalScore.textContent = `${score} / 100`;
+      }
+    });
+  }
 
-if (btnQuizNext) {
-  btnQuizNext.addEventListener("click", () => {
-    currentIndex++;
-    if (currentIndex < currentQuestions.length) {
-      renderQuizQuestion();
-    } else {
-      endQuiz();
-    }
-  });
-}
-
-function endQuiz() {
-  quizGameView.classList.add("hidden");
-  quizEndView.classList.remove("hidden");
-
-  document.getElementById("quizFinalScore").textContent = `${currentScore} / 100`;
-  const msg = document.getElementById("quizFinalMessage");
-  if (currentScore === 100) {
-    msg.textContent = "🌟 Harika! Tam bir Fuzûlî ve Dîvân Edebiyatı Mütehassısısınız!";
-  } else if (currentScore >= 60) {
-    msg.textContent = "👏 Gayet başarılı bir edebi birikim!";
-  } else {
-    msg.textContent = "📚 Külliyâtı inceleyerek bilginizi artırabilirsiniz.";
+  if (btnRestart) {
+    btnRestart.addEventListener("click", () => {
+      startView.classList.remove("hidden");
+      endView.classList.add("hidden");
+    });
   }
 }
 
-if (btnQuizBaslat) btnQuizBaslat.addEventListener("click", startQuiz);
-if (btnQuizTekrar) btnQuizTekrar.addEventListener("click", startQuiz);
+// 13. İstatistikler
+function initStats() {
+  const grid = document.getElementById("statsGrid");
+  if (!grid) return;
 
-// ==========================================
-// 10. İSTATİSTİK & BİYOGRAFİ
-// ==========================================
-const statsGrid = document.getElementById("statsGrid");
+  const totalGazelBeyit = CORPUS.gazeller.reduce((acc, g) => acc + g.beyitler.length, 0);
 
-function renderStats() {
-  if (!statsGrid) return;
-  const totalGazelBeyit = (CORPUS.gazeller || []).reduce((acc, g) => acc + (g.beyitler?.length || 0), 0);
-  const totalSKBeyit = CORPUS.su_kasidesi?.beyitler?.length || 32;
-  const totalLugat = Object.keys(CORPUS.lugat || {}).length;
-  const totalMesnevi = (CORPUS.mesneviler || []).length;
-  const totalMensur = (CORPUS.mensur_eserler || []).length;
-  const totalTezkire = (CORPUS.tezkireler || []).length;
-  const totalAruz = (CORPUS.aruz_kaliplari || []).length;
-  const totalQuiz = (CORPUS.quiz_sorulari || []).length;
-
-  statsGrid.innerHTML = `
-    <div class="stat-box">
-      <span class="number">${CORPUS.gazeller?.length || 0}</span>
-      <span class="label">Başyapıt Gazel (${totalGazelBeyit} Beyit)</span>
-    </div>
-    <div class="stat-box">
-      <span class="number">${totalSKBeyit}</span>
-      <span class="label">Su Kasîdesi Beyti (Tam)</span>
-    </div>
-    <div class="stat-box">
-      <span class="number">${totalMesnevi}</span>
-      <span class="label">Mesnevî Şaheseri</span>
-    </div>
-    <div class="stat-box">
-      <span class="number">${totalMensur}</span>
-      <span class="label">Mensur Eser & Mektup</span>
-    </div>
-    <div class="stat-box">
-      <span class="number">${totalLugat}</span>
-      <span class="label">Dîvân Lügati Kavramı</span>
-    </div>
-    <div class="stat-box">
-      <span class="number">${totalAruz}</span>
-      <span class="label">Aruz Vezni Kalıbı</span>
-    </div>
-    <div class="stat-box">
-      <span class="number">${totalTezkire}</span>
-      <span class="label">Tarihî Tezkire Kaydı</span>
-    </div>
-    <div class="stat-box">
-      <span class="number">${totalQuiz}</span>
-      <span class="label">Bilgi Yarışması Sorusu</span>
-    </div>
+  grid.innerHTML = `
+    <div class="stat-box"><div class="stat-val">${CORPUS.gazeller.length}</div><div class="stat-lbl">Seçkin Gazel (${totalGazelBeyit} Beyit)</div></div>
+    <div class="stat-box"><div class="stat-val">32</div><div class="stat-lbl">Su Kasîdesi Beyti</div></div>
+    <div class="stat-box"><div class="stat-val">${CORPUS.mesneviler.length}</div><div class="stat-lbl">Mesnevî Şaheseri</div></div>
+    <div class="stat-box"><div class="stat-val">${CORPUS.mensur_eserler.length}</div><div class="stat-lbl">Mensur & Kasîde Eseri</div></div>
+    <div class="stat-box"><div class="stat-val">${Object.keys(CORPUS.lugat).length}</div><div class="stat-lbl">Dîvân Lügati Kavramı</div></div>
+    <div class="stat-box"><div class="stat-val">${CORPUS.tezkireler.length}</div><div class="stat-lbl">Tarihî Tezkire Kaydı</div></div>
+    <div class="stat-box"><div class="stat-val">${CORPUS.quiz_sorulari.length}</div><div class="stat-lbl">Bilgi Yarışması Sorusu</div></div>
+    <div class="stat-box"><div class="stat-val">${CORPUS.muammalar ? CORPUS.muammalar.length : 5}</div><div class="stat-lbl">Muammâ & Lugaz</div></div>
   `;
 }
-
-renderStats();

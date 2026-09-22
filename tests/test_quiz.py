@@ -1,10 +1,11 @@
 """
-Fasl-ı Fuzûlî - Bilgi Yarışması Soru Bankası Test Süiti
+Fasl-ı Fuzûlî - Bilgi Yarışması Test Süiti
 """
 
 import sys
 from pathlib import Path
 
+# Add project root to sys.path
 sys.path.insert(0, str(Path(__file__).parent.parent))
 
 import unittest
@@ -18,7 +19,7 @@ class TestQuizEngine(unittest.TestCase):
     def test_quiz_sorulari_yapisi(self):
         """Tüm soruların geçerli bir şablona sahip olduğunu doğrular."""
         sorular = self.corpus.quiz_sorulari
-        self.assertTrue(len(sorular) >= 8)
+        self.assertTrue(len(sorular) >= 30)
 
         for s in sorular:
             self.assertIn("id", s)
@@ -30,9 +31,12 @@ class TestQuizEngine(unittest.TestCase):
             self.assertIn(s["dogru_cevap"], [0, 1, 2, 3])
 
     def test_quiz_getir(self):
-        """Rastgele soru seti çekmeyi test eder."""
-        set1 = self.corpus.quiz_getir(5)
-        self.assertEqual(len(set1), 5)
+        """Belirtilen adette rastgele soru döndüğünü test eder."""
+        sorular_5 = self.corpus.quiz_getir(5)
+        self.assertEqual(len(sorular_5), 5)
+
+        sorular_3 = self.corpus.quiz_getir(3)
+        self.assertEqual(len(sorular_3), 3)
 
 
 if __name__ == "__main__":

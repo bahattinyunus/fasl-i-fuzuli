@@ -1,5 +1,5 @@
 """
-Fasl-ı Fuzûlî Külliyâtı - Veri Tabanı, Poetik Analiz ve Sorgulama API'si
+Fasl-ı Fuzûlî Külliyâtı - Veri Tabanı, Poetik Analiz ve Belâgat Motoru v5.0
 """
 
 import json
@@ -54,7 +54,84 @@ def hecele(kelime: str) -> List[str]:
     return heceler
 
 
-# Edebi Sanat Analizi İçin Referans Sözlük ve Kümeler
+# =========================================================================
+# EBCED-İ KEBÎR (HİSÂB-I CÜMEL) TABLOSU VE TARİHİ EŞLEŞMELER
+# =========================================================================
+
+EBCED_TABLOSU: Dict[str, int] = {
+    # Elif & Hemze
+    "ا": 1, "a": 1, "e": 1, "â": 1, "á": 1, "é": 1, "i": 1, "ı": 1, "u": 1, "ü": 1, "o": 1, "ö": 1,
+    # Be & Pe
+    "ب": 2, "b": 2, "p": 2, "پ": 2,
+    # Cim & Çim
+    "ج": 3, "c": 3, "ç": 3, "چ": 3,
+    # Dal
+    "د": 4, "d": 4,
+    # He
+    "ه": 5, "h": 5, "ah": 5, "eh": 5,
+    # Vav
+    "و": 6, "v": 6, "w": 6, "û": 6,
+    # Ze & Je
+    "ز": 7, "z": 7, "j": 7, "ژ": 7,
+    # Ha (Hıttî)
+    "ح": 8, "ḥ": 8,
+    # Tı (Tâyî)
+    "ط": 9, "t": 9, "ṭ": 9,
+    # Ye
+    "ی": 10, "ي": 10, "y": 10, "î": 10,
+    # Kef & Gef & Nef
+    "ك": 20, "ک": 20, "k": 20, "g": 20, "g̃": 20, "ñ": 20, "گ": 20, "ڭ": 20,
+    # Lam
+    "ل": 30, "l": 30,
+    # Mim
+    "م": 40, "m": 40,
+    # Nun
+    "ن": 50, "n": 50,
+    # Sin
+    "س": 60, "s": 60,
+    # Ayn
+    "ع": 70, "'": 70, "`": 70, "‘": 70, "’": 70,
+    # Fe
+    "ف": 80, "f": 80,
+    # Sad
+    "ص": 90, "ṣ": 90,
+    # Kaf
+    "ق": 100, "q": 100,
+    # Rı
+    "ر": 200, "r": 200,
+    # Şın
+    "ش": 300, "ş": 300, "sh": 300,
+    # Te
+    "ت": 400, "te": 400,
+    # Se (Pelteks)
+    "ث": 500, "s̱": 500,
+    # Hı (Noktalı)
+    "خ": 600, "ḫ": 600, "kh": 600,
+    # Zel
+    "ذ": 700, "ẕ": 700,
+    # Dad
+    "ض": 800, "ż": 800,
+    # Zı
+    "ظ": 900, "ẓ": 900,
+    # Gayn
+    "غ": 1000, "ğ": 1000, "ġ": 1000, "gh": 1000
+}
+
+TARIH_ESLESMELERI: List[Dict[str, Any]] = [
+    {"hicri": 941, "miladi": 1534, "olay": "Kânûnî Sultan Süleyman'ın Bağdat'ı Fethi ve Fuzûlî'nin Padişah'a Kasideler Sunması"},
+    {"hicri": 944, "miladi": 1537, "olay": "Beng ü Bâde Mesnevisinin Şah İsmail'e Takdim Tarihi Çevresi"},
+    {"hicri": 963, "miladi": 1556, "olay": "Şâir-i Âzam Molla Fuzûlî'nin Kerbelâ'da Vefâtı (Tarih düşürme: 'Geçti Fuzûlî')"},
+    {"hicri": 900, "miladi": 1494, "olay": "Fuzûlî'nin Gençlik Yılları ve İlk Şiir Tahsili"},
+    {"hicri": 940, "miladi": 1533, "olay": "Leylâ vü Mecnûn Mesnevisinin İkmal Edildiği Dönem"},
+    {"hicri": 110, "miladi": 728, "olay": "İsm-i Alî (ع = 70, ل = 30, ی = 10 -> Toplam: 110)"},
+    {"hicri": 92, "miladi": 710, "olay": "İsm-i Muhammed (م = 40, ح = 8, م = 40, د = 4 -> Toplam: 92)"}
+]
+
+
+# =========================================================================
+# EDEBÎ SANATLAR, TELMİH, MAZMUN, TEZAT VE TENASÜP KÜMELERİ
+# =========================================================================
+
 TEZAT_CIFTLERI = [
     ({"can", "ten"}, "Can (ruh) ve ten (beden) zıtlığı"),
     ({"yâr", "ağyâr", "agyar"}, "Yâr (sevgili) ve ağyâr (yabancılar/düşmanlar) zıtlığı"),
@@ -68,24 +145,70 @@ TEZAT_CIFTLERI = [
     ({"fakr", "devlet", "gına"}, "Fakirlik ve zenginlik/devlet zıtlığı"),
     ({"akıl", "akl", "cünun", "cinnet", "şeyda", "divane"}, "Akıl ve divanelik/çılgınlık zıtlığı"),
     ({"zâhid", "zahid", "rind"}, "Kaba sofu (zâhid) ve rind zıtlığı"),
-    ({"gam", "safâ", "safa"}, "Gam ve safâ (huzur/neşe) zıtlığı"),
+    ({"gam", "safâ", "safa", "şâd"}, "Gam ve safâ/şâd (huzur/neşe) zıtlığı"),
     ({"yanmak", "usanmak"}, "Yanmak (hararet) ve usanmak (bıkıp soğumak) tezat ve tenasübü"),
     ({"uyanmak", "uyarmak", "halk", "karâ baht"}, "Uyanmak ve uyarmak zıtlığı"),
-    ({"şâh", "kul", "hüsrevân"}, "Şâh ve kul/bende zıtlığı"),
+    ({"şâh", "kul", "hüsrevân", "esîr", "bende"}, "Şâh ve kul/esîr/bende zıtlığı"),
+    ({"mukayyed", "âzâd"}, "Bağlı (esir) ve serbest (hür) zıtlığı"),
     ({"keder", "safâ"}, "Keder ve safâ zıtlığı")
 ]
 
 TENASUP_KUMELERI = [
     ("Su ve Gözyaşı Kümesi", {"su", "eşk", "çeşm", "bahr", "derya", "deryâ", "gözyaşı", "seyl", "ırmak", "cûy", "bulanmak", "kûze"}),
-    ("Ateş ve Hararet Kümesi", {"ateş", "âteş", "od", "şem'", "şem", "yanmak", "kül", "dûd", "şûle", "tâb", "harâret", "şeb-i hicrân"}),
-    ("Gül ve Gülistan Kümesi", {"gül", "bülbül", "diken", "hâr", "bâğ", "çemen", "bostân", "gonca", "gül-berg", "fasl-ı gül", "bağbân"}),
-    ("Tabip ve Derman Kümesi", {"tabîb", "tabib", "hekim", "derd", "derdim", "devâ", "dermân", "derman", "bîmâr", "maraz", "şifâ"}),
-    ("Meyhane ve Rindlik Kümesi", {"mey", "bâde", "sâkî", "sâkıyâ", "câm", "kadeh", "hum", "harâbât", "mest", "sermest", "pîr-i mugân"})
+    ("Ateş ve Hararet Kümesi", {"ateş", "âteş", "od", "şem'", "şem", "yanmak", "kül", "dûd", "şûle", "tâb", "harâret", "şeb-i hicrân", "ahker", "sûzân"}),
+    ("Gül ve Gülistan Kümesi", {"gül", "bülbül", "diken", "hâr", "bâğ", "çemen", "bostân", "gonca", "gül-berg", "fasl-ı gül", "bağbân", "gülşen"}),
+    ("Tabip ve Derman Kümesi", {"tabîb", "tabib", "hekim", "derd", "derdim", "devâ", "dermân", "derman", "bîmâr", "maraz", "şifâ", "helâk"}),
+    ("Meyhane ve Rindlik Kümesi", {"mey", "bâde", "sâkî", "sâkıyâ", "câm", "kadeh", "hum", "harâbât", "mest", "sermest", "pîr-i mugân", "engûr"})
+]
+
+TELMIH_KUMELERI = [
+    ("Leylâ vü Mecnûn Kıssası", ["mecnûn", "mecnun", "leylâ", "leyla", "kays", "necd"], "Aşkın çölünde aklını yitiren Mecnûn (Kays) ve Leylâ kıssasına telmih."),
+    ("Yûsuf u Züleyhâ & Ken'ân", ["yûsuf", "yusuf", "züleyhâ", "zuleyha", "ken'ân", "kenan", "ya'kûb", "yakub", "çâh-ı ken'ân", "pîrehen"], "Hz. Yûsuf'un güzelliği, kuyuya atılması, Züleyhâ'nın aşkı ve Ya'kûb'un hüznüne telmih."),
+    ("Ferhâd u Şîrîn & Bîsütûn", ["ferhâd", "ferhad", "şîrîn", "sirin", "bîsütûn", "bisutun", "külünk", "hüsrev"], "Aşkı uğruna Bîsütûn dağını delen Ferhâd ve Şîrîn aşkına telmih."),
+    ("Kerbelâ & Şühedâ-yı Kerbelâ", ["kerbelâ", "kerbela", "hüseyin", "huseyin", "şehîd-i kerbelâ", "deşt-i kerbelâ", "furat", "fırat"], "Hz. Hüseyin ve Kerbelâ şehitlerinin susuzluk ve mazlumiyetine telmih."),
+    ("Mansûr-ı Hallâc & Ene'l-Hakk", ["mansûr", "mansur", "ene'l-hakk", "dâr-ı fenâ", "enel-hak"], "Vahdet-i Vücûd sırrı uğruna dâra asılan Hallâc-ı Mansûr'a telmih."),
+    ("Mûsâ & Tûr-ı Sînâ", ["mûsâ", "musa", "tûr", "tur-ı sîna", "kelîmullâh", "tecellî", "asâ"], "Hz. Mûsâ'nın Tûr dağındaki ilahi tecellisine ve asasına telmih."),
+    ("Îsâ & Nefes / İhyâ", ["îsâ", "isa", "mesîh", "mesih", "nefes-i îsâ", "ihyâ", "meryem"], "Hz. Îsâ'nın ölüleri dirilten nefesi ve şifasına telmih."),
+    ("Hızır & Âb-ı Hayât", ["hızır", "hizir", "âb-ı hayât", "ab-ı hayat", "zülümât", "zulümat", "ilyâs", "iskender"], "Karanlıklar ülkesinde ölümsüzlük suyunu (Âb-ı Hayât) bulan Hızır ve İskender kıssasına telmih."),
+    ("Nemrûd & İbrâhîm (Gülşen)", ["nemrûd", "nemrud", "ibrâhîm", "ibrahim", "halîl", "halilullah", "nâr-ı nemrûd"], "Hz. İbrâhîm'in Nemrûd'un ateşine atılması ve ateşin gül bahçesine dönmesine telmih."),
+    ("Süleymân & Mühr / Mûr", ["süleymân", "suleyman", "mühr-i süleymân", "belkıs", "mûr", "karınca", "âsaf"], "Hz. Süleyman'ın saltanatı, mührü, Belkıs ve karınca (mûr) ile konuşmasına telmih."),
+    ("Cemşîd & Câm-ı Cem", ["cem", "cemşîd", "câm-ı cem", "kadeh-i cem"], "İçinde bütün alemin halleri görünen efsanevi Câm-ı Cem kadehine telmih.")
+]
+
+MAZMUN_KUMELERI = [
+    ("Kaş ➔ Kemân / Hilâl / Mihrâb", ["kemân", "keman", "hilâl", "hilal", "mihrâb", "mihrab", "kaş"], "Sevgilinin kavisli kaşları kemana (yaya), hilale ve kıblegah mihrabına benzetilir."),
+    ("Kirpik / Gamze ➔ Tîr / Hadeng / Sinân (Ok)", ["tîr", "tir", "hadeng", "gamze", "müjgân", "kirpik", "sinân"], "Sevgilinin can alıcı bakışları ve kirpikleri aşığın bağrını delen oklara benzetilir."),
+    ("Dudak / Ağız ➔ Gonca / La'l / Âb-ı Hayât", ["gonca", "la'l", "lal", "şehd", "nokta", "hokka", "dudak", "fem"], "Sevgilinin dudağı ve ağzı açılmamış goncaya, kırmızı la'l taşına ve can veren Âb-ı Hayât'a teşbih edilir."),
+    ("Boy / Kâmet ➔ Serv-i Revân / Tûbâ / Elif", ["serv-i revân", "serv", "servi", "tûbâ", "tuba", "kāmet", "elif"], "Sevgilinin düzgün, uzun ve salınan boyu serviye, cennetteki Tûbâ ağacına ve Elif harfine benzetilir."),
+    ("Saç / Zülf ➔ Dâm (Tuzak) / Kemend / Şeb (Gece)", ["zülf", "zulf", "kâkül", "kakul", "dâm", "kemend", "selâsil", "müşg-i hoten"], "Sevgilinin siyah saçları aşığın gönül kuşunu avlayan tuzağa, kementlere ve Hoten miskine benzetilir."),
+    ("Yanak / Ruhsâr ➔ Gül / Gülşen / Mushaf", ["ruhsâr", "ruhsar", "gül-i ruhsâr", "gül-berg", "izâr", "lâle"], "Sevgilinin yanağı gül yaprağına, laleye ve güzellik mushafına teşbih edilir."),
+    ("Göz / Çeşm ➔ Nergis / Bîmâr / Câdû / Cellâd", ["çeşm", "cesm", "nergis", "şehlâ", "câdû", "bîmâr"], "Sevgilinin gözleri mahmur nergise, büyücüye (câdû) ve can alan cellada benzetilir."),
+    ("Âşık ➔ Bülbül / Pervâne / Şem' Tek Yanan", ["bülbül", "bulbul", "pervâne", "pervane", "şem' tek", "şeydâ"], "Âşık, gül için feryat eden bülbüle ve mum alevinde can veren pervâneye teşbih edilir.")
+]
+
+IRSAL_I_MESEL_IPUCLARI = [
+    ("esâssız dîvâr", "İlimsiz şiir temelsiz duvara benzer vecizesi."),
+    ("cân terki sa'âdet", "Aşk yolunda candan vazgeçmenin en yüce saadet olduğu hikmeti."),
+    ("kem söz", "Kötü sözün sahibine ait olduğu darb-ı meseli."),
+    ("el elden üstündür", "Her kudretin üzerinde bir kudret bulunduğu meseli."),
+    ("sabır ile", "Sabrın zafer getirdiği atasözü."),
+    ("dost bî-vefâ", "Dünyanın vefasızlığı ve feleğin insafsızlığı hikmetli tespiti."),
+    ("ağlatma beni", "Mazlumun ahının yerde kalmayacağı hikmeti.")
+]
+
+CINAS_IPUCLARI = [
+    ("yâr", "Yâr (sevgili) ve yarmak (bölmek) / yâr (uçurum) cinası"),
+    ("gül", "Gül (çiçek) ve gülmek eylemi cinası"),
+    ("bâğ", "Bâğ (bahçe) ve bağ (düğüm/zincir) cinası"),
+    ("kan", "Kan (kırmızı sıvı) ve kanmak (doymak) cinası"),
+    ("yandı", "Yanmak (tutuşmak) ve yan (taraf) cinası"),
+    ("ben", "Ben (nefis/şahıs) ve yüzde çıkan siyah leke (hâl/ben) cinası"),
+    ("dil", "Dil (lisan) ve Dil (gönül/yürek) cinası")
 ]
 
 ISTIFHAM_EDATLARI = ["mı", "mi", "mu", "mü", "nedür", "nedir", "kim", "kanda", "nice", "niçin", "hangi", "aceb"]
 NIDA_EDATLARI = ["ey", "yâ", "ayâ", "heyhât", "yâ rab", "habîbim", "sâkıyâ", "efendim", "sultânım"]
-MUBALAGA_KALIPLARI = ["felekler yandı", "taş deler", "âlem tutuştu", "kan döker", "halkı uyârır", "efgānım", "bî-hadd", "cân lebe"]
+MUBALAGA_KALIPLARI = ["felekler yandı", "taş deler", "âlem tutuştu", "kan döker", "halkı uyârır", "efgānım", "bî-hadd", "cân lebe", "nice bin belâ", "ömrlerdir muttasıl"]
 
 HUSNI_TALIL_IPUCLARI = [
     ("odlara su", "Aşk ateşini söndürmek maksadıyla gözyaşı dökülmesi"),
@@ -111,13 +234,15 @@ TESBIH_IPUCLARI = [
     ("tîr-i gamze", "Gamze oku (Teşbih / İstiare)"),
     ("dâm-ı zülf", "Saç tuzağı (Teşbih-i Belîğ)"),
     ("perî-rû", "Peri yüzlü güzel (Teşbih-i Belîğ)"),
-    ("gül-i ruhsâr", "Gül yanak (Teşbih-i Belîğ)")
+    ("gül-i ruhsâr", "Gül yanak (Teşbih-i Belîğ)"),
+    ("müşg-i hoten", "Hoten miski gibi mis kokulu siyah saç (Teşbih-i Belîğ)"),
+    ("selâsil-i zülf", "Saç zincirleri (Teşbih-i Belîğ)")
 ]
 
 TESHIS_IPUCLARI = [
     ("su", ["gezer", "akar", "başını taştan", "ağlar", "usanmaz", "seyl", "durmaz", "yüz sür"], "Su unsuruna canlı gibi baş vurup gezme veya ağlama yüklenmiştir."),
     ("felek", ["yandı", "döner", "bî-rahm", "rehm kılmaz", "sitem", "bî-vefâ"], "Feleğe (kadere) acımasızlık ve can yakıcılık yüklenmiştir."),
-    ("gönül", ["deli", "ey gönül", "ta'n eyleme", "divâne", "usanmaz", "bî-çâre", "yandı"], "Gönül bir insan gibi muhatap alınıp uyarılmıştır."),
+    ("gönül", ["deli", "ey gönül", "ta'n eyleme", "divâne", "usanmaz", "bî-çâre", "yandı", "mukayyed", "esîr"], "Gönül bir insan gibi muhatap alınıp uyarılmış veya esir kılınmıştır."),
     ("baht", ["uyanmaz mı", "karâ baht", "uyur", "hâb"], "Bahta (talihe) uyuma ve uyanma özelliği atfedilmiştir."),
     ("sabâ", ["sorma", "ey sabâ", "esme", "peygâm", "ahvâl"], "Sabah rüzgarı haberci ve dert ortağı bir canlı olarak tasvir edilmiştir."),
     ("şem'", ["yanar", "ağlar", "erir", "şem' tek", "yanmaz mı"], "Mum bir aşık gibi ağlayan ve eriyen bir varlık kılınmıştır.")
@@ -126,7 +251,7 @@ TESHIS_IPUCLARI = [
 TECAHULI_ARIF_IPUCLARI = [
     "usanmaz mı", "yanmaz mı", "uyanmaz mı", "bilmez mi", "sanmaz mı",
     "bilmem", "aceb", "olmaya kim", "utanmaz mı", "ayb kılman", "halkı bîmâr sanır",
-    "görgeç utanmaz mı", "bî-vefâ yâra irişmez mi"
+    "görgeç utanmaz mı", "bî-vefâ yâra irişmez mi", "dünyâ nedür"
 ]
 
 ISTIKAK_KUMELERI = [
@@ -141,14 +266,15 @@ ISTIKAK_KUMELERI = [
     ({"vasl", "vuslat"}, "Vasl / Vuslat türevleri"),
     ({"hicr", "hicrân"}, "Hicr / Hicrân türevleri"),
     ({"sevdâ", "sevdâ-zede"}, "Sevdâ türevleri"),
-    ({"mürüvvet", "mürüvvetsiz"}, "Mürüvvet ve türevleri")
+    ({"mürüvvet", "mürüvvetsiz"}, "Mürüvvet ve türevleri"),
+    ({"melek", "melek-sîret"}, "Melek ve melek-sîret türevleri")
 ]
 
 RUCU_IPUCLARI = ["ne dedim", "hâşâ", "yok yok", "estağfirullah", "galat ettim", "belki", "hâşâ kim"]
 
 
 class FuzuliCorpus:
-    """Fuzûlî Külliyâtı sorgulama ve poetik analiz motoru."""
+    """Fasl-ı Fuzûlî Külliyâtı sorgulama, Ebced, Poetik ve Belâgat Motoru v5.0."""
 
     def __init__(self, data: Optional[Dict[str, Any]] = None):
         self.data = data or load_corpus()
@@ -196,6 +322,10 @@ class FuzuliCorpus:
     @property
     def tezkireler(self) -> List[Dict[str, Any]]:
         return self.data.get("tezkireler", [])
+
+    @property
+    def muammalar(self) -> List[Dict[str, Any]]:
+        return self.data.get("muammalar", [])
 
     def fal_cek(self) -> Dict[str, Any]:
         """
@@ -314,6 +444,15 @@ class FuzuliCorpus:
             if q in norm_text(t.get("yazar", "")) or q in norm_text(t.get("eser", "")) or q in norm_text(t.get("metin", "")) or q in norm_text(t.get("onemi", ""))
         ]
 
+    def muamma_getir(self, no: Optional[int] = None) -> Any:
+        """Muamma ve lugaz kayıtlarını döner."""
+        if no is None:
+            return self.muammalar
+        for m in self.muammalar:
+            if m.get("no") == no:
+                return m
+        return None
+
     def ara(self, kelime: str) -> List[Dict[str, Any]]:
         """Külliyat genelinde arama yapar."""
         sonuclar: List[Dict[str, Any]] = []
@@ -357,7 +496,7 @@ class FuzuliCorpus:
         for me in self.mensur_eserler:
             if kelime_norm in norm_text(me.get("metin", "")) or kelime_norm in norm_text(me.get("ozet", "")):
                 sonuclar.append({
-                    "tur": "Mensur Eser",
+                    "tur": "Mensur / Kasîde",
                     "kaynak": me["baslik"],
                     "metin": me.get("metin", "")[:200] + "...",
                     "anlam": me.get("ozet", "")
@@ -381,6 +520,16 @@ class FuzuliCorpus:
                     "kaynak": f"{t['yazar']} - {t['eser']}",
                     "metin": t["metin"],
                     "anlam": t.get("anahtar_tespit", "")
+                })
+
+        # Muammalarda ara
+        for m in self.muammalar:
+            if kelime_norm in norm_text(m.get("gizlenen_isim", "")) or kelime_norm in norm_text(m.get("beyit", "")) or kelime_norm in norm_text(m.get("cozum_ipucu", "")):
+                sonuclar.append({
+                    "tur": "Muammâ & Lugaz",
+                    "kaynak": f"Muammâ #{m.get('no')} ({m.get('gizlenen_isim')})",
+                    "metin": m.get("beyit", ""),
+                    "anlam": m.get("cozum_ipucu", "")
                 })
 
         # Lügatte ara
@@ -409,6 +558,58 @@ class FuzuliCorpus:
         random.shuffle(sorular)
         return sorular[:adet]
 
+    # =========================================================================
+    # EBCED-İ KEBÎR HESAPLAMA MOTORU
+    # =========================================================================
+    def ebced_hesapla(self, metin: str) -> Dict[str, Any]:
+        """
+        Klasik Ebced-i Kebîr (Hisâb-ı Cümel) kaidelerine göre metnin sayısal değerini hesaplar.
+        Harf harf döküm ve tarihi eşleşmeleri sunar.
+        """
+        if not metin or not metin.strip():
+            return {"hata": "Ebced hesabı için metin boş olamaz."}
+
+        temiz = metin.strip()
+        kelimeler = temiz.split()
+
+        kelime_dokumleri = []
+        toplam_ebced = 0
+        harf_sayisi = 0
+
+        for kelime in kelimeler:
+            k_ebced = 0
+            k_harfler = []
+            for char in kelime.lower():
+                val = EBCED_TABLOSU.get(char, 0)
+                if val > 0:
+                    k_ebced += val
+                    k_harfler.append({"harf": char, "deger": val})
+                    harf_sayisi += 1
+            if k_ebced > 0:
+                kelime_dokumleri.append({
+                    "kelime": kelime,
+                    "ebced": k_ebced,
+                    "harfler": k_harfler
+                })
+                toplam_ebced += k_ebced
+
+        eslesen_olaylar = [
+            t for t in TARIH_ESLESMELERI
+            if t["hicri"] == toplam_ebced or t.get("miladi") == toplam_ebced
+        ]
+
+        return {
+            "metin": metin,
+            "toplam_ebced": toplam_ebced,
+            "harf_sayisi": harf_sayisi,
+            "kelime_sayisi": len(kelime_dokumleri),
+            "kelimeler": kelime_dokumleri,
+            "tarih_eslesmeleri": eslesen_olaylar
+        }
+
+    # =========================================================================
+    # ARUZ, TAKTÎ' VE ARUZ KUSURLARI / SANATLARI MOTORU
+    # =========================================================================
     def aruz_tahmin(self, misra: str) -> Dict[str, Any]:
         """
         Verilen bir mısranın hece yapısını (açık/kapalı) sezgisel olarak çözümler
@@ -480,7 +681,6 @@ class FuzuliCorpus:
         secilen_kalip = kalip_str or aruz_res["tahmin_edilen_kalip"]
         cuz_adlari = [c.strip() for c in secilen_kalip.split("/")]
 
-        # Kalıbın tef'ile desenlerini bul
         kalip_obj = next((k for k in self.aruz_kaliplari if k["kalip"] == secilen_kalip), None)
         if kalip_obj and "sembol" in kalip_obj:
             cuz_desenleri = [d.strip() for d in kalip_obj["sembol"].split("/")]
@@ -514,6 +714,7 @@ class FuzuliCorpus:
             cuzler[-1]["metin"] = "-".join(cuzler[-1]["heceler"])
 
         takti_metni = " / ".join(c["metin"] for c in cuzler if c["metin"])
+        aruz_fonetik = self.aruz_kusurlari_ve_sanatlari(misra, secilen_kalip)
 
         return {
             "misra": misra,
@@ -521,9 +722,56 @@ class FuzuliCorpus:
             "bahr": aruz_res["kalip_adi"],
             "uyum_orani": aruz_res["benzerlik_orani"],
             "cuzler": cuzler,
-            "takti_metni": takti_metni
+            "takti_metni": takti_metni,
+            "fonetik_tasarruflar": aruz_fonetik.get("tasarruflar", [])
         }
 
+    def aruz_kusurlari_ve_sanatlari(self, misra: str, kalip_str: Optional[str] = None) -> Dict[str, Any]:
+        """
+        Mısra içinde İmâle, Zihâf, Med ve Vasl (Ulama) tasarruflarını tespit eder.
+        """
+        words = misra.strip().split()
+        tasarruflar = []
+
+        unluler = set("aeıioöuüAEIİOÖUÜâîûÂÎÛ")
+        uzunlar = set("âîûÂÎÛ")
+
+        for i in range(len(words) - 1):
+            w1 = re.sub(r"[^\wâîûÂÎÛ]", "", words[i])
+            w2 = re.sub(r"[^\wâîûÂÎÛ]", "", words[i + 1])
+            if w1 and w2 and w1[-1] not in unluler and w2[0] in unluler:
+                tasarruflar.append({
+                    "tur": "Vasl (Ulama)",
+                    "konum": f"'{w1}' ➔ '{w2}'",
+                    "aciklama": f"'{w1}' kelimesinin sonundaki ünsüz harf, '{w2}' kelimesinin başındaki ünlüye bağlanarak hece açılmıştır."
+                })
+
+        for w in words:
+            w_clean = re.sub(r"[^\wâîûÂÎÛ]", "", w)
+            if any(c in uzunlar for c in w_clean) and len(hecele(w_clean)) == 1 and w_clean[-1] not in unluler:
+                tasarruflar.append({
+                    "tur": "Med (1.5 Hece Süresi)",
+                    "konum": w_clean,
+                    "aciklama": f"'{w_clean}' kelimesinde uzun ünlü ardına ünsüz geldiği için vezin gereği bir tam bir de yarım hece (1.5 hece) süresiyle çekilir."
+                })
+
+        for w in words:
+            w_clean = re.sub(r"[^\wâîûÂÎÛ]", "", w)
+            if any(c in uzunlar for c in w_clean):
+                tasarruflar.append({
+                    "tur": "Aslî Uzunluk (İmâle Gereksiz)",
+                    "konum": w_clean,
+                    "aciklama": f"'{w_clean}' kelimesinde tabii uzun ünlü mevcuttur."
+                })
+
+        return {
+            "misra": misra,
+            "tasarruflar": tasarruflar
+        }
+
+    # =========================================================================
+    # KAFİYE, REDİF VE CİNAS MOTORU
+    # =========================================================================
     def kafiye_redif_analiz(self, misra1: str, misra2: str) -> Dict[str, Any]:
         """
         Verilen iki mısra veya beyit arasında kafiye ve redif tahlili yapar.
@@ -535,7 +783,6 @@ class FuzuliCorpus:
         if not k1 or not k2:
             return {"hata": "Her iki mısra da geçerli kelimeler içermelidir."}
 
-        # 1. Sözcük redifi (Mısra sonundaki ortak kelimeler)
         idx1 = len(k1) - 1
         idx2 = len(k2) - 1
         ortak_kelimeler = []
@@ -549,7 +796,6 @@ class FuzuliCorpus:
         w1 = k1[idx1].lower() if idx1 >= 0 else ""
         w2 = k2[idx2].lower() if idx2 >= 0 else ""
 
-        # Kalan kelimelerin sonundaki ortak sesler
         suffix = []
         p1 = len(w1) - 1
         p2 = len(w2) - 1
@@ -610,11 +856,97 @@ class FuzuliCorpus:
             "revi": revi
         }
 
+    def cinas_analiz(self, metin: str) -> Dict[str, Any]:
+        """
+        Metin içindeki Cinas (sesteşlik ve kökteş kelime oyunları) sanatını çözümler.
+        """
+        metin_temiz = re.sub(r"[^\w\sâîûÂÎÛ']", " ", metin.lower())
+        kelimeler = metin_temiz.split()
+        bulunanlar = []
+
+        for kok, aciklama in CINAS_IPUCLARI:
+            adet = sum(1 for w in kelimeler if norm_text(w) == norm_text(kok) or norm_text(w).startswith(norm_text(kok)))
+            if adet >= 2 or (kok in metin_temiz and any(w != kok and kok in w for w in kelimeler)):
+                bulunanlar.append({
+                    "kelime": kok,
+                    "tekrar": adet,
+                    "tur": "Cinas-ı Tâmm / Nâkıs",
+                    "aciklama": aciklama
+                })
+
+        return {
+            "metin": metin,
+            "cinas_var_mi": len(bulunanlar) > 0,
+            "bulunanlar": bulunanlar
+        }
+
+    def telmih_analiz(self, metin: str) -> Dict[str, Any]:
+        """
+        Metindeki tarihî, dinî, mitolojik ve edebî telmihleri tespit eder.
+        """
+        tam_metin_norm = norm_text(metin)
+        bulunanlar = []
+
+        for kume_adi, anahtar_kelimeler, aciklama in TELMIH_KUMELERI:
+            matches = [k for k in anahtar_kelimeler if k in tam_metin_norm]
+            if matches:
+                bulunanlar.append({
+                    "kissa": kume_adi,
+                    "anahtarlar": matches,
+                    "aciklama": aciklama
+                })
+
+        return {
+            "metin": metin,
+            "telmih_sayisi": len(bulunanlar),
+            "telmihler": bulunanlar
+        }
+
+    def mazmun_analiz(self, metin: str) -> Dict[str, Any]:
+        """
+        Klasik Dîvân şiirindeki mazmunları tespit eder.
+        """
+        tam_metin_norm = norm_text(metin)
+        bulunanlar = []
+
+        for mazmun_adi, semboller, aciklama in MAZMUN_KUMELERI:
+            matches = [s for s in semboller if s in tam_metin_norm]
+            if matches:
+                bulunanlar.append({
+                    "mazmun": mazmun_adi,
+                    "kelimeler": matches,
+                    "aciklama": aciklama
+                })
+
+        return {
+            "metin": metin,
+            "mazmun_sayisi": len(bulunanlar),
+            "mazmunlar": bulunanlar
+        }
+
+    def irsal_i_mesel_analiz(self, metin: str) -> Dict[str, Any]:
+        """
+        Metin içindeki atasözü, hikmetli darb-ı mesel ve vecizeleri tespit eder.
+        """
+        tam_metin_norm = norm_text(metin)
+        bulunanlar = []
+
+        for ipucu, aciklama in IRSAL_I_MESEL_IPUCLARI:
+            if norm_text(ipucu) in tam_metin_norm:
+                bulunanlar.append({
+                    "ibare": ipucu,
+                    "aciklama": aciklama
+                })
+
+        return {
+            "metin": metin,
+            "mesel_var_mi": len(bulunanlar) > 0,
+            "meseller": bulunanlar
+        }
+
     def edebi_sanat_analiz(self, metin: str) -> Dict[str, Any]:
         """
-        Verilen bir mısra veya beyitteki edebî sanatları (Tezat, Tenasüp,
-        İstifham, Nidâ, Tecrid, Mübalağa, Hüsn-i Ta'lîl, Teşbih, Teşhis,
-        Tecâhül-i Ârif, İştikak, Rücû') otomatik teşhis eder.
+        Verilen bir mısra veya beyitteki tüm edebî sanatları otomatik teşhis eder.
         """
         metin_temiz = re.sub(r"[^\w\sâîûÂÎÛ']", " ", metin.lower())
         kelimeler = set(metin_temiz.split())
@@ -735,6 +1067,42 @@ class FuzuliCorpus:
                 "aciklama": "Söylenen sözden döner gibi yaparak manayı kuvvetlendirme sanatı."
             })
 
+        # 13. Telmih
+        telmih_res = self.telmih_analiz(metin)
+        for t in telmih_res.get("telmihler", []):
+            bulunanlar.append({
+                "sanat": "Telmih",
+                "kelimeler": t.get("anahtarlar", []),
+                "aciklama": f"{t.get('kissa')}: {t.get('aciklama')}"
+            })
+
+        # 14. Mazmun / Temsil
+        mazmun_res = self.mazmun_analiz(metin)
+        for m in mazmun_res.get("mazmunlar", []):
+            bulunanlar.append({
+                "sanat": "Mazmun & Temsil",
+                "kelimeler": m.get("kelimeler", []),
+                "aciklama": f"{m.get('mazmun')}: {m.get('aciklama')}"
+            })
+
+        # 15. İrsâl-i Mesel
+        mesel_res = self.irsal_i_mesel_analiz(metin)
+        for me in mesel_res.get("meseller", []):
+            bulunanlar.append({
+                "sanat": "İrsâl-i Mesel",
+                "kelimeler": [me.get("ibare")],
+                "aciklama": me.get("aciklama")
+            })
+
+        # 16. Cinas
+        cinas_res = self.cinas_analiz(metin)
+        for c in cinas_res.get("bulunanlar", []):
+            bulunanlar.append({
+                "sanat": "Cinas",
+                "kelimeler": [c.get("kelime")],
+                "aciklama": c.get("aciklama")
+            })
+
         return {
             "metin": metin,
             "tespit_sayisi": len(bulunanlar),
@@ -743,8 +1111,7 @@ class FuzuliCorpus:
 
     def musammat_tahlil(self, misra1: str, misra2: Optional[str] = None) -> Dict[str, Any]:
         """
-        Mısra veya beyit içinde iç kafiye (musammat gazel) yapısını tahlil eder.
-        Dört cüzlü mısraların orta duraklarındaki ses uyumunu tespit eder.
+        Mısra veya beyit içinde iç kafiye yapısını tahlil eder.
         """
         m1_words = misra1.strip().split()
         if len(m1_words) < 4:
@@ -759,7 +1126,6 @@ class FuzuliCorpus:
         ic_kafiye_bulundu = False
         detay = {}
 
-        # 1. Mısra kendi içinde kafiyeli mi? (Şeb-i hicrân yanar cânım / döker kan çeşm-i giryânım)
         if len(orta_kelime1) >= 2 and len(son_kelime1) >= 2:
             min_len = min(len(orta_kelime1), len(son_kelime1))
             ortak_ses = 0
@@ -779,7 +1145,6 @@ class FuzuliCorpus:
                     "ikinci_yari": son_yari1
                 }
 
-        # 2. İki mısra verildiyse orta duraklar arası kafiye var mı?
         if misra2 and not ic_kafiye_bulundu:
             m2_words = misra2.strip().split()
             if len(m2_words) >= 4:
@@ -815,7 +1180,6 @@ class FuzuliCorpus:
         q = norm_text(query_or_kalip.strip())
         sonuclar = []
 
-        # Eğer aruz tahmini yapılabiliyorsa
         tahmin = self.aruz_tahmin(query_or_kalip)
         kalip_ad = tahmin.get("tahmin_edilen_kalip", "")
 
@@ -847,6 +1211,7 @@ class FuzuliCorpus:
         toplam_quiz = len(self.quiz_sorulari)
         toplam_tezkire = len(self.tezkireler)
         toplam_aruz = len(self.aruz_kaliplari)
+        toplam_muamma = len(self.muammalar)
 
         sanat_sayilari: Dict[str, int] = {}
         for g in self.gazeller:
@@ -871,6 +1236,7 @@ class FuzuliCorpus:
             "lugat_kavram_sayisi": toplam_kavram,
             "quiz_soru_sayisi": toplam_quiz,
             "tezkire_sayisi": toplam_tezkire,
+            "muamma_sayisi": toplam_muamma,
             "aruz_kalip_sayisi": toplam_aruz,
             "en_cok_kullanilan_sanatlar": top_sanatlar
         }
@@ -905,6 +1271,12 @@ class FuzuliCorpus:
                 lines.append(f"### {t['yazar']} - {t['eser']}")
                 lines.append(f"> {t['metin']}")
                 lines.append(f"> *Anahtar Tespit:* {t.get('anahtar_tespit', '')}")
+                lines.append("")
+            lines.append("## Muammâ ve Lugazlar")
+            for m in self.muammalar:
+                lines.append(f"### Muammâ #{m.get('no')} - {m.get('gizlenen_isim')}")
+                lines.append(f"> {m.get('beyit')}")
+                lines.append(f"> *Ebced / İpucu:* {m.get('cozum_ipucu')}")
                 lines.append("")
             return "\n".join(lines)
         return ""
