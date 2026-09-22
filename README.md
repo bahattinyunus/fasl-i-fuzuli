@@ -2,10 +2,6 @@
   <img src="assets/fuzuli_banner.jpg" alt="Fasl-ı Fuzûlî Sanat Bannerı" width="100%"/>
 </p>
 
-<p align="center">
-  <img src="assets/banner.svg" alt="Fasl-ı Fuzûlî Külliyâtı" width="100%"/>
-</p>
-
 <div align="center">
 
 [![Dîvân Edebiyatı](https://img.shields.io/badge/Edebiyat-Dîvân_Şiiri_&_Belâgat-8B0000?style=for-the-badge&logo=feather&logoColor=gold)](https://github.com/arch-yunus/fasl-i-fuzuli)
@@ -86,10 +82,6 @@
 ---
 
 ## 📜 2. Türkçe Dîvân Dîbâcesi'nden Orijinal Metin ve Alıntılar
-
-<p align="center">
-  <img src="assets/leyla_mecnun_banner.jpg" alt="Leyla vü Mecnun Banner" width="100%"/>
-</p>
 
 Fuzûlî'nin Türkçe Dîvânı'nın başında yer alan mensur **Dîbâce** (Önsöz), klasik edebiyatımızın en parlak poetika manifestolarından biridir.
 
@@ -492,7 +484,7 @@ Fuzûlî'nin Peygamber Efendimiz Hz. Muhammed (s.a.v.) için yazdığı 32 beyit
 ## 📜 7. Mesnevî Şaheserlerinden Seçme Pasajlar ve Alıntılar
 
 <p align="center">
-  <img src="assets/sohbetul_esmar_banner.svg" alt="Sohbetül Esmar Banner" width="100%"/>
+  <img src="assets/leyla_mecnun_banner.jpg" alt="Leylâ vü Mecnûn Mesnevî Bannerı" width="100%"/>
 </p>
 
 ### 1. *Leylâ vü Mecnûn* (1535)
@@ -524,6 +516,10 @@ Fuzûlî'nin Peygamber Efendimiz Hz. Muhammed (s.a.v.) için yazdığı 32 beyit
 ---
 
 ### 3. *Sohbetü'l-Esmâr* (Meyvelerin Münazarası)
+
+<p align="center">
+  <img src="assets/sohbetul_esmar_banner.svg" alt="Sohbetü'l-Esmâr Banner" width="100%"/>
+</p>
 
 > **Üzümün Hikmetli Öğüdü:**  
 > ```
