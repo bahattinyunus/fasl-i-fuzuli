@@ -6,73 +6,94 @@
   <img src="assets/banner.svg" alt="Fasl-ı Fuzûlî Külliyâtı" width="100%"/>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Edebiyat-Dîvân_Şiiri_&_Belâgat-darkred?style=for-the-badge" alt="Divan Edebiyati"/>
-  <img src="https://img.shields.io/badge/Şâir-Molla_Fuzûlî_(1483--1556)-gold?style=for-the-badge" alt="Fuzuli"/>
-  <img src="https://img.shields.io/badge/Muhit-Bağdat_|_Hille_|_Kerbelâ-8A2BE2?style=for-the-badge" alt="Muhit"/>
-  <img src="https://img.shields.io/badge/Diller-Türkçe_|_Farsça_|_Arapça-blue?style=for-the-badge" alt="Diller"/>
-  <img src="https://img.shields.io/badge/Python-3.9+-informational?style=for-the-badge&logo=python" alt="Python 3"/>
-  <img src="https://img.shields.io/badge/Web_UI-v5.0_SPA_&_Audio_Lab-purple?style=for-the-badge" alt="Web UI"/>
-  <img src="https://img.shields.io/badge/Tests-56_Passing-brightgreen?style=for-the-badge" alt="Tests"/>
-  <img src="https://img.shields.io/badge/Lisans-MIT-success?style=for-the-badge" alt="MIT License"/>
-</p>
+<div align="center">
+
+[![Dîvân Edebiyatı](https://img.shields.io/badge/Edebiyat-Dîvân_Şiiri_&_Belâgat-8B0000?style=for-the-badge&logo=feather&logoColor=gold)](https://github.com/arch-yunus/fasl-i-fuzuli)
+[![Şâir-i Âzam](https://img.shields.io/badge/Şâir-Molla_Fuzûlî_(1483--1556)-D4AF37?style=for-the-badge&logo=book&logoColor=black)](https://github.com/arch-yunus/fasl-i-fuzuli)
+[![Muhit](https://img.shields.io/badge/Muhit-Bağdat_|_Hille_|_Kerbelâ-4B0082?style=for-the-badge)](https://github.com/arch-yunus/fasl-i-fuzuli)
+[![Diller](https://img.shields.io/badge/Diller-Türkçe_|_Farsça_|_Arapça-1E3A8A?style=for-the-badge)](https://github.com/arch-yunus/fasl-i-fuzuli)
+[![Python](https://img.shields.io/badge/Python-3.9+-0284C7?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
+[![Web UI](https://img.shields.io/badge/Web_UI-v5.0_SPA_&_Audio_Lab-7C3AED?style=for-the-badge&logo=html5&logoColor=white)](https://github.com/arch-yunus/fasl-i-fuzuli)
+[![Tests](https://img.shields.io/badge/Tests-56_Passing_%E2%9C%94-10B981?style=for-the-badge&logo=pytest&logoColor=white)](https://github.com/arch-yunus/fasl-i-fuzuli)
+[![Lisans](https://img.shields.io/badge/Lisans-MIT-059669?style=for-the-badge)](LICENSE)
+
+</div>
 
 ---
 
-# 📚 FASL-I FUZÛLÎ (فصل فضولی)
-### *Molla Muhammed bin Süleyman Fuzûlî Külliyâtı, Poetik Analiz & Belâgat Motoru v5.0*
+<div align="center">
 
-> ### *"Şi'r-i bî-ilm esâssız dîvâr olur ve esâssız dîvâr gâyetde bî-i'tibâr olur."*  
+```
+  ╔═══════════════════════════════════════════════════════════════════════════════════════╗
+  ║                                      فصل فضولی                                        ║
+  ║                          F A S L - I   F U Z Û L Î                                    ║
+  ║            Molla Muhammed bin Süleyman Fuzûlî Külliyâtı & Belâgat Motoru v5.0         ║
+  ║                           « Şâir-i Âzam • Sultân-ı Şuarâ-yı Aşk »                     ║
+  ╚═══════════════════════════════════════════════════════════════════════════════════════╝
+```
+
+> ### ✦ *"Şi'r-i bî-ilm esâssız dîvâr olur ve esâssız dîvâr gâyetde bî-i'tibâr olur."* ✦  
 > — **Molla Fuzûlî (Türkçe Dîvân Dîbâcesi)**
 
----
-
-## 📑 İçindekiler Tablosu
-
-1. [Giriş ve Projenin Mahiyeti](#-giriş-ve-projenin-mahiyeti)
-2. [Molla Fuzûlî'nin Türkçe Dîbâcesi'nden Orijinal Metin ve Alıntılar](#-türkçe-dîvân-dîbâcesinden-orijinal-metin-ve-alıntılar)
-3. [XVI. Yüzyıl Şu'arâ Tezkirelerinde Fuzûlî (Birincil Tarihî Kaynaklar)](#-xvi-yüzyıl-şuarâ-tezkirelerinde-fuzûlî)
-4. [Büyük Edebiyat Tarihçileri ve Münekkitlerin Değerlendirmeleri](#-büyük-edebiyat-tarihçileri-ve-münekkitlerin-değerlendirmeleri)
-5. [Dîvân Şaheserleri: 18 Başyapıt Gazelden İnciler ve Şerhler](#-dîvân-şaheserleri-18-başyapıt-gazelden-inciler-ve-şerhler)
-6. [Su Kasîdesi: Na't-ı Şerif'in Zirvesi (32 Beyit İncelemesi)](#-su-kasîdesi-nat-ı-şerifin-zirvesi)
-7. [Mesnevî Şaheserlerinden Seçme Pasajlar ve Alıntılar](#-mesnevî-şaheserlerinden-seçme-pasajlar-ve-alıntılar)
-   - *Leylâ vü Mecnûn* (Münâcât ve Çöl Feryadı)
-   - *Beng ü Bâde* (Şarap ve Afyonun Münazarası)
-   - *Sohbetü'l-Esmâr* (Meyvelerin Ahlakî Sohbeti)
-8. [Mensur, Kasîde ve Mektup Eserlerinden Alıntılar](#-mensur-kasîde-ve-mektup-eserlerinden-alıntılar)
-   - *Şikâyetnâme* (Tarihî Bürokrasi Hicvi)
-   - *Hadîkatü's-Süedâ* (Kerbelâ Makteli)
-   - *Rind ü Zâhid* (Akıl ve Gönül Münazarası)
-   - *Enîsü'l-Kalb* (Farsça İrfânî Kasîde)
-   - *Risâle-i Muammeyât* (İsim Gizleme ve Zekâ Sanatları)
-9. [Hikemî Rübâiler ve Kıt'alar](#-hikemî-rübâiler-ve-kıtalar)
-10. [Klasik Dîvân Mazmunları, Remizleri ve Lügati](#-klasik-dîvân-mazmunları-remizleri-ve-lügati)
-11. [16 Sanatlı Belâgat ve Edebî Sanat Laboratuvarı](#-16-sanatlı-belâgat-ve-edebî-sanat-laboratuvarı)
-12. [Ebced-i Kebîr (Hisâb-ı Cümel) ve Tarih Düşürme Motoru](#-ebced-i-kebîr-hisâb-ı-cümel-ve-tarih-düşürme-motoru)
-13. [Terminal Komut Satırı Arayüzü (CLI) Kullanım Kılavuzu](#-terminal-komut-satırı-arayüzü-cli-kullanım-kılavuzu)
-14. [Web Arayüzü & Dijital Edebiyat Laboratuvarı](#-web-arayüzü--dijital-edebiyat-laboratuvarı)
-15. [Test Süiti ve Doğrulama](#-test-süiti-ve-doğrulama)
-16. [Lisans ve Katkı](#-lisans-ve-katkı)
+</div>
 
 ---
 
-## 🌟 Giriş ve Projenin Mahiyeti
+## 📑 Fihrist-i Külliyât (İçindekiler)
+
+- [🌟 1. Giriş ve Projenin Mahiyeti](#-1-giriş-ve-projenin-mahiyeti)
+- [📜 2. Türkçe Dîvân Dîbâcesi'nden Orijinal Metin ve Alıntılar](#-2-türkçe-dîvân-dîbâcesinden-orijinal-metin-ve-alıntılar)
+- [🏛️ 3. XVI. Yüzyıl Şu'arâ Tezkirelerinde Fuzûlî (8 Büyük Kaynak)](#-3-xvi-yüzyıl-şuarâ-tezkirelerinde-fuzûlî-8-büyük-kaynak)
+- [💎 4. Büyük Edebiyat Tarihçileri ve Münekkitlerin Tahlilleri](#-4-büyük-edebiyat-tarihçileri-ve-münekkitlerin-tahlilleri)
+- [📖 5. Dîvân Şaheserleri: 18 Başyapıt Gazelden İnciler ve Şerhler](#-5-dîvân-şaheserleri-18-başyapıt-gazelden-inciler-ve-şerhler)
+- [🌊 6. Su Kasîdesi: Na't-ı Şerif'in Zirvesi (32 Beyit İncelemesi)](#-6-su-kasîdesi-nat-ı-şerifin-zirvesi-32-beyit-incelemesi)
+- [📜 7. Mesnevî Şaheserlerinden Seçme Pasajlar ve Alıntılar](#-7-mesnevî-şaheserlerinden-seçme-pasajlar-ve-alıntılar)
+  - *Leylâ vü Mecnûn* (Aşk Duası & Çöl Feryadı)
+  - *Beng ü Bâde* (Şarap ve Afyonun Münazarası)
+  - *Sohbetü'l-Esmâr* (Meyvelerin Ahlakî Sohbeti)
+- [✉️ 8. Mensur, Kasîde ve Mektup Eserlerinden Alıntılar](#-8-mensur-kasîde-ve-mektup-eserlerinden-alıntılar)
+  - *Şikâyetnâme* (Tarihî Taşlama & Sosyal Hiciv)
+  - *Hadîkatü's-Süedâ* (Kerbelâ Makteli)
+  - *Rind ü Zâhid* (Akıl ve Aşk Münazarası)
+  - *Enîsü'l-Kalb* (Farsça İrfânî Kasîde)
+  - *Risâle-i Muammeyât* (İsim Gizleme & Zekâ Sanatları)
+- [💎 9. Hikemî Rübâiler ve Kıt'alar](#-9-hikemî-rübâiler-ve-kıtalar)
+- [🌸 10. Klasik Dîvân Mazmunları, Remizleri ve Lügati](#-10-klasik-dîvân-mazmunları-remizleri-ve-lügati)
+- [🎨 11. 16 Sanatlı Belâgat ve Edebî Sanat Laboratuvarı](#-11-16-sanatlı-belâgat-ve-edebî-sanat-laboratuvarı)
+- [🔢 12. Ebced-i Kebîr (Hisâb-ı Cümel) ve Tarih Düşürme Motoru](#-12-ebced-i-kebîr-hisâb-ı-cümel-ve-tarih-düşürme-motoru)
+- [💻 13. Terminal Komut Satırı Arayüzü (CLI) Kullanım Kılavuzu](#-13-terminal-komut-satırı-arayüzü-cli-kullanım-kılavuzu)
+- [🌐 14. Web Arayüzü & Dijital Edebiyat Laboratuvarı](#-14-web-arayüzü--dijital-edebiyat-laboratuvarı)
+- [🧪 15. Test Süiti ve Doğrulama](#-15-test-süiti-ve-doğrulama)
+- [📜 16. Lisans ve Katkı](#-16-lisans-ve-katkı)
+
+---
+
+## 🌟 1. Giriş ve Projenin Mahiyeti
 
 **Fasl-ı Fuzûlî**, klasik Türk edebiyatının ve Doğu dünyasının en büyük lirik şairi **Molla Muhammed bin Süleyman Fuzûlî**'nin (1483–1556) eserlerini, aşk ve ıstırap felsefesini, poetikasını, aruz vezinlerini, kafiye örgülerini, ebced hesaplarını ve tasavvufi remizlerini modern bilgisayar bilimleri ve hesaplamalı filoloji yöntemleriyle inceleyen, yaşayan açık kaynaklı bir dijital külliyâttır.
 
-Proje; araştırmacılara, edebiyat meraklılarına, şairlere ve öğrencilere hem terminal üzerinden güçlü bir CLI motoru, hem Python API kütüphanesi hem de zengin bir interaktif web laboratuvarı sunar.
+```
+┌─────────────────────────────────────────────────────────────────────────────────────────┐
+│                                 KÜLLİYÂT METRİKLERİ v5.0                                │
+├──────────────────────────┬──────────────────────────┬───────────────────────────────────┤
+│ 📜 18 Seçkin Başyapıt Gazel│ 🌊 32 Su Kasîdesi Beyti   │ 📜 3 Mesnevî (Leylâ, Beng, Sohbet)│
+│ 📚 6 Mensur / Kasîde Eseri │ 💎 8 Rübâi & Kıt'a       │ 📜 8 Tarihî Şu'arâ Tezkiresi      │
+│ 🔢 Ebced & Tarih Motoru  │ 🎨 16 Edebî Sanat Motoru │ 📖 130+ Dîvân Lügat Istılahı      │
+│ ⚖️ 16 Klasik Aruz Kalıbı │ 🎯 35 Yarışma Sorusu     │ 🧪 56 Birim Testi (%100 Geçiş)    │
+└──────────────────────────┴──────────────────────────┴───────────────────────────────────┘
+```
 
 ---
 
-## 📜 Türkçe Dîvân Dîbâcesi'nden Orijinal Metin ve Alıntılar
-
-Fuzûlî'nin Türkçe Dîvânı'nın başında yer alan mensur **Dîbâce** (Önsöz), klasik edebiyatımızın en parlak poetika manifestolarından biridir.
+## 📜 2. Türkçe Dîvân Dîbâcesi'nden Orijinal Metin ve Alıntılar
 
 <p align="center">
   <img src="assets/leyla_mecnun_banner.jpg" alt="Leyla vü Mecnun Banner" width="100%"/>
 </p>
 
-### 1. İlim ile Şiirin Münasebeti (Fasl-ı Şi'r ü İlm)
+Fuzûlî'nin Türkçe Dîvânı'nın başında yer alan mensur **Dîbâce** (Önsöz), klasik edebiyatımızın en parlak poetika manifestolarından biridir.
+
+### ✦ İlim ile Şiirin Münasebeti (Fasl-ı Şi'r ü İlm)
 
 > **Orijinal Transkripsiyon:**  
 > *"Ey azîz! Şi'r bir cevher-i nefîs ve bir dürr-i bî-bahâdır ki, gavvâs-ı fikret anı bahr-i endîşeden ihrâc eyler ve zîb-i gûş-ı hûş-ı erbâb-ı ma'rifet kılar...  
@@ -84,7 +105,7 @@ Fuzûlî'nin Türkçe Dîvânı'nın başında yer alan mensur **Dîbâce** (Ön
 
 ---
 
-### 2. Mahlasın Seçilişi (Sebeb-i İntihâb-ı Mahlas)
+### ✦ Mahlasın Seçilişi (Sebeb-i İntihâb-ı Mahlas)
 
 > **Orijinal Transkripsiyon:**  
 > *"Evâil-i şebâbımda ki, ser-rişte-i te'lîf çekilürdi, her nice gün bir mahlâs ihtiyâr kılurdum ve bir müddetden sonra bir yâra ol mahlâsda şerîk olurdum. Âhirü'l-emr ma'lûm oldu ki, mahlâsda müşâreket tefrikayı mûcibdir.  
@@ -96,43 +117,47 @@ Fuzûlî'nin Türkçe Dîvânı'nın başında yer alan mensur **Dîbâce** (Ön
 
 ---
 
-## 🏛️ XVI. Yüzyıl Şu'arâ Tezkirelerinde Fuzûlî
+## 🏛️ 3. XVI. Yüzyıl Şu'arâ Tezkirelerinde Fuzûlî (8 Büyük Kaynak)
 
-Fuzûlî'nin büyüklüğü, yaşadığı çağın tezkirecileri tarafından oybirliğiyle tevsik edilmiştir:
+<p align="center">
+  <img src="assets/enisul_kalb_banner.svg" alt="Enîsü'l-Kalb & Tezkireler Banner" width="100%"/>
+</p>
+
+Fuzûlî'nin büyüklüğü, yaşadığı çağın ve sonraki devrin tezkirecileri tarafından oybirliğiyle tevsik edilmiştir:
 
 ```
-┌─────────────────────────────────────────────────────────────────────────────┐
-│                   TARİHÎ ŞU'ARÂ TEZKİRELERİNDE FUZÛLÎ                        │
-├──────────────────────┬──────────────────────────────────────────────────────┤
-│ 1. Ahdî-i Bağdâdî    │ "Arabî vü Fârisî vü Türkî üç dilde şi'r-i bî-nazîre  │
-│    (Gülşen-i Şu'arâ) │  kâdirdir. Âşık-ı bî-riyâ ve sâhib-i derd ü safâdır."│
-├──────────────────────┼──────────────────────────────────────────────────────┤
-│ 2. Âşık Çelebi       │ "Sözlerinde sûz u güzâz öyle bir mertebededir ki her │
-│    (Meşâ'irü'ş-Şuarâ)│  beyti bir cerîde-i derttir. Rûm'da nazîri nâdirdir."│
-├──────────────────────┼──────────────────────────────────────────────────────┤
-│ 3. Latîfî Tezkiresi  │ "Kasîdede ve gazelde tarz-ı hâssı olup kimesneye     │
-│                      │  teşebbüh etmemiştir. Leylâ vü Mecnûn'u destandır."  │
-├──────────────────────┼──────────────────────────────────────────────────────┤
-│ 4. Kınalızâde Hasan  │ "Mertebe-i nazmı a'lâ-yı a'lâdadır. Şi'r-i bî-ilmden │
-│                      │  ictinâb edip her beytini ilm-i şerîf ile tezyîn etti."│
-├──────────────────────┼──────────────────────────────────────────────────────┤
-│ 5. Sehî Bey          │ "Acem ve Türk iklîminde nâmı bülend bir üstâddır.    │
-│    (Heşt Behişt)     │  Şiir meclislerinin gülü, âşıklar bezminin şem'idir."│
-├──────────────────────┼──────────────────────────────────────────────────────┤
-│ 6. Beyânî Mustafa    │ "Bağdâd fuzelâsının ser-tâcı ve şuarâ-yı 'Irâk'ın    │
-│    (1597)            │  ser-bölüğü idi. Eş'ârı cümle memâlikte şöhret buldu."│
-├──────────────────────┼──────────────────────────────────────────────────────┤
-│ 7. Riyâzî Mehmed     │ "Nazm-ı pâkinde olan letâfet gayr-ı makdûrdur.       │
-│    (Riyâzü'ş-Şu'arâ) │  Gazeliyâtında olan te'sîr sihr-i helâl mertebededir."│
-├──────────────────────┼──────────────────────────────────────────────────────┤
-│ 8. Gelibolulu Âlî    │ "Fazl u kemâl ile mevsûf, üç dilde fâik bir         │
-│    (Künhü'l-Ahbâr)   │  yegâne-i rûzgâr idi."                               │
-└──────────────────────┴──────────────────────────────────────────────────────┘
+╔═══════════════════════════════════════════════════════════════════════════════════════════════╗
+║                             TARİHÎ ŞU'ARÂ TEZKİRELERİNDE FUZÛLÎ                               ║
+╠═══════════════════════╦═══════════════════════════════════════════════════════════════════════╣
+║ 1. Ahdî-i Bağdâdî     ║ "Arabî vü Fârisî vü Türkî üç dilde şi'r-i bî-nazîre kâdirdir.         ║
+║    (Gülşen-i Şu'arâ)  ║  Ekser-i fünûn-ı hikemiyye vü riyâziyyede mahâret-i tâmı vardır."     ║
+╠═══════════════════════╬═══════════════════════════════════════════════════════════════════════╣
+║ 2. Âşık Çelebi        ║ "Sözlerinde sûz u güzâz öyle bir mertebededir ki her beyti bir        ║
+║    (Meşâ'irü'ş-Şu'arâ)║  cerîde-i derttir. Rûm şu'arâsı içinde dahi nazîri nâdirdir."        ║
+╠═══════════════════════╬═══════════════════════════════════════════════════════════════════════╣
+║ 3. Latîfî Tezkiresi   ║ "Kasîdede ve gazelde tarz-ı hâssı olup kimesneye teşebbüh etmemiştir. ║
+║    (1546)             ║  Leylâ vü Mecnûn mesnevîsi dillerde destândır."                       ║
+╠═══════════════════════╬═══════════════════════════════════════════════════════════════════════╣
+║ 4. Kınalızâde Hasan   ║ "Mertebe-i nazmı a'lâ-yı a'lâdadır. Şi'r-i bî-ilmden ictinâb edip     ║
+║    (Tezkiretü'ş-Şu'arâ)║ her beytini bir ilm-i şerîf ile tezyîn eylemiştir."                  ║
+╠═══════════════════════╬═══════════════════════════════════════════════════════════════════════╣
+║ 5. Sehî Bey           ║ "Acem ve Türk iklîminde nâmı bülend bir üstâddır.                     ║
+║    (Heşt Behişt)      ║  Şiir meclislerinin gülü ve âşıklar bezminin şem'idir."               ║
+╠═══════════════════════╬═══════════════════════════════════════════════════════════════════════╣
+║ 6. Beyânî Mustafa     ║ "Bağdâd fuzelâsının ser-tâcı ve şuarâ-yı 'Irâk'ın ser-bölüğü idi.     ║
+║    (1597)             ║  Eş'âr-ı bî-nazîri cümle memâlik-i Rûm ve Acem'de şöhret bulmuşdur."  ║
+╠═══════════════════════╬═══════════════════════════════════════════════════════════════════════╣
+║ 7. Riyâzî Mehmed      ║ "Nazm-ı pâkinde olan letâfet gayr-ı makdûrdur. Gazeliyâtında olan     ║
+║    (Riyâzü'ş-Şu'arâ)  ║  te'sîr ü sûziş sihr-i helâl mertebesindedir."                        ║
+╠═══════════════════════╬═══════════════════════════════════════════════════════════════════════╣
+║ 8. Gelibolulu Âlî     ║ "Fuzûlî-i Bağdâdî fazl u kemâl ile mevsûf ve şi'r-i Rûmî vü Fârisî vü ║
+║    (Künhü'l-Ahbâr)    ║  Arabîde fâik u mevsûf bir yegâne-i rûzgâr idi."                      ║
+╚═══════════════════════╩═══════════════════════════════════════════════════════════════════════╝
 ```
 
 ---
 
-## 💎 Büyük Edebiyat Tarihçileri ve Münekkitlerin Değerlendirmeleri
+## 💎 4. Büyük Edebiyat Tarihçileri ve Münekkitlerin Tahlilleri
 
 > *"Fuzûlî, Türk edebiyatının ve bütün Doğu âleminin gelmiş geçmiş en büyük aşk ve ıstırap şairidir. Fakat onun bahsettiği ıstırap insanı küçülten veya ezen bir keder değil; insan ruhunu kâinat derecesinde büyüten, onu saflaştırıp mutlak hakikate yükselten ilahi bir ateştir. Türkçe onun nefesinde musikinin ve samimiyetin zirvesine ulaşmıştır."*  
 > — **Ahmet Hamdi Tanpınar (*19. Asır Türk Edebiyatı Tarihi*)**
@@ -148,9 +173,7 @@ Fuzûlî'nin büyüklüğü, yaşadığı çağın tezkirecileri tarafından oyb
 
 ---
 
-## 📖 Dîvân Şaheserleri: 18 Başyapıt Gazelden İnciler ve Şerhler
-
-Külliyâtımızdaki 18 seçkin gazelin orijinal beyitleri, aruz vezinleri ve edebî şerhleri:
+## 📖 5. Dîvân Şaheserleri: 18 Başyapıt Gazelden İnciler ve Şerhler
 
 ---
 
@@ -438,7 +461,7 @@ Sabr eylemek bu dert ile zevk u safâ imiş
 
 ---
 
-## 🌊 Su Kasîdesi: Na't-ı Şerif'in Zirvesi
+## 🌊 6. Su Kasîdesi: Na't-ı Şerif'in Zirvesi (32 Beyit İncelemesi)
 
 <p align="center">
   <img src="assets/su_kasidesi_banner.jpg" alt="Su Kasîdesi Sanat Bannerı" width="100%"/>
@@ -454,6 +477,10 @@ Fuzûlî'nin Peygamber Efendimiz Hz. Muhammed (s.a.v.) için yazdığı 32 beyit
 > *"Hâk-i pâyine yetem dir ömrlerdir muttasıl / Başını daşdan daşa urup gezer âvâre su"*  
 > ↳ *Su, senin ayağının bastığı toprağa erişeyim diyerek asırlardır durmaksızın başını taştan taşa vurarak avare bir halde akıp gezmektedir.*
 
+> **Gülşen ve Bahçıvan Temsili (#16):**  
+> *"Suya versün bâğbân gülzârı zahmet çekmesün / Bir gül açılmaz yüzün tek verse bin gülzâra su"*  
+> ↳ *Bahçıvan boşuna zahmet çekmeyip gül bahçesini suya versin (sele bıraksın); çünkü bin bahçeye su verse de senin yüzün gibi bir tek gül dahi açtıramaz!*
+
 > **Dua ve Şefaat Beyti (#31):**  
 > *"Tînet-i pâkini rûşen kılmış ezel lutf-ı Hudâ / Çünki teshîr eylemiş hûrşîd-i evreng-i semâ"*
 
@@ -462,7 +489,11 @@ Fuzûlî'nin Peygamber Efendimiz Hz. Muhammed (s.a.v.) için yazdığı 32 beyit
 
 ---
 
-## 📜 Mesnevî Şaheserlerinden Seçme Pasajlar ve Alıntılar
+## 📜 7. Mesnevî Şaheserlerinden Seçme Pasajlar ve Alıntılar
+
+<p align="center">
+  <img src="assets/sohbetul_esmar_banner.svg" alt="Sohbetül Esmar Banner" width="100%"/>
+</p>
 
 ### 1. *Leylâ vü Mecnûn* (1535)
 
@@ -505,7 +536,7 @@ Fuzûlî'nin Peygamber Efendimiz Hz. Muhammed (s.a.v.) için yazdığı 32 beyit
 
 ---
 
-## ✉️ Mensur, Kasîde ve Mektup Eserlerinden Alıntılar
+## ✉️ 8. Mensur, Kasîde ve Mektup Eserlerinden Alıntılar
 
 <p align="center">
   <img src="assets/sikayetname_banner.jpg" alt="Şikâyetnâme Banner" width="100%"/>
@@ -544,7 +575,7 @@ Fuzûlî'nin Peygamber Efendimiz Hz. Muhammed (s.a.v.) için yazdığı 32 beyit
 
 ---
 
-## 💎 Hikemî Rübâiler ve Kıt'alar
+## 💎 9. Hikemî Rübâiler ve Kıt'alar
 
 > **Rübâi #1 (Vahdet & Fenâ):**  
 > *"Yâ Rab hemişe lutfunı kıl reh-nümâ mana / Gösterme ol tarîki ki gitmez sana mana  
@@ -557,7 +588,11 @@ Fuzûlî'nin Peygamber Efendimiz Hz. Muhammed (s.a.v.) için yazdığı 32 beyit
 
 ---
 
-## 🌸 Klasik Dîvân Mazmunları, Remizleri ve Lügati
+## 🌸 10. Klasik Dîvân Mazmunları, Remizleri ve Lügati
+
+<p align="center">
+  <img src="assets/belagat_ve_aruz_banner.svg" alt="Belâgat ve Aruz Banner" width="100%"/>
+</p>
 
 Fuzûlî şiirinde geçen en karakteristik mazmunlar ve anlam haritası:
 
@@ -575,7 +610,7 @@ Fuzûlî şiirinde geçen en karakteristik mazmunlar ve anlam haritası:
 
 ---
 
-## 🎨 16 Sanatlı Belâgat ve Edebî Sanat Laboratuvarı
+## 🎨 11. 16 Sanatlı Belâgat ve Edebî Sanat Laboratuvarı
 
 Motorumuz beyitlerdeki 16 edebî sanatı otomatik teşhis eder:
 
@@ -598,7 +633,7 @@ Motorumuz beyitlerdeki 16 edebî sanatı otomatik teşhis eder:
 
 ---
 
-## 🔢 Ebced-i Kebîr (Hisâb-ı Cümel) ve Tarih Düşürme Motoru
+## 🔢 12. Ebced-i Kebîr (Hisâb-ı Cümel) ve Tarih Düşürme Motoru
 
 Arap ve Osmanlı ebced cetveline dayanan hesaplayıcı:
 
@@ -624,7 +659,7 @@ Tarihî Eşleşmeler & Edebî Hatıra:
 
 ---
 
-## 💻 Terminal Komut Satırı Arayüzü (CLI) Kullanım Kılavuzu
+## 💻 13. Terminal Komut Satırı Arayüzü (CLI) Kullanım Kılavuzu
 
 ```bash
 # Fâl-i Fuzûlî çek
@@ -682,7 +717,7 @@ python -m araclar.fuzuli_cli sunucu --port 8000
 
 ---
 
-## 🌐 Web Arayüzü & Dijital Edebiyat Laboratuvarı
+## 🌐 14. Web Arayüzü & Dijital Edebiyat Laboratuvarı
 
 Modern tek sayfa uygulaması (SPA) olarak tasarlanan web arayüzü:
 * **Mistik Ney Synthesizer:** Mansur Ney akordunda saf web ses sentezi.
@@ -692,7 +727,7 @@ Modern tek sayfa uygulaması (SPA) olarak tasarlanan web arayüzü:
 
 ---
 
-## 🧪 Test Süiti ve Doğrulama
+## 🧪 15. Test Süiti ve Doğrulama
 
 ```bash
 pytest -v
@@ -704,6 +739,6 @@ pytest -v
 
 ---
 
-## 📜 Lisans ve Katkı
+## 📜 16. Lisans ve Katkı
 
 Bu proje [MIT Lisansı](LICENSE) kapsamında açık kaynak olarak geliştirilmektedir. Dîvân edebiyatı, şarkiyat ve hesaplamalı dilbilim araştırmacılarının katkıları memnuniyetle kabul edilir.

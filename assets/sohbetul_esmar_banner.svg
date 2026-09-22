@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071811"/>
+      <stop offset="50%" stop-color="#0f2e22"/>
+      <stop offset="100%" stop-color="#05120d"/>
+    </linearGradient>
+
+    <linearGradient id="goldGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d4af37"/>
+      <stop offset="30%" stop-color="#fff4cc"/>
+      <stop offset="50%" stop-color="#e6c255"/>
+      <stop offset="70%" stop-color="#faecc1"/>
+      <stop offset="100%" stop-color="#b38a22"/>
+    </linearGradient>
+
+    <linearGradient id="emeraldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="50%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+
+    <filter id="glow1" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="400" fill="url(#bgGrad1)"/>
+
+  <!-- Ornate Tezhip Borders -->
+  <rect x="25" y="25" width="1150" height="350" fill="none" stroke="url(#goldGrad1)" stroke-width="2" rx="6"/>
+  <rect x="35" y="35" width="1130" height="330" fill="none" stroke="url(#goldGrad1)" stroke-width="1" stroke-dasharray="6,4" rx="4"/>
+  <rect x="45" y="45" width="1110" height="310" fill="none" stroke="url(#goldGrad1)" stroke-width="1" opacity="0.4"/>
+
+  <!-- Corner Arabesques -->
+  <g stroke="url(#goldGrad1)" stroke-width="1.5" fill="none" opacity="0.85">
+    <path d="M 45 95 C 75 95 95 75 95 45 M 45 80 C 65 80 80 65 80 45 M 45 120 C 100 120 120 100 120 45"/>
+    <path d="M 1155 95 C 1125 95 1105 75 1105 45 M 1155 80 C 1135 80 1120 65 1120 45 M 1155 120 C 1100 120 1080 100 1080 45"/>
+    <path d="M 45 305 C 75 305 95 325 95 355 M 45 320 C 65 320 80 335 80 355 M 45 280 C 100 280 120 300 120 355"/>
+    <path d="M 1155 305 C 1125 305 1105 325 1105 355 M 1155 320 C 1135 320 1120 335 1120 355 M 1155 280 C 1100 280 1080 300 1080 355"/>
+  </g>
+
+  <!-- Islamic Motif Center Header -->
+  <g transform="translate(600, 75)" text-anchor="middle">
+    <circle cx="0" cy="0" r="22" fill="none" stroke="url(#goldGrad1)" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="16" fill="url(#emeraldGrad)" opacity="0.6"/>
+    <text y="6" fill="#fff4cc" font-family="'Amiri', serif" font-size="16">✦</text>
+  </g>
+
+  <!-- Main Arabic Title -->
+  <text x="600" y="155" text-anchor="middle" fill="url(#goldGrad1)" font-family="'Amiri', 'Scheherazade New', serif" font-size="58" font-weight="bold" filter="url(#glow1)">
+    صُحْبَتُ الأَثْمَار • SOHBETÜ'L-ESMÂR
+  </text>
+
+  <!-- Latin Subtitle -->
+  <text x="600" y="200" text-anchor="middle" fill="#faecc1" font-family="'Cinzel', serif" font-size="20" letter-spacing="8" font-weight="700">
+    MEYVELERİN MÜNAZARASI • ALEGORİK MESNEVÎ ŞAHESERİ
+  </text>
+
+  <!-- Decorative Divider Line -->
+  <path d="M 300 225 L 540 225 M 660 225 L 900 225" stroke="url(#goldGrad1)" stroke-width="1.5"/>
+  <circle cx="600" cy="225" r="4" fill="url(#goldGrad1)"/>
+  <polygon points="590,225 600,220 610,225 600,230" fill="none" stroke="url(#goldGrad1)" stroke-width="1"/>
+
+  <!-- Quotation Couplet -->
+  <text x="600" y="275" text-anchor="middle" fill="#ffffff" font-family="'Amiri', serif" font-size="24" font-style="italic">
+    "Didi engûr ey gürûh-ı pür-vefâ / Kibr ü nahvet eylemez ehl-i safâ"
+  </text>
+  <text x="600" y="315" text-anchor="middle" fill="#a7f3d0" font-family="'Plus Jakarta Sans', sans-serif" font-size="15" opacity="0.9">
+    « Üzüm dedi: Ey vefalı topluluk! Safa ve irfan ehline kibir yakışmaz; Hak Teala bizi aziz kıldıysa şükür gerektir. »
+  </text>
+</svg>
