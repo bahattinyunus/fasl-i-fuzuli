@@ -738,3 +738,7 @@ pytest -v
 ## 📜 16. Lisans ve Katkı
 
 Bu proje [MIT Lisansı](LICENSE) kapsamında açık kaynak olarak geliştirilmektedir. Dîvân edebiyatı, şarkiyat ve hesaplamalı dilbilim araştırmacılarının katkıları memnuniyetle kabul edilir.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
